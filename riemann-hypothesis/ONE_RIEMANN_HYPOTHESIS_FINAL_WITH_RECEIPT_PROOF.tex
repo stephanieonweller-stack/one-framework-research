@@ -1,0 +1,1297 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.88in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{mathrsfs}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{booktabs,array,tabularx,longtable}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{0.22em}
+\allowdisplaybreaks
+\emergencystretch=3em
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Rea}{\operatorname{Re}}
+\newcommand{\ONE}{\textsc{one}}
+\newcommand{\Zcomp}{\mathfrak Z_{\rm comp}}
+\newcommand{\Zctr}{\mathfrak Z_{\rm ctr}}
+\newcommand{\Cminus}{\mathfrak C_-}
+
+\hypersetup{
+  pdftitle={The Riemann Hypothesis in ONE: Exact Receipt-Genealogy Proof, Completed-Divisor Reduction, and Dependency Ledger},
+  pdfauthor={Stephanie L. Onweller},
+  pdfsubject={Riemann Hypothesis reduction and source dependency ledger for ONE/WS3A}
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small \ONE{} -- Riemann Hypothesis}
+\fancyhead[R]{\small Stephanie L. Onweller}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{14pt}
+
+\title{\textbf{The Riemann Hypothesis in ONE}\\[0.35em]
+\large Exact Receipt-Genealogy Proof, Completed-Divisor Reduction, and Dependency Ledger}
+\author{Stephanie L. Onweller\\[0.25em]
+\normalsize Matthews Resonance Laboratory\\
+\normalsize The Matthew's Resonance Group, LLC}
+\date{6 October 2026}
+
+\begin{document}
+\maketitle
+
+\begin{center}
+\small
+Standalone proof record: Zenodo record 23189166, DOI
+\href{https://doi.org/10.5281/zenodo.23189166}{10.5281/zenodo.23189166}.\\
+Source record: \emph{ONE: Prime Numbers, DNA and Space-Time -- The Cartographer's Lantern},
+Zenodo v4, record 23175981, DOI
+\href{https://doi.org/10.5281/zenodo.23175981}{10.5281/zenodo.23175981}.\\
+The theorem names and public-page references in the dependency ledger refer to the \ONE{}/WS3A mathematical framework distributed with the source record; that record also supplies \texttt{WS3A\_MATHEMATICAL\_MASTER.pdf/.tex}.
+\end{center}
+
+\begin{abstract}
+This manuscript extracts the Riemann-Hypothesis proof chain from the public \ONE{}/WS3A framework, incorporates a new domain-neutral four-state transition calculus, and records the resulting architecture in reviewer-ready form.  On the open critical strip the framework reconstructs
+\[
+F(x,T)=\xi\!\left(\frac12+x+iT\right),
+\]
+so a nontrivial zeta zero is represented by a completed divisor event \(F(x,T)=0\).  The single-strand receipt state begins with one initialized ontological origin \(\mathfrak z_\circ\), the homogeneous \(+1\), and the completed chart center \(\ell_{\rm rec}=1/2\).  Each later completed zero is a new lineage event \(\mathfrak z_j\) descended from that origin.  Its complete inherited genome is the cumulative receipt ledger \(\mathscr G_j:=\mathcal H_j\), so the lineage state is
+\[
+\boxed{
+\mathfrak L_j=(\mathfrak z_\circ;\mathfrak z_j;\mathscr G_j;\mathcal X_j),
+\qquad
+\mathscr G_j\subseteq\mathscr G_{j+1}.}
+\]
+Exact terminal transport preserves the writer-zero coordinate and multiplicity, the pinch/reset package records
+\[
+\boxed{t_{\rm zero}=0,}
+\]
+and continuation appends new receipt data without replacing the ontological origin or any previously inherited data.  The all-prime, integer-wide, eta, xi, and completed reconstructions read the current lineage event from its complete inherited genome while changing the active realization.  For a completed lineage-zero realization
+\[
+s_j=\frac12+x_j+iT_j,
+\]
+the completed writer dictionary gives
+\[
+\boxed{
+t_{\rm bal}^{(j)}=-x_j,
+\qquad
+\tau_{\rm root}^{(j)}=0.
+}
+\]
+Reading the inherited zero-origin entry carried by \(\mathscr G_j\) through the origin-preserving completed reconstruction gives
+\[
+\boxed{
+t_{\rm bal}^{(j)}=t_{\rm zero}=0,
+}
+\]
+and hence
+\[
+\boxed{
+x_j=0,
+\qquad
+\Re s_j=\frac12.
+}
+\]
+The lineage-genome recurrence applies this synthesis to every completed lineage event, yielding
+\[
+\boxed{\mathfrak Z_{\rm comp}=\mathfrak Z_{\rm ctr}.}
+\]
+The classical bridge \(\eta\leftrightarrow\xi\leftrightarrow F\) then gives the Riemann Hypothesis.  A four-state Walsh/Klein-four transition theorem is inserted at the active-realization layer: six weighted edges split into three perfect matchings, their matching masses form an intrinsic transition simplex, the three edge correlations are affine coordinates on a plane whose sum is \(-1\), and the complete Walsh transform separates preserved-channel mass from complementary-edge imbalance.  The completed-contact, first-exit, contact-curvature, shift-Gram, finite-certificate, adjacent-prime lock, catenoid, and hard-majorant results are retained as coordinated analytic and geometric realizations of the same framework.  A dependency ledger records the precise source theorem and logical role of each imported or newly proved result.
+\end{abstract}
+
+\tableofcontents
+\bigskip
+
+\section{Classical target and centered coordinate}
+
+The Riemann Hypothesis is
+\begin{equation}
+\boxed{
+\zeta(s_0)=0,\qquad 0<\Rea(s_0)<1
+\quad\Longrightarrow\quad
+\Rea(s_0)=\frac12.}
+\label{eq:RH}
+\end{equation}
+Write every point of the open strip uniquely as
+\begin{equation}
+\boxed{
+s=\frac12+x+iT,
+\qquad |x|<\frac12.}
+\label{eq:centered-chart}
+\end{equation}
+The completed chart combines the inherited center \(\ell_{\rm rec}=1/2\) with the active transverse displacement \(x\): \(1/2\) is the reflection center and \(x\) records displacement from that center.
+
+Define
+\begin{equation}
+\Zcomp
+:=\left\{(x,T): |x|<\frac12,\ F(x,T)=0\right\},
+\qquad
+\Zctr
+:=\left\{(0,T):F(0,T)=0\right\}.
+\label{eq:divisor-sets}
+\end{equation}
+Once the exact completed-field reconstruction is established, \eqref{eq:RH} is equivalent to
+\begin{equation}
+\boxed{\Zcomp=\Zctr.}
+\label{eq:center-support}
+\end{equation}
+
+\section{One strand: invariant, cumulative ledger, and active realization}\label{sec:one-strand}
+
+The proof uses one evolving mathematical object.  At every stage write
+\begin{equation}
+\boxed{
+\mathfrak S_\alpha
+=(\mathfrak I;\mathcal H_\alpha;\mathcal X_\alpha),
+\qquad
+\mathcal H_\alpha\subseteq\mathcal H_\beta\quad(\alpha\le\beta).
+}
+\label{eq:state-fiber}
+\end{equation}
+Here \(\mathfrak I\) is the persistent strand identity, \(\mathcal H_\alpha\) is the cumulative receipt/event genealogy, and \(\mathcal X_\alpha\) is the active realization.  Arithmetic admission, reset, analytic completion, root centering, reciprocal normalization, and geometry act on the active realization, append new data to the ledger, and preserve the strand identity.
+
+\subsection{Initialization and the permanent origin record}
+
+The initialized receipt contains
+\begin{equation}
+\boxed{
+\bigl(\mathfrak z_\circ,+1,\ell_{\rm rec}=\tfrac12\bigr).
+}
+\label{eq:initialized-receipt}
+\end{equation}
+The half-coordinate is selected independently by
+\begin{equation}
+|p^{-\sigma}|^2=p^{-1}
+\iff
+\boxed{\sigma=\frac12}
+\label{eq:half-density}
+\end{equation}
+and is the fixed center of the completed reflection.  The cumulative state retains \(\mathfrak z_\circ\), the homogeneous \(+1\), the chart center \(\ell_{\rm rec}=1/2\), and every later event package.
+
+For the terminal-centered writer the exact reset transport is
+\begin{equation}
+\boxed{
+\mathfrak R_{m+1}^{\rm in}(t)
+=e^{-\delta_m t}\mathfrak R_m(t).
+}
+\label{eq:receipt-zero-transport}
+\end{equation}
+Because the multiplier is nowhere zero, writer-zero location and multiplicity are preserved.  At a physical pinch/reset the appended event record has
+\begin{equation}
+\boxed{t_{\rm zero}=0,\qquad \mu=1,}
+\label{eq:reset-origin}
+\end{equation}
+with nonzero surviving first receipt.
+
+\subsection{Ontological origin, lineage event, and inherited genome}
+
+Index the completed lineage zeros in their event order by
+\[
+\mathfrak z_1,\mathfrak z_2,\mathfrak z_3,\ldots .
+\]
+The initialized ontological origin is \(\mathfrak z_\circ\).  For the \(j\)-th lineage event define its complete inherited genome by
+\begin{equation}
+\boxed{
+\mathscr G_j:=\mathcal H_j
+=\mathcal H_0\cup\mathcal E_1\cup\cdots\cup\mathcal E_j,
+\qquad
+\mathfrak z_\circ\in\mathscr G_j.}
+\label{eq:lineage-genome}
+\end{equation}
+The corresponding lineage state is
+\begin{equation}
+\boxed{
+\mathfrak L_j
+:=
+(\mathfrak z_\circ;\mathfrak z_j;\mathscr G_j;\mathcal X_j).}
+\label{eq:lineage-state}
+\end{equation}
+Thus the four roles are fixed and typed:
+\begin{equation}
+\boxed{
+\underbrace{\mathfrak z_\circ}_{\text{same ontological origin}}
+\ ;\ 
+\underbrace{\mathfrak z_j}_{\text{new lineage event}}
+\ ;\ 
+\underbrace{\mathscr G_j}_{\text{complete inherited genome}}
+\ ;\ 
+\underbrace{\mathcal X_j}_{\text{current active readout}}.}
+\label{eq:lineage-four-roles}
+\end{equation}
+Continuation acts by
+\begin{equation}
+\boxed{
+\mathfrak L_j
+\xrightarrow{\;\text{continuation + accumulation}\;}
+\mathfrak L_{j+1},
+\qquad
+\mathfrak z_\circ\ \text{fixed},
+\qquad
+\mathscr G_j\subseteq\mathscr G_{j+1}.}
+\label{eq:lineage-continuation}
+\end{equation}
+The current completed coordinates belong to \(\mathfrak z_j\); the inherited zero-origin record belongs to \(\mathscr G_j\).  The proof below uses the exact reconstruction maps to read that inherited origin entry in the active completed realization of the current lineage event.
+
+\subsection{One lineage event, successive coordinate readouts}
+
+For a completed divisor event \(e\), write
+\begin{equation}
+\boxed{
+s(e)=\frac12+x(e)+iT(e).}
+\label{eq:event-completed-coordinate}
+\end{equation}
+Its balance-centered and root-centered eta writers are
+\begin{equation}
+\mathfrak R_{{\rm bal},e}(t)
+:=\eta\!\left(\frac12+iT(e)-t\right),
+\qquad
+\mathfrak R_{{\rm root},e}(\tau)
+:=\eta\!\left(s(e)-\tau\right),
+\label{eq:event-writers}
+\end{equation}
+and satisfy the exact translation
+\begin{equation}
+\boxed{
+\mathfrak R_{{\rm root},e}(\tau)
+=\mathfrak R_{{\rm bal},e}(\tau-x(e)),
+\qquad
+t_{\rm bal}(e)=-x(e),
+\qquad
+\tau_{\rm root}(e)=0.
+}
+\label{eq:event-coordinate-dictionary}
+\end{equation}
+Thus \(x(e)\), \(t_{\rm bal}(e)\), \(\tau_{\rm root}(e)\), and the later reciprocal/throat coordinates are successive coordinates of the current lineage event.  The action \(D_x\) is the transverse action coordinate of its active realization \(\mathcal X_j\).  The ontological origin remains \(\mathfrak z_\circ\), while the current event is \(\mathfrak z_j\) and its complete inherited genome is \(\mathscr G_j\).
+
+This lineage convention is the organizing rule used below: the ontological origin is fixed, each completed zero is a new lineage event, the inherited genome accumulates, and the active coordinates change.
+
+\section{Four-state Walsh transition calculus}\label{sec:walsh-transition}
+
+The active realization admits an exact local transition calculus whenever a named local event alphabet has four states.  This calculus attaches to \(\mathcal X_\alpha\) as a typed readout of state, transition, and ordered organization; the global state remains
+\[
+\mathfrak S_\alpha=(\mathfrak I;\mathcal H_\alpha;\mathcal X_\alpha).
+\]
+
+Let
+\[
+Q_4=\{q_0,q_1,q_2,q_3\}
+\]
+and assign the three nonconstant Klein-four characters by the tetrahedral sign code
+\begin{equation}
+\boxed{
+\begin{array}{c|rrr}
+ & \chi_1 & \chi_2 & \chi_3\\
+\hline
+q_0 & -1 & +1 & +1\\
+q_1 & -1 & -1 & -1\\
+q_2 & +1 & +1 & -1\\
+q_3 & +1 & -1 & +1
+\end{array}}
+\label{eq:walsh-sign-code}
+\end{equation}
+so that \(\{1,\chi_1,\chi_2,\chi_3\}\) is the four-character Walsh basis.  Let \(w_{ab}=w_{ba}\ge0\) be normalized weights on the six undirected edges, with
+\begin{equation}
+\boxed{\sum_{0\le a<b\le3}w_{ab}=1,}
+\label{eq:walsh-edge-normalization}
+\end{equation}
+and define the symmetric edge operator
+\begin{equation}
+K_{ab}=
+\begin{cases}
+w_{ab},&a\ne b,\\
+0,&a=b.
+\end{cases}
+\label{eq:walsh-edge-operator}
+\end{equation}
+Let
+\begin{equation}
+\boxed{
+H=\frac12
+\begin{pmatrix}
+1&-1& 1& 1\\
+1&-1&-1&-1\\
+1& 1& 1&-1\\
+1& 1&-1& 1
+\end{pmatrix},
+\qquad H^{\mathsf T}H=I.}
+\label{eq:walsh-hadamard}
+\end{equation}
+
+\begin{theorem}[Four-State Walsh Edge-Operator Theorem]
+\label{thm:four-state-walsh-edge}
+The six edges of \(Q_4\) split exactly into the three perfect matchings
+\begin{equation}
+\mathcal M_1=\{\{q_0,q_1\},\{q_2,q_3\}\},\qquad
+\mathcal M_2=\{\{q_0,q_2\},\{q_1,q_3\}\},\qquad
+\mathcal M_3=\{\{q_0,q_3\},\{q_1,q_2\}\},
+\label{eq:walsh-perfect-matchings}
+\end{equation}
+where \(\mathcal M_j\) is precisely the matching whose edges preserve \(\chi_j\).
+
+Define the matching masses
+\begin{equation}
+\boxed{
+P_1:=w_{01}+w_{23},\qquad
+P_2:=w_{02}+w_{13},\qquad
+P_3:=w_{03}+w_{12}.}
+\label{eq:walsh-matching-masses}
+\end{equation}
+Then
+\begin{equation}
+\boxed{
+P_1+P_2+P_3=1,
+\qquad
+\mathbf P:=(P_1,P_2,P_3)\in\Delta^2.}
+\label{eq:walsh-simplex}
+\end{equation}
+
+For \(j=1,2,3\), define the edge correlation
+\begin{equation}
+\mathcal C_j
+:=
+\sum_{a<b}w_{ab}\chi_j(q_a)\chi_j(q_b).
+\label{eq:walsh-correlations-def}
+\end{equation}
+Then
+\begin{equation}
+\boxed{
+\mathcal C_j=2P_j-1,
+\qquad
+\mathcal C_1+\mathcal C_2+\mathcal C_3=-1.}
+\label{eq:walsh-correlations}
+\end{equation}
+
+Resolve each matching into its two complementary edges by
+\begin{equation}
+\boxed{
+\mathfrak d_1:=w_{01}-w_{23},\qquad
+\mathfrak d_2:=w_{02}-w_{13},\qquad
+\mathfrak d_3:=w_{03}-w_{12}.}
+\label{eq:walsh-defects}
+\end{equation}
+Then the complete Walsh transform is
+\begin{equation}
+\boxed{
+H^{\mathsf T}KH
+=
+\frac12
+\begin{pmatrix}
+1 & -\mathfrak d_1 & \mathfrak d_2 & \mathfrak d_3\\
+-\mathfrak d_1 & 2P_1-1 & \mathfrak d_3 & \mathfrak d_2\\
+\mathfrak d_2 & \mathfrak d_3 & 2P_2-1 & -\mathfrak d_1\\
+\mathfrak d_3 & \mathfrak d_2 & -\mathfrak d_1 & 2P_3-1
+\end{pmatrix}.}
+\label{eq:walsh-transform}
+\end{equation}
+Consequently
+\begin{equation}
+\boxed{
+\operatorname{diag}(H^{\mathsf T}KH)
+=
+\left(
+\frac12,\,
+P_1-\frac12,\,
+P_2-\frac12,\,
+P_3-\frac12
+\right),}
+\label{eq:walsh-diagonal}
+\end{equation}
+and the complete off-diagonal defect is
+\begin{equation}
+\boxed{
+\left\|
+\operatorname{offdiag}(H^{\mathsf T}KH)
+\right\|_F
+=
+\sqrt{\mathfrak d_1^2+\mathfrak d_2^2+\mathfrak d_3^2}.}
+\label{eq:walsh-defect-norm}
+\end{equation}
+Thus
+\begin{equation}
+\boxed{
+H^{\mathsf T}KH\ \text{is diagonal}
+\iff
+\mathfrak d_1=\mathfrak d_2=\mathfrak d_3=0.}
+\label{eq:walsh-diagonalization}
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+For each \(j\), the sign code \eqref{eq:walsh-sign-code} shows that exactly two disjoint edges preserve \(\chi_j\); these are the edges in \(\mathcal M_j\).  Every edge belongs to exactly one of the three matchings, so \eqref{eq:walsh-simplex} follows from \eqref{eq:walsh-edge-normalization}.  On a \(\chi_j\)-preserving edge the product \(\chi_j(q_a)\chi_j(q_b)\) is \(+1\), while on either of the other two matching classes it is \(-1\).  Therefore
+\[
+\mathcal C_j=P_j-(1-P_j)=2P_j-1,
+\]
+and summing over \(j\) gives \(\mathcal C_1+\mathcal C_2+\mathcal C_3=-1\).
+
+Direct conjugation of the symmetric matrix \(K\) by the orthonormal matrix \(H\) gives \eqref{eq:walsh-transform}.  Its diagonal entries are \eqref{eq:walsh-diagonal}.  Each \(\mathfrak d_j/2\) occurs four times among the off-diagonal entries, so the squared Frobenius norm of the off-diagonal part is
+\[
+4\frac{\mathfrak d_1^2}{4}
++
+4\frac{\mathfrak d_2^2}{4}
++
+4\frac{\mathfrak d_3^2}{4}
+=
+\mathfrak d_1^2+\mathfrak d_2^2+\mathfrak d_3^2.
+\]
+This proves \eqref{eq:walsh-defect-norm} and \eqref{eq:walsh-diagonalization}.
+\end{proof}
+
+\begin{corollary}[Transition simplex and correlation plane]
+\label{cor:walsh-transition-simplex}
+The normalized transition state is the barycentric coordinate
+\[
+\mathbf P=(P_1,P_2,P_3)\in\Delta^2,
+\]
+and the affine map
+\begin{equation}
+\boxed{
+\mathbf P
+\longmapsto
+\boldsymbol{\mathcal C}
+:=
+(2P_1-1,\,2P_2-1,\,2P_3-1)}
+\label{eq:walsh-simplex-correlation-map}
+\end{equation}
+identifies \(\Delta^2\) with the triangle in the plane
+\[
+\boxed{\mathcal C_1+\mathcal C_2+\mathcal C_3=-1.}
+\]
+The boundary condition \(P_j=0\) is equivalent to \(\mathcal C_j=-1\), and the vertex condition \(P_j=1\) is equivalent to \(\mathcal C_j=+1\).
+\end{corollary}
+
+\begin{lemma}[Involution fixed-subspace lemma]
+\label{lem:walsh-involution-fixed-subspace}
+Let \(\sigma:Q_4\to Q_4\) be an involution and suppose
+\[
+\chi_j\circ\sigma=\epsilon_j\chi_j,
+\qquad
+\epsilon_j\in\{-1,+1\}.
+\]
+For a \(\sigma\)-invariant state distribution \(\pi\), define
+\[
+\mu_j:=\sum_{a=0}^3\pi(q_a)\chi_j(q_a).
+\]
+Then
+\begin{equation}
+\boxed{
+\epsilon_j=-1
+\Longrightarrow
+\mu_j=0.}
+\label{eq:walsh-fixed-subspace}
+\end{equation}
+Hence the fixed distributions of \(\sigma\) lie in the Walsh coordinate subspace obtained by zeroing every \(\sigma\)-odd character coordinate.
+\end{lemma}
+
+\begin{proof}
+Using \(\pi(\sigma q)=\pi(q)\) and \(\chi_j(\sigma q)=\epsilon_j\chi_j(q)\),
+\[
+\mu_j
+=
+\sum_q\pi(\sigma q)\chi_j(\sigma q)
+=
+\epsilon_j\sum_q\pi(q)\chi_j(q)
+=
+\epsilon_j\mu_j.
+\]
+If \(\epsilon_j=-1\), then \(\mu_j=-\mu_j\), so \(\mu_j=0\).
+\end{proof}
+
+\begin{definition}[Typed state, transition, and organization readouts]
+\label{def:walsh-three-level-readout}
+For a four-state local realization inside \(\mathcal X_\alpha\), define
+\begin{equation}
+\boxed{
+\boldsymbol\mu_\alpha
+:=
+(\langle\chi_1\rangle,\langle\chi_2\rangle,\langle\chi_3\rangle),\qquad
+\mathbf P_\alpha
+:=
+(P_1,P_2,P_3),\qquad
+\mathbf O_\alpha
+:=
+(O_1,O_2,O_3),}
+\label{eq:walsh-three-readouts}
+\end{equation}
+where \(\mathbf O_\alpha\) is a named order-sensitive channel functional of the realized path.  The three layers have distinct jobs:
+\begin{equation}
+\boxed{
+\boldsymbol\mu_\alpha
+=\text{state center},\qquad
+\mathbf P_\alpha
+=\text{transition allocation},\qquad
+\mathbf O_\alpha
+=\text{ordered organization}.}
+\label{eq:walsh-three-readout-roles}
+\end{equation}
+They attach to the existing master state by the typed readout map
+\begin{equation}
+\boxed{
+(\mathfrak I;\mathcal H_\alpha;\mathcal X_\alpha)
+\longmapsto
+(\boldsymbol\mu_\alpha,\mathbf P_\alpha,\mathbf O_\alpha),}
+\label{eq:walsh-state-attachment}
+\end{equation}
+while \(\mathfrak I\) remains the persistent identity and \(\mathcal H_\alpha\) remains the cumulative genealogy.
+\end{definition}
+
+The transition theorem therefore supplies a complete local algebra between state occupancy and ordered path structure:
+\begin{equation}
+\boxed{
+\begin{aligned}
+\text{four states}
+&\longrightarrow
+\text{six weighted edges}
+\longrightarrow
+\text{three perfect matchings}\\
+&\longrightarrow
+\Delta^2
+\longrightarrow
+\{\mathcal C_1+\mathcal C_2+\mathcal C_3=-1\}
+\longrightarrow
+H^{\mathsf T}KH.
+\end{aligned}}
+\label{eq:walsh-transition-chain}
+\end{equation}
+Within the single-strand architecture, this is the exact transition layer of a four-state active realization; the cumulative receipt ledger and the global identity remain the same objects defined in Section~\ref{sec:one-strand}.
+
+\section{Exact reconstruction of the completed analytic field}\label{sec:completed-reconstruction}
+
+For \(0<\Rea(s)<1\),
+\begin{equation}
+\eta(s)=\sum_{n\ge1}(-1)^{n-1}n^{-s}
+=(1-2^{1-s})\zeta(s).
+\label{eq:eta-zeta}
+\end{equation}
+The factor \(1-2^{1-s}\) is nonzero in the open critical strip.  In the normalization used by \ONE{},
+\begin{equation}
+C_{\rm comp}(s)
+:=
+\frac{\frac12s(s-1)\pi^{-s/2}\Gamma(s/2)}{1-2^{1-s}},
+\qquad
+\xi(s)=C_{\rm comp}(s)\eta(s),
+\label{eq:completion}
+\end{equation}
+and \(C_{\rm comp}\) is finite and nonzero there.  The completed field is
+\begin{equation}
+\boxed{
+F(x,T)=\xi\!\left(\frac12+x+iT\right).}
+\label{eq:F}
+\end{equation}
+The public \ONE{} reconstruction gives the exact chain
+\begin{equation}
+\{\text{receipt tail}\}
+\longrightarrow
+\{p^{-s}\}
+\longrightarrow
+\{n^{-s}\}
+\longrightarrow
+\eta(s)
+\longrightarrow
+\xi(s)
+\longrightarrow
+F(x,T).
+\label{eq:reconstruction-chain}
+\end{equation}
+Hence, for a nontrivial zero \(s_0=1/2+x_0+iT_0\),
+\begin{equation}
+\boxed{
+\zeta(s_0)=0
+\Longleftrightarrow
+\eta(s_0)=0
+\Longleftrightarrow
+\xi(s_0)=0
+\Longleftrightarrow
+F(x_0,T_0)=0.}
+\label{eq:zero-bridge}
+\end{equation}
+Thus the classical RH target is exactly completed-divisor center support \eqref{eq:center-support}.
+
+
+\section{Direct receipt-genealogy proof}\label{sec:receipt-proof}
+
+The reconstruction first produces the inherited neutral analytic descendant
+\begin{equation}
+\boxed{
+P_T(Q_{\rm tail})_p=p^{-(1/2+iT)},
+\qquad
+D_0P_T=P_T,
+}
+\label{eq:neutral-descendant-proof}
+\end{equation}
+and then the ambient action family
+\[
+D_xP_T(Q_{\rm tail})_p=p^{-(1/2+x+iT)}.
+\]
+Unique factorization, eta assembly, and completion turn these coefficient states into the completed field of Section~\ref{sec:completed-reconstruction}.
+
+\begin{theorem}[Ontological-origin lineage genome]
+\label{thm:permanent-origin-ledger}
+Let \(\mathfrak z_j\) be the \(j\)-th completed lineage event and let \(\mathcal E_j\) be the complete typed package appended at that event.  Then
+\begin{equation}
+\boxed{
+\mathscr G_j:=\mathcal H_j
+=\mathcal H_0\cup\mathcal E_1\cup\cdots\cup\mathcal E_j,
+\qquad
+\mathfrak z_\circ\in\mathscr G_0\subseteq\mathscr G_1\subseteq\cdots .
+}
+\label{eq:event-ledger}
+\end{equation}
+Equivalently,
+\begin{equation}
+\boxed{
+\mathscr G_{j+1}=\mathscr G_j\cup\mathcal E_{j+1}.}
+\label{eq:genome-recurrence}
+\end{equation}
+At every stage the ontological origin is \(\mathfrak z_\circ\), the current completed zero is the new lineage event \(\mathfrak z_j\), and \(\mathscr G_j\) is the complete inherited genome through that event.
+\end{theorem}
+
+\begin{proof}
+This is the eventwise specialization of initialized-origin persistence together with the cumulative-state law \(\mathcal H_\alpha\subseteq\mathcal H_\beta\).  Each new lineage event appends its complete typed package and leaves all prior receipt data in the ledger.  Completion, writer recentering, reciprocal normalization, and geometric realization update \(\mathcal X_j\) while preserving \(\mathfrak I\), \(\mathfrak z_\circ\), and the complete inherited genome.
+\end{proof}
+
+\begin{theorem}[Origin-preserving reconstruction at the writer origin]
+\label{thm:origin-preserving-reconstruction}
+Fix \(T\in\mathbb R\) and put
+\[
+s_c(T)=\frac12+iT.
+\]
+Under exact terminal-address transport, the centered analytic writer, completion, and the completed chart, an origin-centered zero remains at the corresponding origin.  The commutative zero-state chain is
+\begin{equation}
+\boxed{
+\mathfrak R_q(0)=0
+\Longleftrightarrow
+\mathfrak R_r^{\rm in}(0)=0
+\Longleftrightarrow
+\mathfrak R_{s_c(T)}^\eta(0)=\eta(s_c(T))=0
+\Longleftrightarrow
+\xi(s_c(T))=0
+\Longleftrightarrow
+F(0,T)=0.
+}
+\label{eq:origin-zero-chain}
+\end{equation}
+Moreover
+\begin{equation}
+\boxed{
+t=0\Longleftrightarrow x=0,
+\qquad
+\operatorname{ord}_{t=0}\mathfrak R_{s_c(T)}^\eta
+=
+\operatorname{ord}_{x=0}F(\cdot,T).
+}
+\label{eq:origin-multiplicity}
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Equation~\eqref{eq:receipt-zero-transport} gives
+\[
+\mathfrak R_r^{\rm in}(0)=\mathfrak R_q(0).
+\]
+For the centered eta writer,
+\[
+\mathfrak R_{s_c(T)}^\eta(0)=\eta(s_c(T)).
+\]
+Inside the open strip, \(\xi(s)=C_{\rm comp}(s)\eta(s)\) with \(C_{\rm comp}(s)\ne0\), and by definition
+\[
+F(0,T)=\xi\!\left(\frac12+iT\right)=\xi(s_c(T)).
+\]
+Finally \(F(-t,T)=C_{\rm comp}(s_c(T)-t)\mathfrak R_{s_c(T)}^\eta(t)\); the completion factor is locally nonzero and \(x=-t\) is an invertible affine coordinate change, so the zero order is unchanged.
+\end{proof}
+
+\begin{theorem}[Inherited-genome completed-zero synthesis]
+\label{thm:ontology-completed-zero-location-synthesis}
+Let \(\mathfrak z_j\in\operatorname{supp}\Zcomp\) be any completed lineage zero of the single-strand evolution, with complete inherited genome \(\mathscr G_j\), and write
+\[
+s_j=\frac12+x_j+iT_j.
+\]
+The genome \(\mathscr G_j\) contains the ontological zero-origin record
+\[
+\boxed{t_{\rm zero}=0}
+\]
+with its multiplicity under exact reset transport.  The active completed realization of the current lineage event \(\mathfrak z_j\) has
+\begin{equation}
+\boxed{
+t_{\rm bal}^{(j)}=-x_j,
+\qquad
+\tau_{\rm root}^{(j)}=0.
+}
+\label{eq:completed-event-coordinates}
+\end{equation}
+Under the origin-preserving reconstruction of Theorem~\ref{thm:origin-preserving-reconstruction}, the zero-origin entry inherited in \(\mathscr G_j\) is read at the balance-centered origin of the current lineage event:
+\begin{equation}
+\boxed{
+t_{\rm bal}^{(j)}=t_{\rm zero}=0.}
+\label{eq:origin-readout}
+\end{equation}
+Consequently
+\begin{equation}
+\boxed{
+x_j=0,
+\qquad
+\Rea s_j=\frac12.}
+\label{eq:event-center-conclusion}
+\end{equation}
+Equivalently, lineage-event by lineage-event,
+\begin{equation}
+\boxed{
+F(x_j,T_j)=0
+\Longrightarrow
+t_{\rm bal}^{(j)}=0
+\Longrightarrow
+x_j=0
+\Longrightarrow
+\Rea s_j=\frac12.
+}
+\label{eq:eventwise-zero-location-chain}
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+The lineage-genome theorem, Theorem~\ref{thm:permanent-origin-ledger}, gives the exact typed state
+\[
+\mathfrak L_j=(\mathfrak z_\circ;\mathfrak z_j;\mathscr G_j;\mathcal X_j),
+\]
+with the same ontological origin \(\mathfrak z_\circ\), a new current lineage event \(\mathfrak z_j\), and the complete inherited genome \(\mathscr G_j\).  Exact terminal transport preserves the writer-zero coordinate and multiplicity, so the zero-origin entry \(t_{\rm zero}=0\) remains in that inherited genome.  The reconstruction begins with the neutral descendant \eqref{eq:neutral-descendant-proof} and reads \(\mathscr G_j\) through the prime, integer, eta, xi, and completed realizations.  The origin-preserving chain \eqref{eq:origin-zero-chain} carries the inherited writer origin to the completed origin of the active readout.
+
+For the current lineage zero \(\mathfrak z_j\), the exact writer translation \eqref{eq:event-coordinate-dictionary} gives
+\[
+t_{\rm bal}^{(j)}=-x_j,
+\qquad
+\tau_{\rm root}^{(j)}=0.
+\]
+The inherited origin entry therefore reads as
+\[
+0=t_{\rm zero}=t_{\rm bal}^{(j)}=-x_j.
+\]
+Hence \(x_j=0\), and the completed chart \(s_j=1/2+x_j+iT_j\) gives \(\Rea s_j=1/2\).
+\end{proof}
+
+\begin{corollary}[Completed-divisor center support and the Riemann Hypothesis]
+\label{cor:permanent-origin-eventwise-center-support}
+Theorem~\ref{thm:ontology-completed-zero-location-synthesis} holds for every completed lineage zero, hence
+\begin{equation}
+\boxed{
+\forall \mathfrak z_j\in\operatorname{supp}\Zcomp:\quad
+x_j=0,
+\qquad
+\Rea s_j=\frac12.
+}
+\label{eq:all-event-center-support}
+\end{equation}
+Therefore
+\begin{equation}
+\boxed{\Zcomp=\Zctr.}
+\label{eq:direct-center-support}
+\end{equation}
+By the classical bridge \eqref{eq:zero-bridge}, every nontrivial zero of \(\zeta\) has real part \(1/2\).
+\end{corollary}
+
+\begin{corollary}[Lineage-genome event-location form]
+\label{thm:receipt-location-rigidity}
+For every completed lineage zero \(\mathfrak z_j\in\operatorname{supp}\Zcomp\),
+\begin{equation}
+\boxed{
+t_{\rm bal}^{(j)}=t_{\rm zero}
+\iff
+t_{\rm bal}^{(j)}=0
+\iff
+x_j=0
+\iff
+\Rea s_j=\frac12.
+}
+\label{eq:receipt-location-equivalence}
+\end{equation}
+Accordingly,
+\begin{equation}
+\boxed{
+\Zcomp=\Zctr
+\iff
+\forall \mathfrak z_j\in\operatorname{supp}\Zcomp:\quad
+t_{\rm bal}^{(j)}=t_{\rm zero}=0.
+}
+\label{eq:receipt-global-rigidity}
+\end{equation}
+\end{corollary}
+
+\section{Event-to-event receipt dynamics}\label{sec:event-dynamics}
+
+The direct zero-location theorem fixes the transverse location of every completed lineage event.  The receipt jet then gives the continuation/accumulation data between consecutive lineage zeros.  Those data are appended to the next event package, producing the next complete inherited genome.
+
+\begin{theorem}[Exact balance-line event accumulation]
+\label{thm:balance-event-accumulation}
+On the balance line define
+\begin{equation}
+\boxed{
+M_k(T):=(-1)^k\eta^{(k)}\!\left(\frac12+iT\right),
+\qquad k\ge0.
+}
+\label{eq:balance-moments}
+\end{equation}
+Then
+\begin{equation}
+\boxed{
+\frac{d}{dT}M_k(T)=-iM_{k+1}(T),
+\qquad
+M_k(T_b)=M_k(T_a)-i\int_{T_a}^{T_b}M_{k+1}(T)\,dT.
+}
+\label{eq:jet-accumulation}
+\end{equation}
+For an ordered sequence of completed events \(T_1<\cdots<T_N\),
+\begin{equation}
+\boxed{
+M_k(T_N)
+=M_k(T_1)+\sum_{j=1}^{N-1}\Delta_k^{(j)},
+\qquad
+\Delta_k^{(j)}:=-i\int_{T_j}^{T_{j+1}}M_{k+1}(T)\,dT.
+}
+\label{eq:event-telescope}
+\end{equation}
+In particular, for successive completed zeros \(T_a<T_b\),
+\begin{equation}
+\boxed{
+M_0(T_a)=M_0(T_b)=0,
+\qquad
+\int_{T_a}^{T_b}M_1(T)\,dT=0.
+}
+\label{eq:zero-zero-balance}
+\end{equation}
+Thus the next completed lineage event is reached with the complete inherited genome retained and enlarged, while the active jet is updated by the exact event-to-event transport law.
+\end{theorem}
+
+\begin{proof}
+Since \(s(T)=1/2+iT\), one has \(ds/dT=i\), and differentiation of \eqref{eq:balance-moments} gives \eqref{eq:jet-accumulation}.  Integration gives the interval identity, finite telescoping gives \eqref{eq:event-telescope}, and the case \(k=0\) with zero endpoints gives \eqref{eq:zero-zero-balance}.
+\end{proof}
+
+\begin{corollary}[Continuation--accumulation lineage recurrence]
+For consecutive lineage zeros \(\mathfrak z_j\) and \(\mathfrak z_{j+1}\), define the inter-event accumulation package
+\begin{equation}
+\boxed{
+\mathcal A_{j\to j+1}
+:=\bigl(\Delta_k^{(j)}\bigr)_{k\ge0},
+\qquad
+\Delta_k^{(j)}=-i\int_{T_j}^{T_{j+1}}M_{k+1}(T)\,dT.}
+\label{eq:accumulation-package}
+\end{equation}
+The complete typed package appended at the next lineage event may therefore be written
+\[
+\mathcal E_{j+1}
+=
+\bigl(\mathcal A_{j\to j+1};\mathfrak z_{j+1};\text{current event readouts}\bigr),
+\]
+and the lineage genome updates by
+\begin{equation}
+\boxed{
+\mathscr G_{j+1}
+=\mathscr G_j\cup\mathcal E_{j+1}.}
+\label{eq:accumulated-genome-update}
+\end{equation}
+Thus the recurrence is exactly
+\[
+\boxed{
+\begin{aligned}
+\text{same ontological origin}
+&\longrightarrow \text{continuation and accumulation}\\
+&\longrightarrow \text{new lineage event}\\
+&\longrightarrow \text{complete inherited accumulated genome}.
+\end{aligned}}
+\]
+\end{corollary}
+
+\section{Equivalent completed-contact formulation}\label{sec:contact}
+
+The direct receipt theorem has established \(\Zcomp=\Zctr\).  The completed-current machinery gives an equivalent transverse formulation of that same center-support statement.
+
+Define
+\begin{equation}
+\boxed{
+J_{\rm amp}(x,T)
+:=\frac12\partial_x|F(x,T)|^2,
+\qquad
+K_{\rm tr}(x,T)
+:=\partial_xJ_{\rm amp}(x,T).}
+\label{eq:current}
+\end{equation}
+Where \(F\ne0\), put
+\[
+\rho:=\Rea\frac{F_x}{F}.
+\]
+The completed second-order charge satisfies
+\begin{equation}
+\boxed{K_{\rm tr}=|C_{\rm comp}|^2\mathcal G_{\rm comp}.}
+\label{eq:charge}
+\end{equation}
+At a regular zero-free completed contact, \(F\ne0\) and \(J_{\rm amp}=0\), and
+\begin{equation}
+\boxed{
+\mathcal G_{\rm comp}=|M_0|^2\rho_x,
+\qquad
+K_{\rm tr}=|F|^2\rho_x.}
+\label{eq:contact-sign}
+\end{equation}
+Hence
+\begin{equation}
+\boxed{
+K_{\rm tr}>0
+\iff
+\rho_x>0
+\iff
+\mathcal G_{\rm comp}>0.}
+\label{eq:sign-equivalence}
+\end{equation}
+
+Define
+\begin{equation}
+\boxed{
+\Cminus
+:=
+\left\{
+(x,T):
+0\le x<\frac12,
+\ F(x,T)\ne0,
+\ J_{\rm amp}(x,T)=0,
+\ K_{\rm tr}(x,T)\le0
+\right\}.}
+\label{eq:Cminus}
+\end{equation}
+
+\begin{theorem}[Completed contact equivalences]
+\label{thm:exact-reduction}
+The following statements are equivalent:
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=2.3em]
+\item \(\Zcomp=\Zctr\);
+\item \(\Cminus=\varnothing\);
+\item every zero-free completed contact in \(0\le x<1/2\) satisfies \(\rho_x>0\);
+\item every such contact admits a finite canonical shift-Gram certificate with \(\Rea(c_N)-r_N>0\) for some \(N\).
+\end{enumerate}
+Every off-axis completed zero forces a member of \(\Cminus\).
+\end{theorem}
+
+\begin{proof}
+The first-exit theorem gives the off-axis-zero implication and
+\[
+\Zcomp=\Zctr\iff\Cminus=\varnothing.
+\]
+At a regular zero-free contact, \eqref{eq:contact-sign} identifies the sign of \(K_{\rm tr}\) with the sign of \(\rho_x\).  The canonical shift-Gram exhaustion gives
+\begin{equation}
+\boxed{
+\rho_x>0
+\iff
+\exists N\ge1:\ \Rea(c_N)-r_N>0.}
+\label{eq:finite-certificate}
+\end{equation}
+Combining these identities gives the equivalence.
+\end{proof}
+
+\begin{corollary}[Completed-contact consequences of the receipt proof]
+\label{cor:contact-consequences}
+By Corollary~\ref{cor:permanent-origin-eventwise-center-support},
+\[
+\boxed{\Cminus=\varnothing.}
+\]
+Therefore every zero-free completed contact satisfies
+\begin{equation}
+\boxed{
+\rho_x>0,
+\qquad
+K_{\rm tr}>0,
+\qquad
+\mathcal G_{\rm comp}>0,}
+\label{eq:contact-positive-consequence}
+\end{equation}
+and every such contact has a finite canonical certificate
+\begin{equation}
+\boxed{
+\exists N\ge1:\ \Rea(c_N)-r_N>0.}
+\label{eq:certificate-consequence}
+\end{equation}
+\end{corollary}
+
+\section{Companion native and geometric realizations}\label{sec:companion}
+
+The same strand has native phase-lock, throat, orbital-receipt, and hard-majorant readouts.  They are retained here because they expose the same cumulative state in different coordinates.
+
+\subsection{Universal adjacent-prime capture law}
+
+For adjacent primes \(p_n<p_{n+1}\), define
+\begin{equation}
+\boxed{
+\Theta_n^{\rm cap}=p_n^2+p_{n+1}^2,
+\qquad
+\mathcal T(p,q)=p^2+q^2.}
+\label{eq:capture}
+\end{equation}
+The primitive threshold is
+\begin{equation}
+\boxed{\mathcal T(2,3)=2^2+3^2=13.}
+\label{eq:13}
+\end{equation}
+For
+\[
+\dot\Delta_n
+=\varepsilon_n\bigl(R_n-\Theta_n^{\rm cap}\sin\Delta_n\bigr),
+\]
+the Riccati discriminant gives the locked, double-root capture/break, and slipping regimes, and the canonical adjacent-prime load lies in the stable principal locking range.
+
+\subsection{Completed throat and orbital receipt}
+
+At a simple completed zero \(s_j=1/2+i\gamma_j\),
+\[
+R_j^\eta(0)=0,
+\qquad
+(R_j^\eta)'(0)=M_1(\gamma_j)\ne0.
+\]
+With \(h_j=v-iu\), the catenoid realization is
+\begin{equation}
+\boxed{
+\Phi_j(u,v)
+=r_{0,j}(\cosh v\cos u,\cosh v\sin u,v),
+\qquad
+r_{0,j}=|M_1(\gamma_j)|>0.}
+\label{eq:catenoid}
+\end{equation}
+The throat is \(v=0\), and the receipt circle is
+\begin{equation}
+\boxed{
+\mathcal O_j^{\rm rec}
+=\left\{(\mathfrak I,\mathcal H_j;\Phi_j(u,0)):
+ u\in\R/2\pi\mathbb Z\right\}.}
+\label{eq:orbital-receipt}
+\end{equation}
+Along this circle the geometric phase changes while the inherited identity, \(+1\), half-coordinate, cumulative ledger, and matched throat radius remain fixed.
+
+\subsection{Native hard-majorant orientation}
+
+The native writer defines
+\begin{equation}
+\boxed{
+\mathfrak W_R
+:=
+\frac1{|r_1|}
+\int_0^\infty |\mathcal T(u)|(e^{Ru}-1)\,du.}
+\label{eq:WR}
+\end{equation}
+At \(R=3D_G(T)\),
+\begin{equation}
+\boxed{
+\mathfrak W_{3D_G}<\frac32
+\Longrightarrow
+J_{UV}<0
+\Longleftrightarrow
+\Omega_{\rm nat}>0.}
+\label{eq:hard-majorant}
+\end{equation}
+At a finite reset, with cumulative prefix \(S(u)\),
+\begin{equation}
+\boxed{
+\mathfrak W_R
+=
+\frac{\displaystyle\int_0^{b_q}|S(u)|(e^{Ru}-1)\,du}
+{|Qg|},
+\qquad
+r_1=-Qg.}
+\label{eq:reset-majorant}
+\end{equation}
+Together with \eqref{eq:sign-equivalence}, these formulas give the native and completed orientation readouts carried by the cumulative receipt.
+
+\section{Proof-dependency ledger}
+
+The table records the single direct proof spine first and then the equivalent contact and companion realizations.  Page references are those of the public \ONE{}/WS3A framework associated with Zenodo record 23175981 where available.
+
+\small
+\begin{longtable}{@{}p{0.06\textwidth}p{0.21\textwidth}p{0.10\textwidth}p{0.28\textwidth}p{0.22\textwidth}@{}}
+\toprule
+\textbf{ID} & \textbf{Source result} & \textbf{Pages} & \textbf{Exact content used} & \textbf{Logical role}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Source result} & \textbf{Pages} & \textbf{Exact content used} & \textbf{Logical role}\\
+\midrule
+\endhead
+R1 & Initialized event persistence / fixed half-coordinate & 10--11 & Retains \(\mathfrak z_\circ,+1,\ell_{\rm rec}=1/2\); density normalization also selects \(1/2\). & Initializes the single strand and its completed chart center.\\
+R2 & Exact terminal-address reset transport & Receipt architecture & \(\mathfrak R_{m+1}^{\rm in}(t)=e^{-\delta_m t}\mathfrak R_m(t)\); zero coordinate and multiplicity are preserved. & Carries the writer zero without displacement.\\
+R3 & Pinch/reset event package & Receipt architecture & \(t_{\rm zero}=0\), \(\mu=1\), with surviving first receipt. & Appends the distinguished zero-origin record.\\
+R4 & Ontological-origin lineage genome & Receipt architecture & \(\mathfrak L_j=(\mathfrak z_\circ;\mathfrak z_j;\mathscr G_j;\mathcal X_j)\), \(\mathscr G_j:=\mathcal H_j\), \(\mathscr G_{j+1}=\mathscr G_j\cup\mathcal E_{j+1}\). & Separates fixed origin, new lineage event, complete inherited genome, and active readout.\\
+R5 & Neutral analytic descendant and reconstruction & Receipt / analytic seam & \(P_T(Q_{\rm tail})_p=p^{-(1/2+iT)}\), \(D_0P_T=P_T\), then \(D_x\); prime \(\to\) integer \(\to\eta\to\xi\to F\). & Carries the same cumulative state into the completed analytic realization.\\
+R6 & Origin-preserving commutative zero-state chain & Completed writer map & \(\mathfrak R_q(0)=0\iff\mathfrak R_r^{\rm in}(0)=0\iff\eta(1/2+iT)=0\iff\xi(1/2+iT)=0\iff F(0,T)=0\), with multiplicity preserved. & Identifies the inherited writer origin with the completed origin.\\
+R7 & Completed balance/root coordinate dictionary & Completed writer map & \(\mathfrak R_{{\rm root},e}(\tau)=\mathfrak R_{{\rm bal},e}(\tau-x(e))\), \(t_{\rm bal}(e)=-x(e)\), \(\tau_{\rm root}(e)=0\). & Reads the current lineage event in its successive analytic charts.\\
+R8 & Inherited-genome completed-zero synthesis & Direct proof & For every lineage zero \(\mathfrak z_j\), the inherited origin entry reads as \(t_{\rm bal}^{(j)}=t_{\rm zero}=0\Rightarrow x_j=0\Rightarrow\Re s_j=1/2\). & Direct global zero-location theorem in lineage form.\\
+R9 & Classical identification bridge & 32--33 & \(\eta=(1-2^{1-s})\zeta\), \(\xi=C_{\rm comp}\eta\), \(F(x,T)=\xi(1/2+x+iT)\), with nonzero factors in the open strip. & Converts completed center support into the classical RH statement.\\
+W1 & Four-State Walsh Edge-Operator Theorem & This paper, Sec.~\ref{sec:walsh-transition} & Six weighted edges split into three perfect matchings; \(\mathcal C_j=2P_j-1\); exact formula for \(H^{\mathsf T}KH\); off-diagonal defect norm \(\sqrt{\mathfrak d_1^2+\mathfrak d_2^2+\mathfrak d_3^2}\). & Supplies the complete local transition algebra of a four-state active realization.\\
+W2 & Transition simplex / correlation plane & This paper, Sec.~\ref{sec:walsh-transition} & \(\mathbf P\in\Delta^2\), \(\boldsymbol{\mathcal C}=2\mathbf P-\mathbf1\), and \(\sum_j\mathcal C_j=-1\). & Gives intrinsic geometry for transition allocation.\\
+W3 & Involution fixed subspace / typed readouts & This paper, Sec.~\ref{sec:walsh-transition} & \(\chi_j\circ\sigma=-\chi_j\Rightarrow\mu_j=0\); \((\boldsymbol\mu,\mathbf P,\mathbf O)\) are state, transition, and ordered-organization readouts attached to \(\mathfrak S_\alpha\). & Adds symmetry and transition structure to the active realization while preserving the global identity/genealogy architecture.\\
+E1 & Completed-jet continuation/accumulation & Receipt architecture & \(dM_k/dT=-iM_{k+1}\), \(\mathcal A_{j\to j+1}=(\Delta_k^{(j)})_{k\ge0}\), and \(\mathscr G_{j+1}=\mathscr G_j\cup\mathcal E_{j+1}\). & Gives exact continuation from one lineage zero to the next and enlargement of the inherited genome.\\
+E2 & Completed contact equivalence & 64--69 & \(\Zcomp=\Zctr\iff\Cminus=\varnothing\iff\rho_x>0\) at every zero-free contact \(\iff\) finite positive shift-Gram certificate. & Equivalent transverse formulation of the direct center-support theorem.\\
+E3 & Adjacent-prime capture / primitive threshold & 16--18 & \(\Theta_n^{\rm cap}=p_n^2+p_{n+1}^2\), \(\mathcal T(2,3)=13\), canonical stable lock. & Native phase-dynamic realization of the same strand.\\
+E4 & Completed throat / orbital receipt & 34--38 & \(r_{0,j}=|M_1(\gamma_j)|>0\), catenoid throat and fixed-genealogy receipt circle. & Geometric realization of completed event data.\\
+E5 & Native hard-majorant orientation & 70--73 & \(\mathfrak W_{3D_G}<3/2\Rightarrow J_{UV}<0\Longleftrightarrow\Omega_{\rm nat}>0\), with inherited weighted burden. & Quantitative native orientation realization.\\
+\bottomrule
+\end{longtable}
+\normalsize
+
+\section{Reviewer route in six lines}
+
+Let \(s_0\) be an arbitrary nontrivial zeta zero and write
+\[
+s_0=\frac12+x_0+iT_0.
+\]
+The direct proof is
+\begin{equation}
+\boxed{
+\begin{aligned}
+\zeta(s_0)=0
+&\stackrel{\eqref{eq:zero-bridge}}{\Longrightarrow}
+F(x_0,T_0)=0,\\
+F(x_0,T_0)=0
+&\stackrel{\text{R4--R7}}{\Longrightarrow}
+\text{a lineage zero }\mathfrak z_j\text{ with genome }\mathscr G_j\ni(t_{\rm zero}=0),\\
+\text{origin-preserving readout}
+&\Longrightarrow
+t_{\rm bal}^{(j)}=t_{\rm zero}=0,\\
+t_{\rm bal}^{(j)}=-x_0
+&\Longrightarrow x_0=0,\\
+x_0=0
+&\Longrightarrow \Rea s_0=\frac12,\\
+s_0\ \text{arbitrary}
+&\Longrightarrow \Zcomp=\Zctr\Longrightarrow\mathrm{RH}.
+\end{aligned}}
+\label{eq:reviewer-route}
+\end{equation}
+
+The completed-contact image of the same conclusion is
+\begin{equation}
+\boxed{
+\begin{aligned}
+\Zcomp=\Zctr
+&\Longleftrightarrow \Cminus=\varnothing\\
+&\Longleftrightarrow \rho_x>0\ \text{at every zero-free contact}\\
+&\Longleftrightarrow \forall\text{ contacts }\exists N:\ \Rea(c_N)-r_N>0.
+\end{aligned}}
+\label{eq:contact-reviewer-route}
+\end{equation}
+Thus the receipt theorem supplies the zero-location conclusion, while the contact, Gram, phase-lock, and geometric formulas are coordinated readouts of that same single-strand state.  The Walsh edge-operator theorem resolves the local four-state transition layer of an active realization into preserved-channel mass, correlation coordinates, and complementary-edge defect without lengthening the six-line zero-location chain.
+
+\section{Conclusion}
+
+The proof has one ontological origin, an ordered sequence of lineage zeros, and one direct zero-location chain.  The initialized strand carries
+\[
+\boxed{\mathfrak z_\circ,+1,\ell_{\rm rec}=\frac12,}
+\]
+exact reset transport preserves the writer-zero coordinate and multiplicity, and the reset package records
+\[
+\boxed{t_{\rm zero}=0.}
+\]
+For the \(j\)-th completed lineage zero the mathematical state is
+\[
+\boxed{
+\mathfrak L_j=(\mathfrak z_\circ;\mathfrak z_j;\mathscr G_j;\mathcal X_j),}
+\]
+meaning the same ontological origin, a new lineage event, the complete inherited genome through that event, and its current active readout.  Continuation accumulates exact inter-event receipt data and updates
+\[
+\boxed{\mathscr G_j\subseteq\mathscr G_{j+1}.}
+\]
+The prime, integer, eta, xi, and completed reconstructions read each current lineage event from that inherited genome.  Origin-preserving reconstruction carries the inherited zero-origin entry to the balance-centered origin of the current lineage event:
+\[
+\boxed{t_{\rm bal}^{(j)}=t_{\rm zero}=0.}
+\]
+The balance/root coordinate dictionary is
+\[
+\boxed{
+t_{\rm bal}^{(j)}=-x_j,
+\qquad
+\tau_{\rm root}^{(j)}=0,}
+\]
+so every completed lineage zero satisfies
+\[
+\boxed{x_j=0,
+\qquad
+\Rea s_j=\frac12.}
+\]
+Hence
+\[
+\boxed{\Zcomp=\Zctr.}
+\]
+Through
+\[
+\eta(s)=(1-2^{1-s})\zeta(s),
+\qquad
+\xi(s)=C_{\rm comp}(s)\eta(s),
+\qquad
+F(x,T)=\xi\!\left(\frac12+x+iT\right),
+\]
+with nonzero connecting factors in the open strip, this is the classical statement
+\[
+\boxed{
+\zeta(s)=0,\quad 0<\Rea s<1
+\Longrightarrow
+\Rea s=\frac12.}
+\]
+
+At the local transition layer, every four-state active realization carries the exact Walsh decomposition
+\[
+\boxed{
+\mathbf P\in\Delta^2,\qquad
+\mathcal C_j=2P_j-1,\qquad
+\sum_{j=1}^3\mathcal C_j=-1,
+}
+\]
+together with
+\[
+\boxed{
+\left\|\operatorname{offdiag}(H^{\mathsf T}KH)\right\|_F
+=
+\sqrt{\mathfrak d_1^2+\mathfrak d_2^2+\mathfrak d_3^2}.
+}
+\]
+Thus state center, transition allocation, and ordered organization are read separately as
+\[
+\boxed{
+(\boldsymbol\mu_\alpha,\mathbf P_\alpha,\mathbf O_\alpha)
+}
+\]
+from the same active realization \(\mathcal X_\alpha\), while the persistent identity and cumulative receipt genealogy remain the global organizing objects.
+
+The contact-current, shift-Gram, adjacent-prime phase-lock, receipt-jet, catenoid, orbital-receipt, hard-majorant, and Walsh transition formulas remain in the paper as exact companion realizations of the same cumulative strand.
+
+\begin{thebibliography}{9}
+
+\bibitem{ONE}
+S. L. Onweller,
+\emph{ONE: Prime Numbers, DNA and Space-Time -- The Cartographer's Lantern},
+Version v4, Zenodo, 5 October 2026,
+DOI: \href{https://doi.org/10.5281/zenodo.23175981}{10.5281/zenodo.23175981}.
+The record supplies the \ONE{} publication package and the supporting \texttt{WS3A\_MATHEMATICAL\_MASTER.pdf/.tex}.
+
+\bibitem{Bombieri}
+E. Bombieri,
+\emph{The Riemann Hypothesis},
+in \emph{The Millennium Prize Problems},
+Clay Mathematics Institute / American Mathematical Society.
+
+\bibitem{ClayRH}
+Clay Mathematics Institute,
+\emph{Riemann Hypothesis}, Millennium Prize Problem,
+\href{https://www.claymath.org/millennium/Riemann-Hypothesis/}{claymath.org/millennium/Riemann-Hypothesis/}.
+
+\bibitem{Titchmarsh}
+E. C. Titchmarsh, revised by D. R. Heath-Brown,
+\emph{The Theory of the Riemann Zeta-Function}, 2nd ed.,
+Clarendon Press, Oxford, 1986.
+
+\end{thebibliography}
+
+\end{document}

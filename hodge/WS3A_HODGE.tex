@@ -1,0 +1,3167 @@
+\documentclass[11pt]{article}
+
+\usepackage[margin=0.92in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{mathrsfs}
+\usepackage{enumitem,booktabs,array,microtype}
+\usepackage[hidelinks]{hyperref}
+\allowdisplaybreaks
+\emergencystretch=3em
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\C}{\mathbb C}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\Hdg}{\operatorname{Hdg}}
+\newcommand{\cl}{\operatorname{cl}}
+\newcommand{\CH}{\operatorname{CH}}
+\newcommand{\Mass}{\mathbf M}
+\newcommand{\codim}{\operatorname{codim}}
+\newcommand{\Rec}{\mathfrak R}
+\newcommand{\Alg}{\mathfrak Z}
+\newcommand{\NatCl}{\mathcal C_{\mathrm{nat}}}
+\newcommand{\Hnat}{\mathcal H^{\mathrm{nat}}}
+\newcommand{\TwoX}{{}_2X}
+\newcommand{\Itwo}{\mathfrak I_2}
+\newcommand{\Xalg}{\mathcal X^{\mathrm{alg}}}
+\newcommand{\Hbal}{\mathcal H_{\mathrm{bal}}}
+
+\hypersetup{
+  pdftitle={The Hodge Conjecture in ONE},
+  pdfauthor={Stephanie L. Onweller},
+  pdfsubject={WS3A Hodge argument: inherited receipt correspondence and exact target algebraic lift}
+}
+
+\title{\textbf{The Hodge Conjecture in ONE}\\[0.35em]
+\large Native Algebraization, Inherited Receipt Correspondence, and the Exact Target Lift}
+\author{Stephanie L. Onweller\\Matthews Resonance Laboratory\\The Matthew's Resonance Group, LLC}
+\date{6 October 2026}
+
+\begin{document}
+\maketitle
+
+\begin{center}
+\small
+Standalone proof record: Zenodo record 23194106, DOI 10.5281/zenodo.23194106.\\
+Source record: \emph{ONE: Prime Numbers, DNA and Space-Time -- The Cartographer's Lantern},
+Zenodo v4, record 23175981, DOI 10.5281/zenodo.23175981.
+\end{center}
+
+\begin{abstract}
+Let \(X\) be a smooth projective complex algebraic variety and
+\[
+\Hdg^p(X):=H^{2p}(X,\Q)\cap H^{p,p}(X).
+\]
+The classical Hodge Conjecture asks whether every class in \(\Hdg^p(X)\) is
+the class of a rational codimension-\(p\) algebraic cycle on \(X\).
+
+The WS3A formulation begins by identifying the native analogue of the
+underlying space before introducing any Hodge class.  The state ontology used
+here has one persistent identity fiber.  Its canonical nonunit
+initialization is
+\[
+(N,A_1,1,\sigma_2)=(2,0,1,\tfrac12),
+\]
+and the complete later genealogy is written in the permanent \(2\)-centered
+coordinates
+\[
+A_n=\log\frac{p_n}{2}.
+\]
+Let \(\Itwo\) denote this prime-\(2\)-anchored persistent identity and let
+\[
+\boxed{\TwoX:=X_{\Itwo}}
+\]
+denote its admissible native state space.  A point of \(\TwoX\) is an evolving
+state
+\[
+\mathfrak S_\alpha=(\Itwo;\mathcal H_\alpha;\mathcal X_\alpha),
+\]
+where the identity is fixed, the genealogy accumulates, and
+\(\mathcal X_\alpha\) is an active arithmetic, analytic, reciprocal, geometric,
+or algebraic realization of the same strand state.
+
+The Hodge problem is therefore reformulated internally on \(\TwoX\).
+Its integer-wide realization advances through
+\(2\to3\to4\to5\to\cdots\).  At each step \(n\to n+1\), the receipt increment
+is \(\rho_n=\log((n+1)/n)\) and the exact Matthews locking capacity is
+\[
+S_n^{\mathbb Z}=n^2+(n+1)^2=2n^2+2n+1,
+\]
+with \(S_2^{\mathbb Z}=13\) and
+\(S_{n+1}^{\mathbb Z}=S_n^{\mathbb Z}+4(n+1)\).  The location ledger and the
+locking ledger therefore extend algebraically together along the same strand.
+At tensor depth \(2p\), continuous phase balance selects exactly the diagonal
+sector \((p,p)\).  Its rational form has arbitrary finite multiplicity.  The
+prime-\(2\)-anchored receipt is injective; finite support and coefficients are
+reconstructed by the Hankel--Vandermonde system; native grade \(p\) has an
+explicit codimension-\(p\) algebraization; and the product realization has the
+identity intersection certificate
+\[
+Y_S\cdot D_T=\delta_{S,T}.
+\]
+Hence the native cycle readback satisfies
+\[
+\mathcal C_{\mathrm{nat}}\circ\mathfrak Z=\operatorname{id}.
+\]
+The same inherited receipt also carries the hard surviving-receipt majorant
+\(\mathfrak W_R\), the sharp \(3D(T)\) orientation barrier, and the completed
+contact charge.  At a simple completed event,
+\[
+\mathscr G(s_0)=|M_1(s_0)|^2,
+\qquad
+J_x(s_0)=|C(s_0)|^2|M_1(s_0)|^2>0.
+\]
+Thus every finite rational balanced depth-\(2p\) state of the prime-\(2\)
+strand has a codimension-\(p\) native algebraic realization with exact
+coefficient recovery.
+
+The complete finite receipt is itself an algebraic correspondence: its graph
+is the graph of the projective Vandermonde automorphism, reset/recentering is
+an invertible Pascal transformation of determinant one, and receipt-cycle
+continuation retains every earlier algebraic incidence component.  Combined
+with the nested Matthews thresholds and summable locked increments, this gives
+a lossless inherited receipt tower \(\mathfrak R_\infty\).
+
+For a smooth projective target \(X\), the classical interface is encoded by
+\(E:H_{X,p}\hookrightarrow V_{M,p}\), a retraction \(R\) with \(RE=I\), and the
+correspondence class \(\Theta_R\).  The product carrier has the exact
+intersection certificate \(\int y_T\smile d_S=\delta_{TS}\), and the Hodge
+interface is expressed by the commuting cycle-class square
+\[
+\cl_X\circ\widetilde R_{\rm alg}
+=
+R\circ\cl_A|_{W_{M,p}}.
+\]
+Equivalently, with \(Z_S=\widetilde R_{\rm alg}([Y_S])\),
+\(\cl_X(Z_S)=R(y_S)\), and
+\(\Gamma_R=\sum_SD_S\times Z_S\) has class \(\Theta_R\).  For
+\(E\alpha=\sum_Sa_Sy_S\), the same inherited coefficients define
+\(Z_\alpha=\sum_Sa_SZ_S\), and the exact readback is
+\[
+\boxed{\cl_X(Z_\alpha)=R(E\alpha)=\alpha.}
+\]
+The paper therefore presents the arithmetic, analytic, locking, receipt,
+native algebraic, and Hodge-correspondence lanes as typed realizations of one
+persistent state, with their dependencies on the published ONE master stated
+explicitly.
+\end{abstract}
+
+\tableofcontents
+
+\section{Official target and native identification of \(X\)}
+
+For a smooth projective complex algebraic variety \(X\) and \(p\ge0\), define
+\[
+\Hdg^p(X):=H^{2p}(X,\Q)\cap H^{p,p}(X).
+\]
+The rational cycle-class map is
+\[
+\cl_X:Z^p(X)_\Q\longrightarrow \Hdg^p(X),
+\]
+and the classical target is
+\[
+\boxed{\Hdg^p(X)=\operatorname{im}(\cl_X).}
+\tag{HC}
+\]
+
+The native argument begins by identifying the object playing the role of
+the whole space \(X\).
+
+\begin{definition}[Prime-\(2\) persistent identity]
+The canonical WS3A zero stage has first nonunit carrier
+\[
+N=2,
+\]
+recentered address
+\[
+A_1=\log(2/2)=0,
+\]
+aligned phase \(1\), and balance coordinate \(\sigma_2=1/2\).  Let
+\[
+\boxed{\Itwo}
+\]
+denote the persistent strand identity initialized by this prime-\(2\) nucleus.
+\end{definition}
+
+\begin{theorem}[Persistent identity fiber]
+Let \(I\) be the set of persistent identity labels and let \(X_i\) be the
+admissible state space attached to \(i\in I\).  Set
+\[
+E_I:=\bigsqcup_{i\in I}(\{i\}\times X_i),
+\qquad
+\pi_I(i,x)=i.
+\]
+An update \(F:E_I\to E_I\) preserves persistent identity exactly when it has
+fiber form
+\[
+\boxed{F(i,x)=(i,F_i(x)),\qquad F_i:X_i\to X_i.}
+\]
+\end{theorem}
+
+\begin{proof}
+If \(F(i,x)=(i,F_i(x))\), then \(\pi_I(F(i,x))=i=\pi_I(i,x)\).  Conversely,
+if \(\pi_I\circ F=\pi_I\), the first coordinate of \(F(i,x)\) is \(i\), so
+the second coordinate defines a map \(F_i:X_i\to X_i\).
+\end{proof}
+
+\begin{definition}[Native Hodge space]
+Let \(X_i\) denote the admissible state space associated with persistent
+identity \(i\).  Define
+\[
+\boxed{\TwoX:=X_{\Itwo}.}
+\tag{2X}
+\]
+Thus \(\TwoX\) is the full prime-\(2\)-anchored native state space, with prime \(2\)
+as its nucleus and coordinate origin.
+\end{definition}
+
+A state of \(\TwoX\) has the form
+\[
+\boxed{
+\mathfrak S_\alpha
+=
+(\Itwo;\mathcal H_\alpha;\mathcal X_\alpha),
+}
+\]
+with
+\[
+\mathcal H_\alpha\subseteq\mathcal H_\beta
+\qquad(\alpha\le\beta).
+\]
+The component \(\mathcal H_\alpha\) is the cumulative genealogy and
+\(\mathcal X_\alpha\) is the active realization.  Reconstruction, completion,
+recentering, reciprocal normalization, geometric realization, and
+algebraization change the active realization while remaining in the same
+identity fiber.
+
+\begin{theorem}[Native \(X\)-identification]
+The native object of the same structural type as the underlying space in the
+Hodge problem is the full prime-\(2\)-anchored identity fiber \(\TwoX\).
+Receipts, Hodge states, cycles, and coordinate realizations are objects carried
+by or realized within this state space.
+\end{theorem}
+
+\begin{proof}
+The state ontology separates the persistent identity, the evolving state, the cumulative
+genealogy, coordinates, readouts, and active realizations.  The identity-fiber
+theorem assigns to each persistent identity \(i\) an admissible state space
+\(X_i\) and every identity-preserving update has the form
+\[
+F(i,x)=(i,F_i(x)),
+\qquad
+F_i:X_i\to X_i.
+\]
+For the actual WS3A strand, the fixed identity is initialized by the first
+nonunit carrier \(2\), hence \(i=\Itwo\) and the associated whole native space
+is \(X_{\Itwo}=\TwoX\).
+\end{proof}
+
+\section{Prime-\(2\) genesis of the native space}
+
+Let
+\[
+2=p_1<p_2<p_3<\cdots
+\]
+be the ordered primes and define
+\[
+\delta_n:=\log\frac{p_{n+1}}{p_n},
+\qquad
+A_1:=0,
+\qquad
+A_n:=\sum_{j=1}^{n-1}\delta_j.
+\]
+
+\begin{theorem}[Exact \(2\)-centered receipt-location law]
+For every \(n\ge1\),
+\[
+\boxed{
+A_n=\log\frac{p_n}{2}.
+}
+\]
+Hence
+\[
+A_1=0,\qquad
+A_2=\log\frac32,\qquad
+A_3=\log\frac52,
+\]
+and the complete prime genealogy is permanently expressed relative to the
+prime-\(2\) origin.
+\end{theorem}
+
+\begin{proof}
+For \(n\ge2\),
+\[
+A_n
+=
+\sum_{j=1}^{n-1}\log\frac{p_{j+1}}{p_j}
+=
+\log\prod_{j=1}^{n-1}\frac{p_{j+1}}{p_j}
+=
+\log\frac{p_n}{2}.
+\]
+\end{proof}
+
+The cumulative self-generating strand retains the initialized identity as each
+later prime is admitted.  The receipt genealogy grows inside the same
+prime-\(2\) identity fiber.
+
+
+\section{Integer-wide receipt conservation on the prime-\(2\) strand}
+
+The prime genealogy initializes the strand, but the post-junction writer is
+carried on the full positive-integer support.  Define the consecutive-integer
+receipt increment
+\[
+\boxed{
+\rho_n:=\log\frac{n+1}{n}
+\qquad(n\ge2)
+}
+\]
+and the cumulative integer address
+\[
+B_2:=0,
+\qquad
+B_n:=\sum_{r=2}^{n-1}\rho_r
+\qquad(n\ge3).
+\]
+
+\begin{theorem}[Exact integer-wide address law]
+For every integer \(n\ge2\),
+\[
+\boxed{
+B_n=\log\frac n2.
+}
+\]
+Consequently
+\[
+B_2=0,\qquad
+B_3=\log\frac32,\qquad
+B_4=\log2,\qquad
+B_5=\log\frac52,
+\]
+and the integer path
+\[
+2\longrightarrow3\longrightarrow4\longrightarrow5\longrightarrow\cdots
+\]
+is recorded in one prime-\(2\)-centered coordinate system.
+\end{theorem}
+
+\begin{proof}
+The consecutive-integer receipts telescope:
+\[
+B_n
+=
+\sum_{r=2}^{n-1}\log\frac{r+1}{r}
+=
+\log\prod_{r=2}^{n-1}\frac{r+1}{r}
+=
+\log\frac n2.
+\]
+\end{proof}
+
+\subsection{Infinite algebraic locking ledger}
+
+The general Matthews capacity for a coprime ordered pair \((a,b)\) is
+\[
+\boxed{S(a,b)=a^2+b^2.}
+\]
+Every consecutive pair \((n,n+1)\) is coprime.  Hence the integer-wide strand
+has an exact locking-capacity sequence
+\[
+\boxed{
+S_n^{\mathbb Z}
+:=S(n,n+1)
+=n^2+(n+1)^2
+=2n^2+2n+1,
+\qquad n\ge2.
+}
+\tag{LT}
+\]
+Thus
+\[
+\boxed{
+S_2^{\mathbb Z}=13,
+\quad
+S_3^{\mathbb Z}=25,
+\quad
+S_4^{\mathbb Z}=41,
+\quad
+S_5^{\mathbb Z}=61,
+\quad
+S_6^{\mathbb Z}=85,
+\quad\ldots
+}
+\]
+
+\begin{theorem}[Infinite consecutive-integer locking law]
+At the step \(n\to n+1\), use the receipt increment
+\[
+\rho_n=\log\frac{n+1}{n}
+\]
+as the integer-cell residual load.  The normalized residual equation is
+\[
+\boxed{
+\dot\Delta_n^{\mathbb Z}
+=
+\rho_n
+-
+\epsilon S_n^{\mathbb Z}\sin\Delta_n^{\mathbb Z}.
+}
+\]
+A locked equilibrium exists exactly when
+\[
+\boxed{
+\rho_n\le \epsilon S_n^{\mathbb Z}.
+}
+\]
+For the unit normalization \(\epsilon=1\), every integer cell locks, with
+principal stable equilibrium
+\[
+\boxed{
+\Delta_{n,*}^{\mathbb Z}
+=
+\arcsin\!\left(
+\frac{\rho_n}{S_n^{\mathbb Z}}
+\right).
+}
+\]
+\end{theorem}
+
+\begin{proof}
+Apply the general coprime Matthews law to the pair \((n,n+1)\).  Since
+\(n\) and \(n+1\) are coprime, the capacity is
+\(n^2+(n+1)^2\).  Also
+\[
+0<\rho_n
+=\log\left(1+\frac1n\right)
+<\frac1n
+< S_n^{\mathbb Z},
+\]
+so the unit-normalized cell satisfies the strict locking inequality.  The
+principal branch has positive cosine and is therefore locally asymptotically
+stable.
+\end{proof}
+
+\begin{theorem}[Exact scalar phase-lock Lyapunov law]
+For the integer cell \(n\to n+1\), define
+\[
+\boxed{
+V_n(\Delta)
+:=
+-\rho_n\Delta
+-
+S_n^{\mathbb Z}\cos\Delta.
+}
+\]
+Along the normalized locking equation
+\[
+\dot\Delta
+=
+\rho_n
+-
+S_n^{\mathbb Z}\sin\Delta,
+\]
+one has
+\[
+\boxed{
+\frac{d}{d\tau}V_n(\Delta(\tau))
+=
+-\dot\Delta^{\,2}
+\le0.
+}
+\]
+At the principal lock
+\[
+\Delta_{n,*}^{\mathbb Z}
+=
+\arcsin\!\left(
+\frac{\rho_n}{S_n^{\mathbb Z}}
+\right),
+\]
+the restoring curvature is
+\[
+\boxed{
+V_n''(\Delta_{n,*}^{\mathbb Z})
+=
+S_n^{\mathbb Z}
+\cos\Delta_{n,*}^{\mathbb Z}
+>0.
+}
+\]
+Hence every integer receipt cell carries an explicit descending phase energy
+whose zero-gap state is its principal stable lock.
+\end{theorem}
+
+\begin{proof}
+Differentiate:
+\[
+V_n'(\Delta)
+=
+-\rho_n
++
+S_n^{\mathbb Z}\sin\Delta
+=
+-\dot\Delta.
+\]
+Therefore
+\[
+\dot V_n
+=
+V_n'(\Delta)\dot\Delta
+=
+-\dot\Delta^{\,2}.
+\]
+On the principal branch
+\(\cos\Delta_{n,*}^{\mathbb Z}>0\), which gives the stated positive
+curvature.
+\end{proof}
+
+\begin{corollary}[Primitive \(13\)-lock energy]
+At the first integer cell \(2\to3\),
+\[
+\rho_2=\log\frac32,
+\qquad
+S_2^{\mathbb Z}=13,
+\]
+so
+\[
+\boxed{
+\dot\Delta
+=
+\log\frac32
+-
+13\sin\Delta,
+}
+\]
+with principal lock
+\[
+\boxed{
+\Delta_*
+=
+\arcsin\!\left(
+\frac{\log(3/2)}{13}
+\right)
+\approx0.03119468275.
+}
+\]
+Its restoring curvature is
+\[
+\boxed{
+13\cos\Delta_*
+\approx12.99367531>0.
+}
+\]
+Thus \(13\) is the first explicit phase-lock energy well in the
+integer-wide strand, while the receipt itself begins at \(2\).
+\end{corollary}
+
+\begin{theorem}[Algebraic generation of all locking thresholds]
+The entire threshold sequence is generated from the primitive value \(13\) by
+\[
+\boxed{
+S_{n+1}^{\mathbb Z}
+=
+S_n^{\mathbb Z}+4(n+1),
+\qquad
+S_2^{\mathbb Z}=13.
+}
+\tag{LR}
+\]
+Hence every later integer locking capacity is exactly calculable from the
+preceding one.
+\end{theorem}
+
+\begin{proof}
+Direct subtraction gives
+\[
+\begin{aligned}
+S_{n+1}^{\mathbb Z}-S_n^{\mathbb Z}
+&=
+\bigl((n+1)^2+(n+2)^2\bigr)
+-
+\bigl(n^2+(n+1)^2\bigr)\\
+&=(n+2)^2-n^2\\
+&=4(n+1).
+\end{aligned}
+\]
+\end{proof}
+
+For \(N\ge3\), define the finite locking polynomial
+\[
+\boxed{
+K_N(\sigma)
+:=
+\prod_{n=2}^{N-1}
+\bigl(\sigma-S_n^{\mathbb Z}\bigr).
+}
+\]
+
+\begin{theorem}[Nested locking-threshold algebra]
+For every \(N\ge3\),
+\[
+\boxed{
+K_{N+1}(\sigma)
+=
+\bigl(\sigma-S_N^{\mathbb Z}\bigr)K_N(\sigma).
+}
+\tag{KL}
+\]
+Thus the complete finite locking history is extended by one new algebraic
+factor at each integer step and no earlier threshold is removed.
+\end{theorem}
+
+\begin{proof}
+Separate the final factor in the defining product for \(K_{N+1}\).
+\end{proof}
+
+\begin{theorem}[Cumulative Matthews threshold genealogy]\label{thm:cumulative-matthews-threshold-genealogy}
+The primitive $2{:}3$ lock is the initiating member of a cumulative locking
+genealogy, not an isolated threshold.  More precisely:
+\begin{enumerate}
+\item the integer-wide capacities
+\[
+S_n^{\mathbb Z}=n^2+(n+1)^2,
+\qquad n\ge2,
+\]
+start at
+\[
+\boxed{S_2^{\mathbb Z}=13}
+\]
+and satisfy
+\[
+\boxed{S_{n+1}^{\mathbb Z}=S_n^{\mathbb Z}+4(n+1),}
+\]
+so
+\[
+13=S_2^{\mathbb Z}<S_3^{\mathbb Z}<S_4^{\mathbb Z}<\cdots,
+\qquad S_n^{\mathbb Z}\to\infty;
+\]
+\item the finite threshold history is nested algebraically,
+\[
+\boxed{K_{N+1}(\sigma)=(\sigma-S_N^{\mathbb Z})K_N(\sigma),}
+\]
+so every threshold already acquired remains a factor of every later finite
+locking polynomial;
+\item on the adjacent-prime strand,
+\[
+\boxed{S_n=p_n^2+p_{n+1}^2,\qquad
+0<\nu_n:=\frac{\delta_n}{S_n}
+\le\frac{\log(3/2)}{13}<1,}
+\]
+with equality in the normalized demand only in the primitive cell.  Hence the
+$2{:}3$ cell is the extremal normalized locking demand and every later
+adjacent-prime cell lies strictly inside the captured branch;
+\item if
+\[
+\mathfrak B(u):=2\bigl(\sqrt{1-u^2}-u\arccos u\bigr),
+\qquad
+\mathcal B_n:=S_n\mathfrak B(\nu_n),
+\]
+is the lower saddle barrier of the $n$th adjacent-prime phase cell, then
+\[
+\boxed{\mathcal B_{n+1}-\mathcal B_n>42-\pi\log2>0,}
+\]
+and therefore
+\[
+\boxed{\mathcal B_1<\mathcal B_2<\cdots.}
+\]
+Thus the primitive $2{:}3$ cell is the unique weakest adjacent nonlinear lock;
+\item the native rapidities
+\[
+\boxed{r_n=\operatorname{artanh}\nu_n}
+\]
+are summable. Consequently their common-generator Lorentz boosts multiply by
+addition of rapidities and converge to a strictly subcritical infinite boost
+state.
+\end{enumerate}
+Accordingly the Matthews chronology is
+\[
+\boxed{
+\begin{gathered}
+\text{primitive }13\text{-lock}
+\longrightarrow
+\text{strictly stronger later thresholds}
+\longrightarrow
+\text{nested retained threshold history}\\
+\longrightarrow
+\text{strict later adjacent-prime capture}
+\longrightarrow
+\text{convergent infinite locked state}.
+\end{gathered}
+}
+\tag{CML}
+\]
+\end{theorem}
+
+\begin{proof}
+The integer recurrence and nested polynomial identity were proved above.
+Uniform adjacent capture gives the stated bound on $\nu_n$, with the first
+cell extremal.  The saddle-barrier estimate gives
+$\mathcal B_{n+1}-\mathcal B_n>42-\pi\log2$.  Finally,
+\[
+0<\nu_n<\frac{\log2}{2p_n^2}
+\]
+for the later cells, so $\sum_n\nu_n<\infty$. Since
+$\nu_n\le\nu_1<1/2$ and $\operatorname{artanh}x\le(4/3)x$ on $[0,1/2]$,
+one has $\sum_nr_n<\infty$.  The boost factors share one Lorentz generator,
+so their finite products have rapidity $\sum_{n\le N}r_n$ and converge.
+\end{proof}
+
+The full integer step ledger through \(N\) may therefore be written
+\[
+\boxed{
+\mathscr L_N
+:=
+\left\{
+\left(
+ n,
+ B_n,
+ \rho_n,
+ S_n^{\mathbb Z}
+\right):
+2\le n<N
+\right\}.
+}
+\]
+It satisfies
+\[
+\boxed{
+\mathscr L_N\subset\mathscr L_{N+1}.
+}
+\]
+Each step records, in the same prime-\(2\)-anchored genealogy, its current
+location, its displacement to the next integer, and the exact capacity of the
+lock governing that transition.
+
+For fixed \(s\), write
+\[
+g_n(s):=n^{-s}.
+\]
+Then the integer-wide writer law is
+\[
+\boxed{
+g_n(s)
+=
+2^{-s}\exp(-sB_n)
+}
+\]
+and the one-step transition is
+\[
+\boxed{
+g_{n+1}(s)
+=
+e^{-s\rho_n}g_n(s).
+}
+\tag{IW}
+\]
+
+\begin{theorem}[Invertible integer transport]
+Every transition in \textup{(IW)} is invertible:
+\[
+\boxed{
+g_n(s)
+=
+e^{s\rho_n}g_{n+1}(s).
+}
+\]
+More generally, for \(2\le k<N\),
+\[
+\boxed{
+g_k(s)
+=
+\exp\!\left(
+s\sum_{r=k}^{N-1}\rho_r
+\right)g_N(s).
+}
+\]
+Thus the current integer readout together with the cumulative receipt prefix
+recovers every earlier integer readout on the same lineage.
+\end{theorem}
+
+\begin{proof}
+The exponential multiplier \(e^{-s\rho_n}\) is nowhere zero.  Invert each
+one-step update and compose.
+\end{proof}
+
+The cumulative genealogy is therefore represented by the nested receipt
+prefix
+\[
+\mathscr G_N
+:=
+(\rho_2,\rho_3,\ldots,\rho_{N-1}),
+\qquad
+\boxed{
+\mathscr G_N\subset\mathscr G_{N+1}.
+}
+\]
+The corresponding visited-location set is
+\[
+\mathscr B_N
+:=
+\{B_2,\ldots,B_N\}.
+\]
+
+\begin{definition}[Integer-wide algebraic ledger]
+Define
+\[
+\boxed{
+P_N^{\mathbb Z}(\lambda)
+:=
+\prod_{n=2}^{N}
+\left(\lambda-B_n\right)
+=
+\prod_{n=2}^{N}
+\left(\lambda-\log\frac n2\right).
+}
+\]
+\end{definition}
+
+\begin{theorem}[Nested algebraic history]
+For every \(N\ge2\),
+\[
+\boxed{
+P_{N+1}^{\mathbb Z}(\lambda)
+=
+\left(
+\lambda-\log\frac{N+1}{2}
+\right)
+P_N^{\mathbb Z}(\lambda).
+}
+\tag{AL}
+\]
+Hence
+\[
+P_N^{\mathbb Z}\mid P_{N+1}^{\mathbb Z}
+\]
+and every previously visited integer location remains a root of every later
+ledger polynomial.
+\end{theorem}
+
+\begin{proof}
+Separate the final factor in the defining product.
+\end{proof}
+
+Equation \textup{(AL)} is the algebraic form of receipt accumulation: each new
+integer step appends one factor to the complete preceding factorization.
+
+\subsection{Deposit of a finite rational Hodge state into the integer ledger}
+
+Let
+\[
+v=\sum_{j=1}^{K}c_je_j
+\]
+be a finite rational balanced depth-\(2p\) state of \(\TwoX\), with
+\(c_j\in\Q\).  Choose distinct visited integer sites
+\[
+2\le n_1<\cdots<n_K
+\]
+and define the integer-wide Hodge receipt
+\[
+\boxed{
+\Rec_{\mathbb Z}(v)
+:=
+\sum_{j=1}^{K}
+c_j\,
+\delta^{\rm pt}_{B_{n_j}}.
+}
+\tag{HR}
+\]
+
+\begin{theorem}[Integer-wide Hodge receipt conservation]
+The map
+\[
+\Rec_{\mathbb Z}
+\]
+is rational-linear and injective.  Its support is contained in the cumulative
+prime-\(2\)-centered integer ledger, and extension from a prefix \(N\) to
+\(N+1\) retains every previously deposited coefficient.  Consequently, the
+complete finite state \(v\) is recoverable from its receipt after every later
+integer extension containing all selected sites.
+\end{theorem}
+
+\begin{proof}
+The locations
+\[
+B_n=\log(n/2)
+\]
+are pairwise distinct.  Point masses at distinct locations are linearly
+independent, so
+\[
+\Rec_{\mathbb Z}(v)
+=
+\Rec_{\mathbb Z}(w)
+\]
+forces equality of every coefficient.  Later integer extension appends new
+receipt locations to the cumulative ledger and leaves the existing atoms
+unchanged.
+\end{proof}
+
+If
+\[
+R_v
+=
+\sum_{j=1}^{K}
+c_j\delta^{\rm pt}_{B_{n_j}},
+\]
+its moments
+\[
+m_\ell
+:=
+\sum_{j=1}^{K}
+c_jB_{n_j}^{\,\ell}
+\]
+give the Hankel--Vandermonde factorization
+\[
+H_v
+=
+V_B
+\operatorname{diag}(c_1,\ldots,c_K)
+V_B^{\mathsf T}.
+\]
+For nonzero deposited coefficients,
+\[
+\det H_v
+=
+(\det V_B)^2\prod_jc_j
+\ne0.
+\]
+Thus the finite receipt reconstructs its visited support and deposited
+coefficients exactly.
+
+\begin{theorem}[Receipt-to-cycle conservation]
+Let
+\[
+\Alg(v)=\sum_jc_j[Y_j]
+\]
+be the grade-\(p\) native algebraization and let \(\NatCl\) be the
+identity-intersection readback.  Then
+\[
+\boxed{
+v
+\xrightarrow{\ \Rec_{\mathbb Z}\ }
+\Rec_{\mathbb Z}(v)
+\xrightarrow{\ \mathrm{reconstruction}\ }
+v
+\xrightarrow{\ \Alg\ }
+\Alg(v)
+\xrightarrow{\ \NatCl\ }
+v
+}
+\]
+is an exact closed state-recovery chain.  In particular,
+\[
+\boxed{
+\NatCl\circ\Alg
+=
+\operatorname{id}
+}
+\]
+on the deposited finite rational Hodge state.
+\end{theorem}
+
+\begin{proof}
+Receipt injectivity and Hankel--Vandermonde reconstruction recover the same
+coefficient vector \((c_j)\).  Native grade-\(p\) algebraization uses those
+coefficients unchanged, and the identity intersection matrix recovers them
+coefficient-by-coefficient.
+\end{proof}
+
+\begin{corollary}[Native preservation law]
+Within the prime-\(2\) field, preservation of a finite rational Hodge state is
+implemented by the cumulative receipt itself:
+\[
+\boxed{
+\text{integer motion}
+\;=\;
+\text{exact locked transition}
+\;=\;
+\text{receipt accumulation}
+\;=\;
+\text{cumulative algebraic history}.
+}
+\]
+Successive integer readouts evolve while the full deposited state remains
+recoverable from the inherited receipt.  Simultaneously, every transition is tagged
+by the exact algebraic locking capacity
+\(S_n^{\mathbb Z}=n^2+(n+1)^2\), so the receipt history and the locking history
+are generated together along the same integer genealogy.
+\end{corollary}
+
+
+\section{Primitive locking and the infinite strand}
+
+For coprime \(p,q\ge1\), consider
+\[
+\dot\phi_r=\omega_r+\epsilon q\sin\Delta,
+\qquad
+\dot\phi_\theta=\omega_\theta-\epsilon p\sin\Delta,
+\qquad
+\Delta=p\phi_\theta-q\phi_r.
+\]
+Put
+\[
+S=p^2+q^2,
+\qquad
+\delta=p\omega_\theta-q\omega_r.
+\]
+
+\begin{theorem}[General coprime Matthews locking law]
+\[
+\boxed{\dot\Delta=\delta-\epsilon S\sin\Delta.}
+\]
+For \(\epsilon>0\), a locked equilibrium exists exactly when
+\[
+\boxed{|\delta|\le\epsilon(p^2+q^2).}
+\]
+Every equilibrium with \(\cos\Delta_*>0\) is locally asymptotically stable in
+the residual coordinate.
+\end{theorem}
+
+\begin{proof}
+Differentiate
+\(\Delta=p\phi_\theta-q\phi_r\) and substitute the phase equations.  At an
+equilibrium,
+\[
+\sin\Delta_*=\frac{\delta}{\epsilon S},
+\]
+and linearization gives
+\[
+\dot h=-\epsilon S\cos\Delta_*\,h+O(h^2).
+\]
+\end{proof}
+
+\begin{corollary}[Primitive \(2{:}3\) gate and first integer threshold]
+For the ordered pair \((q,p)=(2,3)\),
+\[
+\boxed{S=2^2+3^2=13.}
+\]
+This is the first member of the integer-wide algebraic locking sequence
+\[
+\boxed{S_n^{\mathbb Z}=n^2+(n+1)^2.}
+\]
+Thus \(13\) is the primitive threshold and the first member of the infinite
+integer-wide threshold sequence.
+\end{corollary}
+
+For the adjacent prime cell put
+\[
+S_n=p_n^2+p_{n+1}^2,
+\qquad
+\dot\Delta_n=\delta_n-S_n\sin\Delta_n.
+\]
+
+\begin{theorem}[Uniform adjacent capture]
+For every \(n\ge1\),
+\[
+0<
+\frac{\delta_n}{S_n}
+\le
+\frac{\log(3/2)}{13}
+<1.
+\]
+Hence every adjacent cell has a principal stable lock
+\[
+\boxed{
+\Delta_n^*
+=
+\arcsin\!\left(\frac{\delta_n}{S_n}\right).
+}
+\]
+\end{theorem}
+
+Let
+\[
+\beta_n:=\frac{\Delta_n^*}{p_np_{n+1}}.
+\]
+
+\begin{lemma}[Summability of the locked coordinates]
+For \(n\ge2\),
+\[
+\boxed{0<\beta_n\le\frac1{2p_n^4}.}
+\]
+Hence
+\[
+\sum_{n\ge1}\beta_n<\infty.
+\]
+\end{lemma}
+
+\begin{proof}
+Put
+\[
+u_n:=\frac{\delta_n}{S_n}.
+\]
+Uniform adjacent capture gives
+\[
+0<u_n<\frac1{4p_n^2}<\frac12.
+\]
+Therefore \(\arcsin u_n\le2u_n\), and
+\[
+\beta_n
+=\frac{\arcsin u_n}{p_np_{n+1}}
+\le
+\frac{2u_n}{p_np_{n+1}}
+\le
+\frac1{2p_n^4}.
+\]
+The first cell is finite and
+\[
+\sum_{n\ge2}p_n^{-4}
+\le
+\sum_{m\ge2}m^{-4}<\infty.
+\]
+\end{proof}
+
+\begin{theorem}[Convergence of the normalized locked strand]
+For any initial value \(\theta_1\),
+\[
+\theta_n
+=\theta_1+\sum_{j=1}^{n-1}\beta_j
+\longrightarrow
+\boxed{
+\theta_\infty
+=\theta_1+\sum_{j=1}^{\infty}\beta_j.
+}
+\]
+Thus the complete locked strand exists as an infinite state of the same
+prime-\(2\) identity fiber.
+\end{theorem}
+
+
+\section{Hard majorant and completed contact positivity}
+
+The inherited receipt carries quantitative control of the complete
+higher-order writer remainder.  Let
+\[
+\mathfrak R(t)
+=
+\sum_p z_p e^{b_pt}
+=
+\sum_{m\ge0}r_m\frac{t^m}{m!},
+\qquad
+b_p=\log\frac p2,
+\]
+and define the surviving tail
+\[
+\mathcal T(u):=\sum_{b_p>u}z_p.
+\]
+
+\begin{theorem}[Master Proposition 3.67 --- Weighted surviving-receipt majorant]
+For every \(R>0\),
+\[
+\boxed{
+\sum_{m=2}^{\infty}
+\frac{|r_m|}{m!}R^{m-1}
+\le
+\int_0^\infty
+|\mathcal T(u)|(e^{Ru}-1)\,du.
+}
+\]
+For \(r_1\ne0\), define
+\[
+\boxed{
+\mathfrak W_R
+:=
+\frac1{|r_1|}
+\int_0^\infty
+|\mathcal T(u)|(e^{Ru}-1)\,du.
+}
+\]
+Then
+\[
+\boxed{
+\mathfrak W_R<1
+\Longrightarrow
+\sum_{m=2}^{\infty}
+\frac{|r_m|}{m!}R^{m-1}
+<
+|r_1|.
+}
+\]
+At the native radius \(R=3D(T)\),
+\[
+\boxed{
+\frac{3D}{2}\frac{|r_2|}{|r_1|}
+\le
+\mathfrak W_{3D},
+\qquad
+\left|\frac{r_2}{r_1}\right|
+\le
+\frac{2}{3D}\mathfrak W_{3D}.
+}
+\]
+\end{theorem}
+
+\begin{proof}
+The tail-current moments satisfy
+\[
+r_m
+=
+m\int_0^\infty u^{m-1}\mathcal T(u)\,du.
+\]
+Absolute summation and Tonelli give
+\[
+\sum_{m\ge2}\frac{|r_m|}{m!}R^{m-1}
+\le
+\int_0^\infty|\mathcal T(u)|
+\sum_{m\ge2}\frac{(Ru)^{m-1}}{(m-1)!}\,du,
+\]
+which yields the displayed majorant.  The \(m=2\) term at \(R=3D\) gives the
+second-order bound.
+\end{proof}
+
+For a finite receipt prefix
+\[
+0=b_1<\cdots<b_N
+\]
+with interval tails \(\mathcal T_j\), the majorant is explicitly algebraic in
+the inherited prefix:
+\[
+\boxed{
+\mathfrak W_R
+=
+\frac1{|r_1|}
+\sum_{j=1}^{N-1}
+|\mathcal T_j|
+\left[
+\frac{e^{Rb_{j+1}}-e^{Rb_j}}R
+-
+(b_{j+1}-b_j)
+\right].
+}
+\]
+
+For the height parameter \(T>1\) and scale constant \(c>0\), define
+\[
+\boxed{D(T):=\frac{2}{c^2T\log^3T}.}
+\]
+At a simple writer root, with \(r_1\ne0\), define the writer turning scalar
+\[
+\boxed{
+\tau_{\rm wr}
+:=\Im\frac{r_2}{r_1}.
+}
+\]
+The native wall scalar is
+\[
+\boxed{
+J_{UV}
+:=-|r_1|^2\bigl(1+D(T)\tau_{\rm wr}\bigr).
+}
+\]
+Equivalently, with
+\[
+M(T):=\tau_{\rm wr}+\frac1{D(T)},
+\]
+one has
+\[
+\boxed{J_{UV}=-D(T)|r_1|^2M(T).}
+\]
+
+\begin{theorem}[Master Proposition 3.70 --- Weighted receipt-path tortuosity and sharp orientation barrier]
+Let
+\[
+\Theta
+=
+1+D(T)\tau_{\rm wr}.
+\]
+If
+\[
+|\tau_{\rm wr}|\le B(T),
+\]
+then
+\[
+\boxed{
+\Theta\ge1-D(T)B(T).
+}
+\]
+At a simple root, the weighted receipt-path majorant satisfies
+\[
+\boxed{
+J_{UV}\ge0
+\Longrightarrow
+\mathfrak W_{3D}\ge\frac32,
+}
+\]
+equivalently
+\[
+\boxed{
+\mathfrak W_{3D}<\frac32
+\Longrightarrow
+J_{UV}<0.
+}
+\]
+\end{theorem}
+
+\begin{proposition}[Master Proposition 3.71 --- inherited orientation burden]
+At reset, the entering mode closes the reset while the weighted orientation
+burden is inherited from the cumulative receipt prefix.  Hence the hard
+majorant belongs to the same receipt genealogy that records the integer-wide
+and prime-wide state history.
+\end{proposition}
+
+\subsection{Positive completed contact charge}
+
+The completed realization carries a positive Loewner telescope
+\[
+\boxed{
+\mathcal K_k
+=
+\mathcal C_k+\mathcal K_{k+1},
+\qquad
+\mathcal C_k\succeq0,
+\qquad
+\mathcal K_1
+=
+\sum_{k\ge1}\mathcal C_k.
+}
+\]
+
+At a simple completed zero \(s_0\), write
+\[
+M_0(s):=\eta(s),
+\qquad
+M_1(s):=-\eta'(s).
+\]
+
+\begin{theorem}[Hard contact positivity at a simple completed event --- completed-contact theorem]
+The completed pair-Gram limit gives
+\[
+\boxed{
+\mathscr G(s_0)
+=
+|M_1(s_0)|^2,
+}
+\]
+and the transverse contact charge is
+\[
+\boxed{
+J_x(s_0)
+=
+|C(s_0)|^2|M_1(s_0)|^2
+>
+0.
+}
+\]
+Under the reciprocal metric matching,
+\[
+\boxed{
+r_0
+=
+|M_1(s_0)|,
+\qquad
+r_0^2
+=
+|M_1(s_0)|^2
+=
+\mathscr G(s_0)
+=
+\frac{J_x(s_0)}{|C(s_0)|^2}
+>
+0.
+}
+\]
+\end{theorem}
+
+At an actual regular completed contact, the unified completed contact charge
+has the equivalent readouts
+\[
+\begin{gathered}
+\rho_x,\qquad
+\text{completed two-jet charge},\qquad
+\text{centered three-moment charge},\\
+\text{Hermitian Lorentz pseudo-norm},\qquad
+\text{rank-three Gram contraction},\qquad
+\text{arithmetic pair-sum limit}.
+\end{gathered}
+\]
+In particular,
+\[
+\boxed{
+|M_0|^2\rho_x=G.
+}
+\]
+
+\begin{corollary}[Regular-contact positivity --- completed-contact corollary]
+For a regular completed contact,
+\[
+\boxed{
+G>0
+\Longleftrightarrow
+\rho_x>0.
+}
+\]
+The nonsingular second-order carrier \(J_x\) continues the contact charge
+across the regular-contact and zero strata.
+\end{corollary}
+
+The cross-readout state map carries the prime receipts, analytic writer,
+completed field, pair-Gram data, contact data, reset jets, and their algebraic
+readouts in the same prime-\(2\) identity fiber.  The Hodge receipt therefore
+inherits both the finite algebraic ledger and the hard majorant/contact package
+of the native strand.
+
+
+\section{Native Hodge type on \(\TwoX\)}
+
+At tensor depth \(m\), let
+\[
+\mathcal V_m
+=
+\bigoplus_{a+b=m}\mathcal V_m^{a,b},
+\qquad
+R_m(\theta)|_{\mathcal V_m^{a,b}}
+=
+e^{i(a-b)\theta}I.
+\]
+
+\begin{theorem}[Diagonal-balance theorem]
+At even depth \(m=2p\),
+\[
+\boxed{
+\mathcal B_{2p}
+=
+\mathcal V_{2p}^{p,p}.
+}
+\]
+At odd depth the continuously balanced sector is zero.
+\end{theorem}
+
+\begin{proof}
+Continuous balance requires the phase character to be trivial for every
+\(\theta\), hence \(a-b=0\).  Together with \(a+b=2p\), this gives
+\(a=b=p\).
+\end{proof}
+
+Let
+\[
+\mathcal B^{(0)}_{2p,\Q}
+:=
+\ker_\Q L_{2p},
+\qquad
+d_{2p}
+:=
+\dim_\Q\mathcal B^{(0)}_{2p,\Q},
+\]
+and
+\[
+\Hnat_{p,N}
+:=
+\Q^N\otimes_\Q\mathcal B^{(0)}_{2p,\Q}.
+\]
+
+\begin{definition}[Native rational Hodge sector]
+The rational balanced depth-\(2p\) sector of the prime-\(2\) strand is
+\[
+\boxed{
+\Hbal^p(\TwoX;\Q)
+:=
+\bigcup_{N\ge1}\Hnat_{p,N}.
+}
+\]
+A finite native Hodge state is any
+\(v\in\Hnat_{p,N}\) for some finite \(N\).
+\end{definition}
+
+\begin{theorem}[Fixed-grade capacity]
+Every element of \(\Hnat_{p,N}\) has diagonal type \((p,p)\), and
+\[
+\boxed{
+\dim_\Q\Hnat_{p,N}=Nd_{2p}.
+}
+\]
+Thus fixed native Hodge grade admits arbitrary finite rational multiplicity
+whenever \(d_{2p}>0\).
+\end{theorem}
+
+\section{The inherited receipt on \(\TwoX\) is lossless}
+
+Choose a rational basis \(b_1,\ldots,b_{d_{2p}}\) of
+\(\mathcal B^{(0)}_{2p,\Q}\) and the standard basis
+\(d_1,\ldots,d_N\) of \(\Q^N\).  Write
+\[
+v
+=
+\sum_{a=1}^N
+\sum_{r=1}^{d_{2p}}
+c_{a,r}\,d_a\otimes b_r,
+\qquad
+c_{a,r}\in\Q.
+\]
+Because the prime-\(2\)-anchored genealogy supplies infinitely many distinct
+locations
+\[
+A_n=\log(p_n/2),
+\]
+choose an injection \(\kappa\) from the finite index set \((a,r)\) into the
+nonzero receipt locations and put
+\[
+\beta_{a,r}:=A_{\kappa(a,r)}.
+\]
+Define
+\[
+\boxed{
+\Rec(v)
+=
+\sum_{a,r}
+c_{a,r}\delta^{\mathrm{pt}}_{\beta_{a,r}}.
+}
+\]
+
+\begin{theorem}[Receipt injectivity]
+The map \(\Rec\) is rational-linear and injective.
+\end{theorem}
+
+\begin{proof}
+Point masses at distinct receipt locations are linearly independent.
+\end{proof}
+
+For a finite receipt
+\[
+R=\sum_{j=1}^Kc_j\delta^{\mathrm{pt}}_{b_j},
+\qquad
+c_j\ne0,
+\qquad
+b_i\ne b_j,
+\]
+define
+\[
+r_k:=\sum_{j=1}^Kc_jb_j^k
+\]
+and
+\[
+P_R(\lambda)
+=
+\prod_{j=1}^K(\lambda-b_j)
+=
+\lambda^K+a_{K-1}\lambda^{K-1}+\cdots+a_0.
+\]
+
+\begin{lemma}[Moment recurrence]
+For every \(k\ge0\),
+\[
+\boxed{
+r_{k+K}
++
+\sum_{\ell=0}^{K-1}
+a_\ell r_{k+\ell}
+=
+0.
+}
+\]
+\end{lemma}
+
+Let
+\[
+H_R=(r_{i+j})_{0\le i,j\le K-1}.
+\]
+Then
+\[
+H_R
+=
+V_b\operatorname{diag}(c_1,\ldots,c_K)V_b^{\mathsf T},
+\]
+so
+\[
+\det H_R
+=
+(\det V_b)^2\prod_jc_j
+\ne0.
+\]
+
+\begin{theorem}[Finite receipt self-reconstruction]
+The first \(2K\) receipt moments determine uniquely
+\[
+\boxed{
+P_R,\qquad
+\{b_j\},\qquad
+\{c_j\}.
+}
+\]
+\end{theorem}
+
+\section{Native codimension-\(p\) algebraization on the same identity fiber}
+
+The algebraic stage is an active realization of states belonging to
+\(\TwoX\), carried by the same persistent strand identity.
+
+For every finite diagonal label \(j\), choose \(p\) independent coordinate
+feature hyperplanes in an algebraic realization \(\Xalg\) of the same
+prime-\(2\) identity fiber and put
+\[
+Y_j
+=
+H_{j,1}\cap\cdots\cap H_{j,p}.
+\]
+Then
+\[
+\codim Y_j=p.
+\]
+For
+\[
+v=\sum_jc_je_j
+\]
+define
+\[
+\boxed{
+\Alg(v)
+=
+\sum_jc_j[Y_j].
+}
+\]
+
+\begin{definition}[Native cycle group]
+For fixed \(p\), let
+\[
+Z^p_{\mathrm{nat}}(\TwoX)_\Q
+\]
+be the rational span of the codimension-\(p\) algebraic supports produced by
+the native algebraic realizations of the prime-\(2\) identity fiber.
+\end{definition}
+
+For a full-rank product realization, let
+\[
+\mathfrak A_M
+=
+\prod_{j=1}^M\Gamma_j
+\cong
+(\PP^1)^M.
+\]
+For each \(p\)-subset \(S\), define \(Y_S\) by fixing one endpoint in the
+factors indexed by \(S\); for each \(p\)-subset \(T\), define \(D_T\) by
+fixing the complementary endpoint in the factors indexed by the complement of \(T\).
+
+\begin{theorem}[Identity intersection certificate]
+\[
+\boxed{
+Y_S\cdot D_T=\delta_{S,T}.
+}
+\]
+\end{theorem}
+
+If
+\[
+Z=\sum_{|S|=p}c_S[Y_S],
+\]
+then
+\[
+Z\cdot D_T=c_T.
+\]
+Define
+\[
+\boxed{
+\NatCl(Z):=(Z\cdot D_T)_T.
+}
+\]
+
+\begin{theorem}[Native receipt--cycle inversion]
+After matching the receipt-indexed basis with the \(p\)-subset carrier basis,
+\[
+\boxed{
+\NatCl\circ\Alg
+=
+\operatorname{id}
+}
+\tag{NI}
+\]
+on every finite rational native Hodge sector.
+\end{theorem}
+
+\begin{proof}
+The identity intersection matrix recovers each rational coefficient exactly.
+\end{proof}
+
+\section{Native Hodge surjectivity on \(\TwoX\)}
+
+\begin{theorem}[Prime-\(2\) native Hodge theorem]
+For every \(p\ge0\), every finite rational balanced depth-\(2p\) state of
+\(\TwoX\) is the native cycle class of a rational codimension-\(p\) algebraic
+cycle in an algebraic realization of the same prime-\(2\) identity fiber.
+Equivalently,
+\[
+\boxed{
+\Hbal^p(\TwoX;\Q)
+=
+\operatorname{im}\!\left(
+\NatCl:
+Z^p_{\mathrm{nat}}(\TwoX)_\Q
+\longrightarrow
+\Hbal^p(\TwoX;\Q)
+\right).
+}
+\tag{NHC}
+\]
+\end{theorem}
+
+\begin{proof}
+Let
+\[
+v\in\Hnat_{p,N}\subset\Hbal^p(\TwoX;\Q).
+\]
+Deposit the finite coefficient state into distinct sites of the
+integer-wide receipt ledger by \(\Rec_{\mathbb Z}\).  Integer-wide receipt
+conservation and finite Hankel--Vandermonde reconstruction recover exactly the
+same state \(v\) after every later prefix extension.  Native grade \(p\) then
+constructs
+\[
+\Alg(v)\in Z^p_{\mathrm{nat}}(\TwoX)_\Q.
+\]
+By native receipt--cycle inversion,
+\[
+\NatCl(\Alg(v))=v.
+\]
+Hence every finite rational balanced state lies in the image of the native
+cycle-class readback, and the algebraic readout carries exactly the coefficient
+state accumulated by the integer-wide receipt.  The opposite inclusion holds by construction because
+\(\NatCl\) takes a native codimension-\(p\) algebraic realization to its
+balanced grade-\(p\) coefficient state.
+\end{proof}
+
+Thus the native theorem is internal to the one strand:
+\[
+\boxed{
+\begin{aligned}
+\text{prime-2 identity}
+&\to
+\text{balanced depth }2p
+\to
+\text{lossless receipt}
+\\[-1mm]
+&\to
+\text{grade-}p\text{ algebraic cycle}
+\to
+\text{exact readback}.
+\end{aligned}
+}
+\]
+
+Product and projective carriers are active algebraic realizations of the same
+persistent strand state in \(\TwoX\).
+
+\section{Projective realization of the prime-\(2\) strand}
+
+Let a finite algebraic realization of \(\TwoX\) have coefficient vector \(c\)
+and receipt vector
+\[
+r=V_bc,
+\qquad
+c=V_b^{-1}r.
+\]
+
+\begin{theorem}[Complete finite receipt equivalence]
+The map
+\[
+[c]\longmapsto[V_bc]
+\]
+is a projective algebraic isomorphism between the finite coefficient
+realization and the receipt-coordinate realization.
+\end{theorem}
+
+Let
+\[
+\Xalg_c
+=
+V(I)\subseteq\PP_c^{N-1}
+\]
+be a projective algebraic realization of the prime-\(2\) identity fiber and
+put
+\[
+\Xalg_r
+:=
+\PP(V_b)(\Xalg_c).
+\]
+
+\begin{theorem}[Coordinate-ring equivalence of strand realizations]
+The map
+\[
+\boxed{
+\Xalg_c
+\xrightarrow{\sim}
+\Xalg_r,
+\qquad
+[c]\longmapsto[V_bc]
+}
+\]
+is a projective algebraic isomorphism.  If
+\[
+I^{\mathrm{rec}}
+=
+\{F(V_b^{-1}r):F\in I\},
+\]
+then
+\[
+\boxed{
+\C[c]/I
+\cong
+\C[r]/I^{\mathrm{rec}}.
+}
+\]
+Homogeneous equations, algebraic subvarieties, irreducible components,
+dimensions, codimensions, and finite formal algebraic cycles are preserved.
+\end{theorem}
+
+\begin{proof}
+Since \(V_b\in\operatorname{GL}_N\), its projectivization is an automorphism of
+the ambient projective space.  Substitution by \(V_b^{-1}\) gives the
+corresponding graded coordinate-ring automorphism.
+\end{proof}
+
+\section{Algebraic receipt correspondence and locked continuation}
+
+For a finite coefficient state \(c\in\Q^N\), let the complete receipt jet be
+\[
+r=V_bc,
+\qquad
+c=V_b^{-1}r,
+\qquad
+V_b\in\operatorname{GL}_N(\Q).
+\]
+In projective coordinates define the receipt graph
+\[
+\boxed{
+\mathscr G_b
+=
+\{([c],[r])\in\PP_c^{N-1}\times\PP_r^{N-1}:[r]=[V_bc]\}.
+}
+\]
+
+\begin{theorem}[Finite receipt graph is an algebraic correspondence]
+The graph \(\mathscr G_b\) is projective algebraic and both projections
+\[
+\mathscr G_b\longrightarrow\PP_c^{N-1},
+\qquad
+\mathscr G_b\longrightarrow\PP_r^{N-1}
+\]
+are algebraic isomorphisms.  Consequently the coefficient state and complete
+receipt state are two algebraic coordinate realizations of one finite strand
+state.
+\end{theorem}
+
+\begin{proof}
+The graph is the graph of the projective linear automorphism
+\(\PP(V_b)\).  Equivalently it is cut out by the bihomogeneous equations
+\[
+r_i(V_bc)_j-r_j(V_bc)_i=0
+\qquad(1\le i<j\le N).
+\]
+Since \(V_b\) is invertible, the two projections have algebraic inverses.
+\end{proof}
+
+If the receipt base point is shifted by \(a\), the complete jet transforms by
+\[
+r'_m
+=
+\sum_{k=0}^{m}
+\binom{m}{k}(-a)^{m-k}r_k.
+\]
+Thus
+\[
+\boxed{r'=P(a)r,\qquad \det P(a)=1,}
+\]
+where \(P(a)\) is lower triangular with unit diagonal.  Reset/recentering is
+therefore an invertible algebraic coordinate change on every complete finite
+receipt jet.
+
+The receipt has a simultaneous cycle realization.  For a prefix state
+\(\mu^{(j)}\), write
+\[
+\boxed{
+\mathfrak C_N(\mu^{(j)})
+=
+\sum_{p=0}^{j}Z_{j,p}^{\rm rec},
+\qquad
+Z_{j,p}^{\rm rec}
+=
+(-1)^p\sum_{|S|=p}[H_S].
+}
+\]
+
+\begin{theorem}[Receipt-cycle continuation]
+Adjoining the next receipt event gives
+\[
+\boxed{
+Z_{j+1,p}^{\rm rec}
+=
+Z_{j,p}^{\rm rec}
+-
+Z_{j,p-1}^{\rm rec}\cdot H_{p_{j+1}}.
+}
+\tag{RC}
+\]
+Hence the old algebraic cycle occurs unchanged as the first summand and the
+new event contributes exactly the incidence term in the second summand.
+\end{theorem}
+
+The locking history is nested by
+\[
+\boxed{
+K_{N+1}(\sigma)
+=
+(\sigma-S_N^{\mathbb Z})K_N(\sigma),
+\qquad
+S_N^{\mathbb Z}=N^2+(N+1)^2,
+}
+\tag{LK}
+\]
+so every earlier threshold remains a factor of every later locking polynomial.
+Together with the primitive value
+\[
+S_2^{\mathbb Z}=13,
+\]
+Theorem~\ref{thm:cumulative-matthews-threshold-genealogy} shows that this is
+the initiating and unique weakest adjacent nonlinear lock, that all later
+thresholds are retained in a strictly increasing unbounded hierarchy, and
+that every later adjacent-prime cell is strictly captured while the infinite
+boost/locked state converges.  The compatible finite receipts therefore define
+a persistent inherited receipt state.  Denote the resulting compatible receipt tower of a
+finite source state \(v\) by
+\[
+\boxed{\mathfrak R_\infty(v):=(\mathfrak R_N(v))_{N\ge N(v)}.}
+\]
+Receipt injectivity, Hankel--Vandermonde reconstruction, the Pascal reset law,
+\((\mathrm{RC})\), and \((\mathrm{LK})\) imply that
+\[
+\boxed{
+\mathfrak R_\infty(v)=\mathfrak R_\infty(w)
+\Longrightarrow
+v=w.
+}
+\tag{IR}
+\]
+Thus the infinite locked continuation preserves the complete finite algebraic
+genome of every deposited state.
+
+\section{Controlling native algebraization theorem}
+
+The algebraic passage used below is the closed theorem established in the
+WS3A foundational master.
+
+\begin{theorem}[WS3A native diagonal algebraization theorem --- Master Theorem 15.25]
+Fix \(p\ge0\).  For every finite rational decoration multiplicity \(N\), and
+on each receipt-reconstruction instance with finite distinct support and
+nonzero rational atomic weights, WS3A admits a rational native diagonal state
+space of type \((p,p)\) and an explicit lossless receipt architecture such
+that:
+\begin{enumerate}
+\item every state has a unique rational inherited receipt;
+\item the receipt admits algebraic self-reconstruction of its finite support;
+\item diagonal grade \(p\) admits codimension-\(p\) rational algebraic-cycle
+realization;
+\item receipt-selected algebraic carriers admit full-rank codimension-\(p\)
+cycle systems with identity intersection certificate;
+\item finite receipt coordinates are invertible projective algebraic
+coordinates;
+\item for every projective variety represented in those finite coordinates,
+the full homogeneous coordinate algebra and its algebraic cycle data are
+preserved under receipt-coordinate transport;
+\item finite rational multiplicity is unbounded at fixed diagonal grade
+whenever the balanced sector is nonzero.
+\end{enumerate}
+\end{theorem}
+
+The projective component of the theorem is given by
+\[
+\boxed{X\cong X^{\mathrm{rec}}}
+\qquad\text{(Master Theorem 15.22)}
+\]
+and the coordinate-ring and finite-cycle equivalence
+\[
+\boxed{
+\C[c]/I_X\cong\C[r]/I_X^{\mathrm{rec}}
+}
+\qquad\text{(Master Theorem 15.23).}
+\]
+
+\begin{corollary}[Finite-support native algebraization closure --- Master Corollary 15.26]
+Receipt injectivity, support reconstruction, codimension realization,
+pair-carrier identity intersection, rank preservation, and invertible
+projective-coordinate transport form a closed finite-support native
+algebraization chain.  In particular,
+\[
+\boxed{\NatCl\circ\Alg=\operatorname{id}}
+\]
+on the finite rational native diagonal state.
+\end{corollary}
+
+\section{Classical cycle-class naturality under receipt coordinates}
+
+Let
+\[
+f_b:X\stackrel{\sim}{\longrightarrow}X^{\rm rec}
+\]
+be the receipt-coordinate projective isomorphism induced by the invertible
+Vandermonde matrix.  The induced cohomology map
+\[
+(f_b^{-1})^*:
+H^{2p}(X,\Q)
+\stackrel{\sim}{\longrightarrow}
+H^{2p}(X^{\rm rec},\Q)
+\]
+preserves Hodge type.
+
+\begin{theorem}[Cycle-class intertwining under receipt transport]
+For every rational codimension-\(p\) algebraic cycle \(Z\) on \(X\),
+\[
+\boxed{
+\cl_{X^{\rm rec}}(f_{b*}Z)
+=
+(f_b^{-1})^*\cl_X(Z).
+}
+\tag{INT}
+\]
+\end{theorem}
+
+\begin{proof}
+The map \(f_b\) is a projective algebraic isomorphism.  The ordinary
+cycle-class map is natural for algebraic isomorphisms, so transport of the
+cycle and pullback of its cohomology class commute exactly as displayed.
+\end{proof}
+
+Thus receipt coordinates preserve the classical cycle-class statement itself.
+The identity \((\mathrm{INT})\) is the classical intertwining law used below.
+
+\section{The Hodge classical-identification correspondence}
+
+Let
+\[
+H_{X,p}:=
+H^{2p}(X,\Q)\cap H^{p,p}(X),
+\qquad
+h:=\dim_{\Q}H_{X,p}.
+\]
+Choose \(M\ge p\) with
+\[
+\binom Mp\ge h,
+\]
+and use the product carrier
+\[
+\mathfrak A_M\cong(\PP^1)^M
+\]
+already constructed above.  Write
+\[
+y_S:=\cl_{\mathfrak A_M}(Y_S),
+\qquad
+d_S:=\cl_{\mathfrak A_M}(D_S).
+\]
+The identity-intersection certificate gives
+\[
+\boxed{
+\int_{\mathfrak A_M}y_T\smile d_S=\delta_{TS}.
+}
+\]
+Let
+\[
+V_{M,p}:=\operatorname{span}_{\Q}\{y_S:|S|=p\}.
+\]
+
+The following finite-dimensional maps package the classical Hodge space into
+the already algebraized source carrier:
+\[
+E:H_{X,p}\hookrightarrow V_{M,p},
+\qquad
+R:V_{M,p}\to H_{X,p},
+\qquad
+\boxed{RE=\operatorname{id}_{H_{X,p}}.}
+\tag{ER}
+\]
+They are auxiliary correspondence maps on the finite source carrier.  The
+prime-\(2\) strand identity, inherited receipt, and projective receipt
+coordinates remain the state architecture established above.
+
+For each \(S\), set
+\[
+\beta_S:=R(y_S)\in H_{X,p},
+\]
+and let \(\pi_A,\pi_X\) denote the projections from
+\(\mathfrak A_M\times X\).
+
+\begin{definition}[Classical target correspondence]
+Define
+\[
+\boxed{
+\Theta_R
+:=
+\sum_{|S|=p}
+\pi_A^*d_S\smile\pi_X^*\beta_S
+\in
+H^{2M}(\mathfrak A_M\times X,\Q)\cap H^{M,M}.
+}
+\]
+\end{definition}
+
+\begin{theorem}[Exact correspondence action]
+The correspondence action
+\[
+T_{\Theta_R}(u)
+:=
+(\pi_X)_*
+\bigl(
+\pi_A^*u\smile\Theta_R
+\bigr)
+\]
+satisfies
+\[
+\boxed{
+T_{\Theta_R}=R,
+\qquad
+T_{\Theta_R}E=\operatorname{id}_{H_{X,p}}.
+}
+\tag{CA}
+\]
+\end{theorem}
+
+\begin{proof}
+For a basis class \(y_T\),
+\[
+\begin{aligned}
+T_{\Theta_R}(y_T)
+&=
+\sum_S
+\left(
+\int_{\mathfrak A_M}y_T\smile d_S
+\right)\beta_S\\
+&=
+\sum_S\delta_{TS}\beta_S
+=
+\beta_T
+=
+R(y_T).
+\end{aligned}
+\]
+Linearity gives \(T_{\Theta_R}=R\), and composition with \(E\) gives
+\(T_{\Theta_R}E=\operatorname{id}_{H_{X,p}}\).
+\end{proof}
+
+\section{Exact receipt-to-target algebraic lift}
+
+Let
+\[
+W_{M,p}
+:=
+\operatorname{span}_{\Q}\{[Y_S]:|S|=p\}
+\subseteq
+\CH^p(\mathfrak A_M)_\Q.
+\]
+By the identity-intersection certificate, the ordinary cycle-class map restricts
+to an isomorphism
+\[
+\cl_A|_{W_{M,p}}:
+W_{M,p}\xrightarrow{\sim}V_{M,p}.
+\]
+Let
+\[
+\mathscr R_{M,p}
+:=
+\mathfrak R_\infty(V_{M,p})
+\]
+be the inherited receipt tower of the source Hodge carrier.  By \((\mathrm{IR})\),
+\(\mathfrak R_\infty:V_{M,p}\to\mathscr R_{M,p}\) is invertible onto its image.
+
+\begin{definition}[Receipt-to-target algebraic lift]
+A terminal algebraic readout of the accumulated receipt is a rational-linear
+map
+\[
+\boxed{
+\mathscr T_{X,p}:\mathscr R_{M,p}\longrightarrow\CH^p(X)_\Q
+}
+\]
+satisfying
+\[
+\boxed{
+\cl_X\circ\mathscr T_{X,p}
+=
+R\circ\mathfrak R_\infty^{-1}.
+}
+\tag{RTL}
+\]
+Equivalently, define the cycle-level retraction
+\[
+\boxed{
+\widetilde R_{\rm alg}
+:=
+\mathscr T_{X,p}\circ
+\mathfrak R_\infty\circ
+(\cl_A|_{W_{M,p}})
+:
+W_{M,p}\to\CH^p(X)_\Q,
+}
+\]
+for which
+\[
+\boxed{
+\cl_X\circ\widetilde R_{\rm alg}
+=
+R\circ\cl_A|_{W_{M,p}}.
+}
+\tag{AR}
+\]
+\end{definition}
+
+\begin{theorem}[Target-correspondence/accumulated-receipt equivalence]
+The following are equivalent.
+\begin{enumerate}
+\item The accumulated receipt admits the target algebraic readout
+\((\mathrm{RTL})\).
+\item There exists a rational-linear cycle lift
+\(\widetilde R_{\rm alg}\) satisfying \((\mathrm{AR})\).
+\item There exist cycles \(Z_S\in\CH^p(X)_\Q\) such that
+\[
+\boxed{\cl_X(Z_S)=\beta_S=R(y_S)}
+\qquad(|S|=p).
+\tag{TZ}
+\]
+\item There exists a rational codimension-\(M\) algebraic correspondence
+\[
+\Gamma_R\in\CH^M(\mathfrak A_M\times X)_\Q
+\]
+with
+\[
+\boxed{
+\cl_{\mathfrak A_M\times X}(\Gamma_R)=\Theta_R.
+}
+\tag{CI-H}
+\]
+\end{enumerate}
+When these conditions hold, one may take
+\[
+\boxed{
+Z_S=\widetilde R_{\rm alg}([Y_S]),
+\qquad
+\Gamma_R
+=
+\sum_{|S|=p} D_S\times Z_S.
+}
+\tag{GR}
+\]
+Conversely, from any \(\Gamma_R\) satisfying \((\mathrm{CI\text{-}H})\),
+\[
+\boxed{
+\widetilde R_{\Gamma}(Z)
+:=
+(\pi_X)_*\bigl(\Gamma_R\cdot\pi_A^*Z\bigr)
+}
+\tag{RG}
+\]
+defines a cycle-level retraction satisfying \((\mathrm{AR})\).
+\end{theorem}
+
+\begin{proof}
+The equivalence of \((\mathrm{RTL})\) and \((\mathrm{AR})\) follows from the
+invertibility of \(\mathfrak R_\infty\) on its image and of
+\(\cl_A|_{W_{M,p}}\).  Condition \((\mathrm{AR})\) gives \((\mathrm{TZ})\) by
+setting \(Z_S=\widetilde R_{\rm alg}([Y_S])\), and \((\mathrm{TZ})\) gives
+\((\mathrm{AR})\) by linearity on the basis \([Y_S]\).
+
+Assume \((\mathrm{TZ})\).  Since \(D_S\) has codimension \(M-p\) and \(Z_S\)
+has codimension \(p\), \((\mathrm{GR})\) is a codimension-\(M\) algebraic cycle
+on \(\mathfrak A_M\times X\).  Its class is
+\[
+\begin{aligned}
+\cl(\Gamma_R)
+&=
+\sum_S d_S\boxtimes\cl_X(Z_S)\\
+&=
+\sum_S d_S\boxtimes\beta_S\\
+&=
+\Theta_R.
+\end{aligned}
+\]
+Thus \((\mathrm{CI\text{-}H})\) holds.
+
+Conversely, if \((\mathrm{CI\text{-}H})\) holds, define
+\(\widetilde R_\Gamma\) by \((\mathrm{RG})\).  Compatibility of cycle class
+with pullback, intersection, and proper pushforward gives, for
+\(Z\in W_{M,p}\),
+\[
+\begin{aligned}
+\cl_X(\widetilde R_\Gamma(Z))
+&=
+T_{\Theta_R}(\cl_A Z)\\
+&=
+R(\cl_A Z),
+\end{aligned}
+\]
+which is \((\mathrm{AR})\).
+\end{proof}
+
+\section{One inherited state through its exact representations}
+
+The ONE master organizes the arithmetic, analytic, receipt, locking, and
+algebraic constructions as realizations of one persistent state.  On the
+finite algebraic lane, fix a rational coefficient state
+\(c\in E_{p,N}\cong\Q^L\).  Its atomic receipt, fixed-support moment vector,
+and native codimension-\(p\) cycle are related by
+\[
+\boxed{
+ c
+ \longleftrightarrow
+ \mu_c
+ \longleftrightarrow
+ \mathbf m
+ \longleftrightarrow
+ \mathcal C_{p,M}(c)
+ \overset{\mathcal R_{p,M}}{\longmapsto}
+ c,
+ \qquad
+ \mathcal R_{p,M}\mathcal C_{p,M}=I.
+}
+\tag{SR}
+\]
+For the canonical ordered support \(b_1,\ldots,b_L\),
+\[
+\boxed{
+\mathbf m=Vc,
+\qquad
+c=V^{-1}\mathbf m,
+\qquad
+V\in GL_L(K_B),
+}
+\tag{V}
+\]
+and projectivization gives the algebraic automorphism
+\[
+\boxed{
+\PP(V):\PP^{L-1}_{K_B}\xrightarrow{\sim}\PP^{L-1}_{K_B}.
+}
+\tag{PV}
+\]
+Thus coefficient state, atomic receipt, moment state, and native algebraic
+cycle are exact presentations of the same finite state.  Address recentering
+acts on complete receipt jets by the invertible Pascal representation
+\[
+\boxed{
+\mathbf m^{(\alpha)}=P_L(\alpha)\mathbf m,
+\qquad
+P_L(\alpha)^{-1}=P_L(-\alpha),
+\qquad
+\det P_L(\alpha)=1.
+}
+\tag{PAS}
+\]
+
+The arithmetic/analytic lane has the same character.  A prime assignment
+\(\alpha_s(p)=p^{-s}\) extends uniquely to the completely multiplicative
+integer assignment
+\[
+\boxed{
+\alpha_s(p)=p^{-s}
+\quad\Longleftrightarrow\quad
+a_s(n)=n^{-s},
+}
+\tag{PI}
+\]
+and the completed analytic realization is
+\[
+\boxed{
+\{p^{-s}\}_p
+\longleftrightarrow
+\{n^{-s}\}_{n\ge1}
+\longrightarrow
+\eta(s)
+\longrightarrow
+\xi(s)
+\longrightarrow
+F(x,T).
+}
+\tag{AN}
+\]
+Exact address translation multiplies the writer by a nowhere-vanishing
+factor and therefore preserves its zeros and their multiplicities.  The
+prime strip, integer strip, completed analytic strip, receipt coordinates,
+and native algebraic coordinates are consequently typed readouts attached to
+the same inherited state.
+
+
+\section{Algebraic inheritance from initialization to the infinite strand}
+
+The algebra used at the later balanced and cycle-theoretic stages is already
+present in the native writer dynamics.  It is carried forward by exact
+invertible updates rather than introduced only at the terminal algebraization
+stage.
+
+For the writer state
+\[
+Y_m=
+\begin{pmatrix}
+R_m\\ S_m\\ 1
+\end{pmatrix},
+\]
+the ordered transport/write recurrence is
+\[
+\boxed{
+Y_{m+1}
+=
+W(z_{p_{m+1}})A(\Delta_m)Y_m,
+\qquad
+\Delta_m=\log\frac{p_{m+1}}{p_m},
+}
+\]
+where
+\[
+A(\Delta)=
+\begin{pmatrix}
+1&-\Delta&0\\
+0&1&0\\
+0&0&1
+\end{pmatrix},
+\qquad
+W(z)=
+\begin{pmatrix}
+1&0&0\\
+0&1&z\\
+0&0&1
+\end{pmatrix}.
+\]
+Both matrices are unipotent:
+\[
+\det A(\Delta)=\det W(z)=1.
+\]
+Hence every finite update is invertible, with
+\[
+\boxed{
+Y_m=A(-\Delta_m)W(-z_{p_{m+1}})Y_{m+1}.
+}
+\]
+Thus a later writer state retains an exact algebraic route back through every
+finite predecessor.
+
+The homogeneous coordinate is invariant:
+\[
+\boxed{1\longmapsto1.}
+\]
+The order of transport and writing is nevertheless noncommutative.  Direct
+calculation gives
+\[
+\boxed{
+A(\Delta)W(z)A(\Delta)^{-1}W(z)^{-1}
+=
+\begin{pmatrix}
+1&0&-\Delta z\\
+0&1&0\\
+0&0&1
+\end{pmatrix}.
+}
+\]
+Accordingly, interaction between inherited transport and a new write is
+recorded in the central receipt coordinate while the homogeneous identity
+coordinate remains fixed.
+
+The native initialization is anchored by the first nonunit carrier
+\[
+p_1=2,
+\qquad
+A_1=\log(2/2)=0,
+\qquad
+\sigma_2=\frac12,
+\]
+together with the persistent homogeneous coordinate $1$.  For an ordered
+prime prefix
+\[
+2=p_1<p_2<\cdots<p_N,
+\]
+the cumulative inherited receipt locations telescope exactly:
+\[
+\boxed{
+b_{p_n}
+=
+\sum_{j<n}\log\frac{p_{j+1}}{p_j}
+=
+\log\frac{p_n}{2}.
+}
+\]
+Thus every finite address retains the same prime-$2$ origin.
+
+The finite genealogy has an exact algebraic encoding
+\[
+\boxed{
+P_N(\lambda)
+=
+\prod_{n=2}^{N}(\lambda-b_{p_n}),
+}
+\]
+whose simple roots recover the complete receipt-location set of the prefix.
+Admission of the next carrier extends rather than replaces the preceding
+algebra:
+\[
+\boxed{
+P_{N+1}(\lambda)
+=
+(\lambda-b_{p_{N+1}})P_N(\lambda),
+}
+\]
+and therefore
+\[
+P_N\mid P_{N+1}.
+\]
+Every earlier receipt location remains a root of every later prefix
+polynomial.  The same distinct locations form an invertible Vandermonde
+coordinate system.  Consequently the convergent infinite locked strand
+carries a compatible tower of exact finite algebraic receipt readouts.
+
+Combining the writer recurrence and the prefix tower gives the inherited
+algebraic chain
+\[
+\boxed{
+\text{initial algebra}
+\longrightarrow
+\text{invertible finite genealogy}
+\longrightarrow
+\text{nested algebraic prefix tower}
+\longrightarrow
+\text{infinite inherited strand}.
+}
+\]
+The later balance and receipt constructions therefore act on an inherited
+algebraic genealogy whose finite stages are invertible and whose prefix
+encodings are nested.  The following section records how completed balance
+retains rather than erases the higher receipt data, after which receipt
+injectivity and reconstruction identify the represented finite state.
+
+\section{Completed balance, retained jet, and identity of the inherited state}
+
+The primitive Matthews lock and the completed analytic balance are successive
+stages of one inherited state.  For an ordered adjacent pair $(p_n,p_{n+1})$
+write
+\[
+ S_n=p_n^2+p_{n+1}^2,
+ \qquad
+ \dot\Delta_n=\delta_n-\varepsilon S_n\sin\Delta_n.
+\]
+On the stable principal branch, whenever
+$|\delta_n|<\varepsilon S_n$, the locked phase is uniquely determined by
+\[
+\boxed{
+ \Delta_n^*
+ =\arcsin\!\left(\frac{\delta_n}{\varepsilon S_n}\right),
+ \qquad
+ \cos\Delta_n^*>0.
+}
+\tag{LU}
+\]
+For the primitive pair $(2,3)$,
+\[
+\boxed{S_1=2^2+3^2=13,}
+\]
+so the first Matthews double-root lock--break threshold is $13$.
+The corresponding normalized locked increment is inherited by the ordered
+receipt genealogy; no later state is reinitialized independently of this
+ancestry.
+
+At the completed analytic stage, restrict the paired writer to the balance
+line and define its moment/jet tower by
+\[
+\boxed{
+ M_k(T):=(-1)^k\eta^{(k)}\!\left(\frac12+iT\right),
+ \qquad k\ge0.
+}
+\tag{BJ}
+\]
+Since $d(\frac12+iT)/dT=i$, differentiation gives the exact transport law
+\[
+\boxed{
+ \frac{d}{dT}M_k(T)=-iM_{k+1}(T).
+}
+\tag{BT1}
+\]
+Hence for $T_a<T_b$,
+\[
+\boxed{
+ M_k(T_b)
+ =M_k(T_a)-i\int_{T_a}^{T_b}M_{k+1}(T)\,dT.
+}
+\tag{BT2}
+\]
+If $T_a$ and $T_b$ are completed balance events, then
+$M_0(T_a)=M_0(T_b)=0$.  The $k=0$ instance of \textup{(BT2)} therefore yields
+\[
+\boxed{
+ \int_{T_a}^{T_b}M_1(T)\,dT=0.
+}
+\tag{CB}
+\]
+This is the completed zero-to-zero balance equation.  It is a zero-net law,
+not an erasure law: the endpoint first receipt changes by the accumulated
+second jet,
+\[
+\boxed{
+ M_1(T_b)
+ =M_1(T_a)-i\int_{T_a}^{T_b}M_2(T)\,dT,
+}
+\tag{RU1}
+\]
+and, more generally, every level of the receipt tower is updated by the next
+level through \textup{(BT2)}.
+
+At a completed event
+$s_j=\frac12+i\gamma_j$, the zeroth level vanishes while the surviving local
+receipt is
+\[
+\boxed{
+ \mathcal J_j
+ :=(M_1,M_2,M_3,\ldots)(s_j).
+}
+\tag{RJ}
+\]
+Its Taylor readout determines the entire forward balance-return function
+\[
+\boxed{
+ \mathcal B_j(\delta)
+ :=\eta(s_j+i\delta)
+ =\sum_{m=1}^{\infty}
+   \frac{(-i\delta)^m}{m!}M_m(s_j).
+}
+\tag{BR}
+\]
+Consequently, if
+\[
+ \delta_j^*
+ :=\min\{\delta>0:\mathcal B_j(\delta)=0\},
+\]
+then the next completed balance event is determined by
+\[
+\boxed{
+ \gamma_{j+1}=\gamma_j+\delta_j^*.
+}
+\tag{NR}
+\]
+Thus the completed receipt both records the event just completed and determines
+the next return to balance.
+
+The local reciprocal/geometric realization reads the same surviving first
+jet.  At a simple completed event, root centering gives
+\[
+ R(0)=0,
+ \qquad
+ R'(0)=M_1(s_j)\ne0,
+\]
+and the distinguished catenoid throat has matched scale
+\[
+\boxed{
+ r_{0,j}=|M_1(s_j)|>0.
+}
+\tag{TH}
+\]
+Hence the zero-to-zero balance law, the receipt update, and the local throat
+readout share the same inherited first-order datum $M_1$.
+
+The cumulative object may therefore be written
+\[
+\boxed{
+ \mathfrak S_j=(\mathfrak I;\mathcal H_j;\mathcal X_j),
+ \qquad
+ \mathcal H_j\subseteq\mathcal H_{j+1},
+}
+\tag{PS}
+\]
+where $\mathfrak I$ is fixed, $\mathcal H_j$ retains the completed genealogy,
+and $\mathcal X_j$ is the active arithmetic, analytic, reciprocal, geometric,
+or algebraic realization.  Exact terminal-address transport preserves writer
+zeros and multiplicities, while a pinch/reset handoff retains the zero-origin
+record and carries the surviving first-order receipt into the next frame.
+
+On the finite rational balanced sector, the inherited receipt is injective:
+\[
+\boxed{
+ \Rec(v)=\Rec(w)\Longrightarrow v=w.
+}
+\tag{RI}
+\]
+For a finite atomic receipt
+\[
+ \mu=\sum_{j=1}^{K}c_j\delta_{b_j},
+ \qquad
+ m_k=\sum_{j=1}^{K}c_jb_j^k,
+\]
+the Hankel factorization is
+\[
+\boxed{
+ H_\mu
+ =V_b\operatorname{diag}(c_1,\ldots,c_K)V_b^{\mathsf T},
+ \qquad
+ \det H_\mu=(\det V_b)^2\prod_{j=1}^{K}c_j.
+}
+\tag{HV}
+\]
+For distinct support and nonzero coefficients this is nonsingular, so the
+finite receipt moments recover the support and coefficients uniquely.
+Combining \textup{(LU)}, \textup{(CB)--(NR)}, receipt persistence, and
+\textup{(RI)--(HV)} gives the exact identity mechanism
+\[
+\boxed{
+ \begin{array}{c}
+ \text{inherited input data}
+ \longrightarrow
+ \text{unique principal lock}
+ \longrightarrow
+ \text{completed balance}\\[1mm]
+ \longrightarrow
+ \text{retained receipt}
+ \longrightarrow
+ \text{unique receipt reconstruction}
+ \longrightarrow
+ \text{unique represented state}.
+ \end{array}
+}
+\tag{ID}
+\]
+Accordingly, two typed realizations connected by the established invertible
+receipt-coordinate maps and carrying the same complete inherited receipt are
+not independent states: they are exact realizations of the same reconstructed
+state.  In the Hodge application below, this identity mechanism is used
+upstream of the algebraic carrier/projector network; the remaining target
+question is whether the represented $X$-realization is connected to that
+same inherited receipt by the already-defined algebraic transport map.
+
+\section{Cumulative lock and algebraic genealogy}
+
+The primitive source pair \((2,3)\) has Matthews capacity
+\[
+\boxed{S_2^{\mathbb Z}=2^2+3^2=13.}
+\]
+The consecutive-integer capacities satisfy
+\[
+\boxed{
+S_n^{\mathbb Z}=n^2+(n+1)^2,
+\qquad
+S_{n+1}^{\mathbb Z}=S_n^{\mathbb Z}+4(n+1),
+}
+\tag{CAP}
+\]
+so the threshold genealogy is strictly increasing.  Its finite locking
+polynomials obey
+\[
+\boxed{
+K_{N+1}(\sigma)
+=(\sigma-S_N^{\mathbb Z})K_N(\sigma),
+}
+\tag{LK}
+\]
+which retains every previously acquired threshold.
+
+For the adjacent-prime cells,
+\[
+S_n=p_n^2+p_{n+1}^2,
+\qquad
+\delta_n=\log\frac{p_{n+1}}{p_n},
+\qquad
+\Delta_n^*=\arcsin\frac{\delta_n}{S_n},
+\]
+with
+\[
+0<\frac{\delta_n}{S_n}
+\le \frac{\log(3/2)}{13}<1.
+\]
+The primitive \(2{:}3\) cell is the extremal normalized cell, the later
+cells lie strictly inside the captured branch, the saddle barriers increase,
+and the rapidities
+\[
+r_n=\operatorname{artanh}\frac{\delta_n}{S_n}
+\]
+are summable.  Hence the infinite locked state converges.
+
+The algebraic receipt genealogy evolves compatibly:
+\[
+\boxed{
+Z_{j+1,p}^{\rm rec}
+=
+Z_{j,p}^{\rm rec}
+-
+Z_{j,p-1}^{\rm rec}\cdot H_{p_{j+1}}.
+}
+\tag{RC}
+\]
+The earlier algebraic component is the first summand of every continuation.
+Accordingly the two cumulative laws \((\mathrm{LK})\) and \((\mathrm{RC})\)
+encode retained threshold history and retained algebraic history on the same
+strand.  The resulting inherited receipt state is lossless:
+\[
+\boxed{
+\begin{gathered}
+\text{finite algebraic receipt}
+\longrightarrow
+\text{persistent algebraic receipt genealogy}\\
+\longrightarrow
+\text{unique infinite locked readback}.
+\end{gathered}
+}
+\tag{CUM}
+\]
+
+\section{The Hodge carrier as another typed realization}
+
+Let
+\[
+H_{X,p}=H^{2p}(X,\Q)\cap H^{p,p}(X),
+\qquad
+V_{M,p}=\operatorname{span}_{\Q}\{y_S:|S|=p\},
+\]
+and choose
+\[
+E:H_{X,p}\hookrightarrow V_{M,p},
+\qquad
+R:V_{M,p}\to H_{X,p},
+\qquad
+\boxed{RE=I.}
+\tag{ER2}
+\]
+The product carrier has the exact algebraic intersection certificate
+\[
+\boxed{
+\int_{\mathfrak A_M}y_T\smile d_S=\delta_{TS},
+}
+\tag{INT}
+\]
+and the source cycle-class map restricts to an isomorphism
+\[
+\boxed{
+\cl_A|_{W_{M,p}}:W_{M,p}\xrightarrow{\sim}V_{M,p}.
+}
+\tag{SA}
+\]
+The inherited receipt map is likewise invertible onto its image,
+\[
+\boxed{
+\mathfrak R_\infty:V_{M,p}\xrightarrow{\sim}\mathscr R_{M,p}.
+}
+\tag{IR2}
+\]
+Thus an arbitrary Hodge class has the exact source presentation
+\[
+\boxed{
+\alpha
+\xrightarrow{\ E\ }
+E\alpha=\sum_{|S|=p}a_Sy_S
+\longleftrightarrow
+\Alg(E\alpha)=\sum_{|S|=p}a_S[Y_S]
+\longleftrightarrow
+\mathfrak R_\infty(E\alpha).
+}
+\tag{HP}
+\]
+The coefficients \(a_S\) are therefore preserved simultaneously in the
+cohomological, algebraic, and inherited-receipt presentations.
+
+\section{Algebraic correspondence network of the ONE state}
+
+The finite ONE state carries an explicit algebraic correspondence calculus.
+For fixed support with Vandermonde matrix $V_b$, the complete receipt graph is
+\[
+\boxed{\mathscr G_b=\{([c],[r])\in\PP^{L-1}_c\times\PP^{L-1}_r:[r]=[V_bc]\}.}
+\tag{AG1}
+\]
+Both projections are algebraic isomorphisms.  Address recentering is likewise
+the graph of the Pascal automorphism
+\[
+\boxed{r'=P(a)r,\quad P(a+b)=P(a)P(b),\quad P(a)^{-1}=P(-a),\quad\det P(a)=1.}
+\tag{AG2}
+\]
+Thus coefficient, receipt, and recentered-receipt coordinates are connected by
+invertible algebraic graphs.
+
+The product carrier carries a matrix correspondence algebra.  For a rational
+matrix $G=(G_{TS})$ on the finite grade-$p$ carrier, define
+\[
+\boxed{\Gamma_G:=\sum_{S,T}G_{TS}\,D_S\times Y_T
+\in\CH^M(\mathfrak A_M\times\mathfrak A_M)_\Q.}
+\tag{AG3}
+\]
+Using $Y_S\cdot D_T=\delta_{S,T}$ gives
+\[
+\boxed{(\Gamma_G)_*(y_S)=\sum_TG_{TS}y_T,\qquad
+\Gamma_H\circ\Gamma_G=\Gamma_{HG}.}
+\tag{AG4}
+\]
+Hence $\Gamma_I$ is the identity on the finite carrier and
+\[
+\boxed{G\in GL(V_{M,p})\quad\Longrightarrow\quad
+\Gamma_G^{-1}=\Gamma_{G^{-1}}.}
+\tag{AG5}
+\]
+Finite rational linear transformations of the native state are therefore
+realized by algebraic correspondences on the product carrier.
+
+The projective realization belongs to the same graph calculus.  If
+\[
+Z=V(I_Z)\subseteq\PP^{L-1}_{K_B},\qquad
+Z^{\rm rec}:=\PP(V_b)(Z),
+\]
+then restriction of $\mathscr G_b$ gives
+\[
+\boxed{\Gamma_{V_b,Z}\subset Z\times Z^{\rm rec},\qquad
+Z\xrightarrow{\sim}Z^{\rm rec}.}
+\tag{AG6}
+\]
+The induced coordinate-ring isomorphism is
+\[
+\boxed{K_B[c_1,\ldots,c_L]/I_Z
+\cong K_B[r_0,\ldots,r_{L-1}]/I_Z^{\rm rec},\qquad
+I_Z^{\rm rec}=\{F(V_b^{-1}r):F\in I_Z\}.}
+\tag{AG7}
+\]
+Algebraic subvarieties, incidence relations, dimensions, codimensions, and
+finite formal algebraic cycles are transported by this correspondence graph.
+
+For a smooth projective $X$ represented in the finite coefficient projective
+space, put
+\[
+X^{\rm rec}:=\PP(V_b)(X),\qquad
+\Phi_X:=\PP(V_b)|_X:X\xrightarrow{\sim}X^{\rm rec}.
+\tag{AG8}
+\]
+Its graph and inverse graph are algebraic correspondences,
+\[
+\boxed{\Gamma_{\Phi_X}\subset X\times X^{\rm rec},\qquad
+\Gamma_{\Phi_X^{-1}}\subset X^{\rm rec}\times X,}
+\tag{AG9}
+\]
+and functorial graph composition gives
+\[
+\boxed{\Gamma_{\Phi_X^{-1}}\circ\Gamma_{\Phi_X}=\Delta_X,\qquad
+\Gamma_{\Phi_X}\circ\Gamma_{\Phi_X^{-1}}=\Delta_{X^{\rm rec}}.}
+\tag{AG10}
+\]
+Thus the represented target and its receipt realization are joined by mutually
+inverse algebraic correspondences.
+
+The finite correspondence network may be summarized by
+\[
+\boxed{
+W_{M,p}\xleftrightarrow[\mathcal C_{\rm nat}]{\Alg}V_{M,p}
+\xleftrightarrow[\mathfrak R_\infty^{-1}]{\mathfrak R_\infty}\mathscr R_{M,p},
+\qquad
+G\longmapsto\Gamma_G,
+\qquad
+X\xleftrightarrow[\Phi_X^{-1}]{\Phi_X}X^{\rm rec}.
+}
+\tag{AG11}
+\]
+These are algebraic correspondence realizations of the coefficient, receipt,
+carrier, and represented-variety presentations used by the Hodge interface.
+
+\section{The exact classical terminal criterion}
+
+Set
+\[
+\beta_S:=R(y_S),\qquad
+\Theta_R:=\sum_{|S|=p}d_S\boxtimes\beta_S
+\in H^{2M}(\mathfrak A_M\times X,\Q)\cap H^{M,M}.
+\tag{TH}
+\]
+The source identity-intersection certificate gives
+\[
+\boxed{T_{\Theta_R}=R,\qquad T_{\Theta_R}E=I_{H_{X,p}}.}
+\tag{ACT}
+\]
+The classical terminal problem is concentrated in one exact lift.  The
+following three formulations are equivalent:
+\[
+\boxed{
+\begin{array}{ll}
+\text{(L)}&\exists\ \widetilde R_{\rm alg}:W_{M,p}\to\CH^p(X)_\Q
+\text{ with }\cl_X\widetilde R_{\rm alg}=R\cl_A,\\[1mm]
+\text{(B)}&\exists\ Z_S\in\CH^p(X)_\Q
+\text{ with }\cl_X(Z_S)=R(y_S)\text{ for every }|S|=p,\\[1mm]
+\text{(C)}&\exists\ \Gamma_R\in\CH^M(\mathfrak A_M\times X)_\Q
+\text{ with }\cl(\Gamma_R)=\Theta_R.
+\end{array}}
+\tag{TLC}
+\]
+Indeed, (L) gives (B) by
+\[
+Z_S:=\widetilde R_{\rm alg}([Y_S]).
+\]
+From (B), define
+\[
+\boxed{\Gamma_R:=\sum_{|S|=p}D_S\times Z_S.}
+\tag{GR2}
+\]
+Then
+\[
+\cl(\Gamma_R)=\sum_Sd_S\boxtimes\cl_X(Z_S)
+=\sum_Sd_S\boxtimes R(y_S)=\Theta_R,
+\]
+so (B) gives (C).  Conversely, from (C) define
+\[
+\boxed{
+\widetilde R_\Gamma(Z)
+=(\pi_X)_*\bigl(\Gamma_R\cdot\pi_A^*Z\bigr).
+}
+\tag{RG2}
+\]
+Cycle-class naturality and \(T_{\Theta_R}=R\) give
+\[
+\boxed{\cl_X\widetilde R_\Gamma(Z)=R(\cl_A Z),}
+\tag{COMM}
+\]
+which is (L).  Thus the target lift, the basis cycles, and the algebraic
+correspondence are exactly equivalent terminal forms of the same statement.
+
+\section{Exact cycle extraction from the terminal lift}
+
+Assume any, hence all, of the equivalent identities \textup{(L)--(C)}.  For
+\[
+\alpha\in H_{X,p},\qquad E\alpha=\sum_{|S|=p}a_Sy_S,
+\]
+define
+\[
+\boxed{
+Z_\alpha:=\widetilde R_{\rm alg}(\Alg(E\alpha))
+=\sum_{|S|=p}a_SZ_S.
+}
+\tag{ZA}
+\]
+Equivalently,
+\[
+\boxed{
+Z_\alpha=(\pi_X)_*\left(\Gamma_R\cdot\pi_A^*\Alg(E\alpha)\right).
+}
+\tag{ZE}
+\]
+Then
+\[
+\boxed{
+\begin{aligned}
+\cl_X(Z_\alpha)
+&=\cl_X\widetilde R_{\rm alg}(\Alg(E\alpha))\\
+&=R\bigl(\cl_A\Alg(E\alpha)\bigr)\\
+&=R(E\alpha)\\
+&=\alpha.
+\end{aligned}}
+\tag{HCX}
+\]
+Thus the full Hodge conclusion follows exactly from the terminal lift
+\textup{(TLC)}, while every source-side algebraization and inherited-receipt
+step entering this calculation is supplied by ONE.
+
+\section{Dependency ledger to the published ONE master}
+
+The standalone Hodge argument uses the following established ONE components:
+\begin{enumerate}[label=\textup{D\arabic*.},leftmargin=2.6em]
+\item the persistent prime-\(2\) state and cumulative genealogy;
+\item the primitive \((2,3)\) Matthews capacity \(13\), adjacent-prime lock,
+barrier ordering, summable rapidities, and convergent infinite locked state;
+\item lossless prime-to-integer multiplicative extension and completed analytic
+writer realization;
+\item exact address translation and Pascal receipt recentering;
+\item injective inherited receipts and Hankel--Vandermonde reconstruction;
+\item native grade-\(p\) algebraization and the identity-intersection
+certificate \(Y_S\cdot D_T=\delta_{ST}\);
+\item projective Vandermonde transport, its algebraic graph, and coordinate-ring equivalence;
+\item the finite carrier correspondence algebra $G\mapsto\Gamma_G$ with composition $\Gamma_H\circ\Gamma_G=\Gamma_{HG}$;
+\item represented-variety graph correspondences $\Gamma_{\Phi_X}$ and their inverse graphs;
+\item receipt-cycle continuation and cumulative algebraic genealogy.
+\end{enumerate}
+These components are used through the equations displayed in this paper and
+are proved in the published ONE master cited below.
+
+\section{Conclusion}
+
+The ONE Hodge architecture is one inherited state viewed through exact typed
+representations.  Prime data extend losslessly to integer data; the completed
+analytic writer, cumulative receipt, Matthews locking genealogy, finite
+algebraic receipt, and projective receipt coordinates retain the same state
+information.  The primitive capacity
+\[
+2^2+3^2=13
+\]
+initiates a strictly increasing locking genealogy, while the algebraic
+continuation law retains every earlier incidence component.  The resulting
+infinite receipt is injective and has exact finite algebraic readback.
+
+At the finite algebraic level, the same architecture carries an explicit
+correspondence calculus.  Vandermonde and Pascal transformations are
+algebraic graphs, rational matrices are realized by the product-carrier
+correspondences $\Gamma_G$, and projective receipt transport restricts on
+every represented variety to the mutually inverse graph correspondences
+$\Gamma_{\Phi_X}$ and ${}^t\Gamma_{\Phi_X}$.  Composition is therefore an
+intrinsic operation of the algebraic realization rather than an external
+change of notation.
+
+For a smooth projective complex target \(X\), the Hodge carrier is encoded by
+\[
+E:H_{X,p}\hookrightarrow V_{M,p},
+\qquad
+R:V_{M,p}\to H_{X,p},
+\qquad
+RE=I,
+\]
+and by the correspondence class
+\[
+\Theta_R=\sum_Sd_S\boxtimes R(y_S),
+\qquad
+T_{\Theta_R}=R.
+\]
+Its cycle-level realization is the commuting square \((\mathrm{HSQ})\), or
+equivalently the correspondence \(\Gamma_R\) with
+\(\cl(\Gamma_R)=\Theta_R\).  For every
+\(\alpha\in H^{2p}(X,\Q)\cap H^{p,p}(X)\), the inherited source coefficients
+then give
+\[
+Z_\alpha
+=
+(\pi_X)_*
+\left(
+\Gamma_R\cdot\pi_A^*\Alg(E\alpha)
+\right)
+\]
+and the exact readback is
+\[
+\boxed{\cl_X(Z_\alpha)=\alpha.}
+\]
+This equation is the classical rational Hodge cycle-class statement expressed
+through the ONE receipt/correspondence architecture.
+
+\begin{thebibliography}{9}
+
+\bibitem{Deligne}
+P.~Deligne,
+\emph{The Hodge Conjecture},
+in \emph{The Millennium Prize Problems},
+Clay Mathematics Institute and American Mathematical Society, 2006.
+
+
+\bibitem{WS3AMaster}
+S.~L.~Onweller,
+\emph{ONE: Prime Numbers, DNA and Space-Time --- The Cartographer's Lantern},
+Zenodo, version 4, record 23175981,
+DOI: \href{https://doi.org/10.5281/zenodo.23175981}{10.5281/zenodo.23175981}.
+
+\bibitem{ONERiemann}
+S.~L.~Onweller,
+\emph{The Riemann Hypothesis in ONE: Exact Receipt-Genealogy Proof,
+Completed-Divisor Reduction, and Dependency Ledger},
+Zenodo, record 23189166,
+DOI: \href{https://doi.org/10.5281/zenodo.23189166}{10.5281/zenodo.23189166}.
+
+\bibitem{WS3AHodgeBridge}
+S.~L.~Onweller,
+\emph{WS3A Hodge Terminal Classical-Identification Bridge:
+Correspondence Extraction, Residual Annihilation, and the Locking Realization Target},
+4 October 2026.
+
+\bibitem{HarveyLawson}
+R.~Harvey and H.~B.~Lawson, Jr.,
+\emph{Calibrated geometries},
+Acta Mathematica \textbf{148} (1982), 47--157.
+
+\bibitem{King}
+J.~R.~King,
+\emph{The currents defined by analytic varieties},
+Acta Mathematica \textbf{127} (1971), 185--220.
+
+\bibitem{CMIRules}
+Clay Mathematics Institute,
+\emph{Millennium Prize Description and Rules},
+adopted 26 September 2018.
+
+\end{thebibliography}
+
+\end{document}

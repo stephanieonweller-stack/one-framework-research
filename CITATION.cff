@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below, and cite the Zenodo DOI of the specific paper you use."
+type: dataset
+title: "ONE Framework Research"
+abstract: "Independent research preprints, working papers, LaTeX sources and verification code for the ONE / WS3A / Kazamibeau prime-number framework and the Matthews Resonance framework. Not peer-reviewed."
+authors:
+  - family-names: Onweller
+    given-names: Stephanie L.
+    affiliation: "The Matthews Resonance Laboratory"
+    email: stephanie@thematthewsresonance.com
+repository-code: "https://github.com/stephanieonweller-stack/one-framework-research"
+url: "https://thematthewsresonance.com"
+license: CC-BY-4.0
+date-released: 2026-12-05
+keywords:
+  - prime numbers
+  - Riemann hypothesis
+  - Yang-Mills
+  - Hodge conjecture
+  - Birch and Swinnerton-Dyer
+  - P versus NP
+  - Flint Hills series
+  - phase locking
+  - AI-assisted research

@@ -1,0 +1,496 @@
+\documentclass[11pt,oneside]{article}
+\usepackage[letterpaper,top=0.87in,bottom=0.88in,left=0.93in,right=0.93in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,array,microtype,xcolor,hyperref,fancyhdr,enumitem}
+\definecolor{ink}{HTML}{172C3A}
+\definecolor{accent}{HTML}{245F65}
+\hypersetup{colorlinks=true,linkcolor=accent,urlcolor=accent,pdftitle={ONE: Collective Capacity and Exact Decision},pdfauthor={Stephanie L. Onweller (research); new mathematical edition}}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\textsc{ONE / WS3A}}\rhead{\small Collective Capacity and Exact Decision}\cfoot{\thepage}\setlength{\headheight}{14pt}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{criterion}[theorem]{Criterion}
+\newcommand{\poly}{\operatorname{poly}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlist{nosep,leftmargin=*}
+\allowdisplaybreaks[2]
+\begin{document}
+\begin{titlepage}
+\vspace*{1.25in}
+{\large\color{accent}\textsc{Matthews Resonance Research}\par}
+\vspace{0.45in}
+{\fontsize{42}{48}\selectfont\bfseries\color{ink} ONE\par}
+\vspace{0.2in}
+{\LARGE\bfseries Collective Capacity and Exact Decision\par}
+\vspace{0.22in}
+{\large The native prime receipt, finite contact isolation, joint binary attainment and collective occupancy\par}
+\vspace{0.6in}
+{\large Research of Stephanie L. Onweller\par}
+{\small New proof-positive mathematical monograph $\cdot$ 27 November 2026\par}
+\vfill
+\hrule\medskip
+\textbf{Abstract.} The ordered prime receipt gives a lossless integer realization of explicit multiplicity. The collective exact-cover readout is developed through disjoint-support contraction, finite contact isolation, affine parity floors, signed lattice closure, and consistent local marginal systems. Native rank-three conflict graphs admit polynomial clique generation and exact odd-cycle separation. Adaptive capacity contraction preserves completion, with explicit certificate rules and polynomial resource bounds for the stated procedures. The parent complete 570-case benchmark is retained with its 318 feasible and 252 infeasible decisions. An independent 1,000-ledger verification compares six exact readouts. The integrated decision criterion specifies the universal residual closure theorem.
+\end{titlepage}
+\setcounter{tocdepth}{2}\tableofcontents\clearpage
+\part{Native receipt and arithmetic realization}
+\section{Origin, adjacent transport and inherited coordinate}
+The origin is the persistent identity $Y_0=(0,0,1)^T$ and the primitive fused pair $(2,3)$. In ONE terminology the originating $+1$ is God. The mathematical content of persistence is invariance of the third coordinate in the affine writer. The ordered prime chain begins $p_1=2$, $p_2=3$. Its adjacent increments and accumulated address are
+\[
+\delta_j=\log(p_{j+1}/p_j),\qquad a_j=\sum_{i<j}\delta_i=\log(p_j/2).
+\]
+These are the native origin and prime receipt identities in the November 9 complete master, Section I.58.1, equation (381). The same source gives the density-selected shell $p^{-1}=p^{-2\sigma}$ and the positive orientation of the native locked-load product. The following derivations develop their arithmetic content and the exact finite decision interface.
+\begin{theorem}[Ordered transport]
+For $1\le u<v$, the interval address satisfies $a_v-a_u=\log(p_v/p_u)$. The ordered increment data with initial value $p_1=2$ determine every prime address.
+\end{theorem}
+\begin{proof}
+The intermediate ratios cancel in the product $\prod_{j=u}^{v-1}p_{j+1}/p_j=p_v/p_u$. Taking logarithms gives the first claim. Recursively $p_{j+1}=p_j\exp(\delta_j)$, so the initial address and all increments determine the chain.
+\end{proof}
+\begin{proposition}[Intrinsic half]
+For a prime $p$, the equality $|p^{-\sigma}|^2=p^{-1}$ for real $\sigma$ selects exactly $\sigma=1/2$.
+\end{proposition}
+\begin{proof}
+Taking logarithms gives $-2\sigma\log p=-\log p$. Since $p>1$, division by $\log p$ gives the result.
+\end{proof}
+\subsection{Positive locked-load orientation}
+Let $\gamma_j>0$ be the native summable loads of the November master. Define $L(z)=\prod_{j\ge1}\cosh(\gamma_jz)$. The product is locally uniformly convergent: on $|z|\le R$, the Taylor series bounds $|\cosh(\gamma_jz)-1|\le C_R\gamma_j^2$ once $\gamma_j\le1$. Summability of $\gamma_j$ gives summability of their squares, so the infinite product defines an entire function and is normalized by $L(0)=1$.
+\begin{theorem}[Native positive orientation]
+At $z=x+iT$ with $x>0$, one has
+\[
+\operatorname{Re}\frac{L'(z)}{L(z)}=\sum_{j\ge1}\gamma_j\frac{\sinh(2\gamma_j x)}{\cosh(2\gamma_j x)+\cos(2\gamma_j T)}>0.
+\]
+\end{theorem}
+\begin{proof}
+Each factor has zeros only on the imaginary axis. The sum of logarithmic derivatives converges locally uniformly in the open right half-plane because its tail is bounded on compact sets by a constant times $\gamma_j^2$. Differentiating the convergent product gives $\sum_j\gamma_j\tanh(\gamma_jz)$. Taking the real part yields the displayed quotient; its numerator and denominator are strictly positive for $x>0$. The positive first term gives strict positivity of the sum.
+\end{proof}
+\subsection{Finite receipt realization}
+For computational purposes, assign a distinct prime $p_i$ to each identity $i$ in a finite ledger. A multiplicity vector $c\in\mathbb N^n$ has integer receipt $R(c)=\prod_i p_i^{c_i}$. The zero multiplicity has receipt $1$. This realization gives an explicit finite arithmetic encoding of the computational identities, using the native ordered prime addresses.
+\begin{theorem}[Lossless multiplicity receipt]
+$R(c+d)=R(c)R(d)$; $R(c)=R(d)$ if and only if $c=d$. A relationship $T_g$ deposits $\prod_{i\in T_g}p_i$. A collection of deposits equals the full target $\prod_i p_i$ exactly when its incidence sum is $\mathbf1$.
+\end{theorem}
+\begin{proof}
+Multiplication adds exponents. Uniqueness of prime factorization gives injectivity and the target assertion. In particular the identity receipt $1$ is neutral under every deposit.
+\end{proof}
+\begin{proposition}[Receipt bit cost]
+For $m$ explicit three-element relationships on $n$ identities, every selected receipt has bit length at most $1+3m\lceil\log_2 p_n\rceil$. A full target has bit length at most $1+n\lceil\log_2 p_n\rceil$. The first $n$ primes and all receipts can be constructed in polynomial bit time in the explicit ledger length.
+\end{proposition}
+\begin{proof}
+Each relationship adds three prime factors, so the stated length follows by taking logarithms. The standard bound $p_n=O(n\log(n+1))$ permits enumeration by a sieve in polynomial time; small $n$ is handled directly. Binary integer multiplication of polynomial-length integers has polynomial bit cost. A supplied receipt can be read back by repeated division by the known admitted primes, with at most $3m$ successful divisions. This readback uses the known prime list, not a general factoring oracle.
+\end{proof}
+The population law, invariant total one and finite accumulation are distinct from the number of distinct joint computational states. The product receipt preserves each selected history's multiplicity; the collective evaluator below preserves the entire family of compatible histories.
+\section{The explicit collective decision problem}
+Let $H$ have $n=3q$ identities and let $\mathcal T=(T_1,\ldots,T_m)$ be a list of triples. Define $A_{ig}=\mathbf1_{i\in T_g}$. The target is
+\[
+Ax=\mathbf1,\qquad x\in\{0,1\}^m.
+\]
+Let $C$ be the number of solutions, $L$ the explicit input length. This is Exact Cover by 3-Sets (X3C), an NP-complete problem. Inputs with $n$ not divisible by three reject immediately. The empty ground set has the empty completion. A witness is verified by adding incidence columns and comparing each row with one.
+\begin{theorem}[Absolute binary floor]\label{newfloor}
+Every binary word $x$ with $Ax\equiv\mathbf1\pmod2$ has $|x|\ge q$. Equality holds exactly at a completion.
+\end{theorem}
+\begin{proof}
+Each entry of $Ax$ is a positive odd integer. Summing gives $3|x|=\sum_i(Ax)_i\ge n$. Equality forces every entry to equal one, and any completion satisfies the parity condition and has weight $q$.
+\end{proof}
+\begin{proposition}[Residual conservation]
+Fix a selected triple $T$. Removing its identities and every intersecting candidate gives a residual ledger whose completions are in bijection with the original completions containing $T$. Excluding a candidate deletes only completions using it.
+\end{proposition}
+\begin{proof}
+No other selected triple can intersect $T$ in a cover. Restriction to its complement and adjoining $T$ are inverse operations. Deleting an unselected candidate leaves all selections avoiding it unchanged.
+\end{proof}
+\section{Support closure and component factorization}
+An uncovered identity of degree zero certifies infeasibility. An uncovered identity of degree one forces its unique candidate. Iterate selection and deletion until no such identity remains. Each nonterminal step removes a candidate or an identity. The exact terminal decision is preserved under the residual bijections.
+\begin{theorem}[Component product]
+If the incidence graph splits into connected components $(H_j,\mathcal T_j)$, then $C=\prod_j C_j$. A witness is obtained by joining one witness from each component; any infeasible component rejects the parent.
+\end{theorem}
+\begin{proof}
+Each candidate has all its identities in its own incidence component. The original equations therefore split into independent blocks. Cartesian products of block completions give exactly the global completions.
+\end{proof}
+\begin{proposition}[Twofold identity family]
+For ledgers in which each identity occurs in at most two candidates, support propagation followed by binary implication decides completion and constructs a witness in polynomial time.
+\end{proposition}
+\begin{proof}
+Rows of degree zero and one are handled as above. A row of degree two on variables $x_u,x_v$ enforces $x_u+x_v=1$, or $x_v=1-x_u$. Construct the graph of these relations. Each connected component is assigned by choosing one root bit and alternating along edges. An odd cycle makes the equations inconsistent; an even-cycle component is bipartite and has two orientations unless a root value has already been fixed. Graph traversal checks consistency and propagates all values in polynomial time. Every row is then satisfied exactly.
+\end{proof}
+\subsection{Witness readback from a decision procedure}
+If a total decision procedure for explicit X3C is available, first decide the input. On YES, select an uncovered identity and test each candidate containing it by restricting to its residual ledger. At least one test returns YES. Select that candidate and continue. At most $m$ candidate tests are needed if tested alternatives are permanently deleted or selected. Every residual has polynomial encoding length; thus polynomial decision time yields polynomial witness time. A direct binary certificate at the end checks the entire inherited receipt.
+\part{Exact contraction and finite isolation}
+\section{Square-free collective algebra}
+Let $\mathcal A=\mathbb Z[z_1,\ldots,z_n]/(z_i^2:1\le i\le n)$, with $z^S=\prod_{i\in S}z_i$. Its basis is indexed by subsets of $H$. A product $z^S z^T$ equals zero for intersecting supports and $z^{S\cup T}$ otherwise. Define
+\[
+F_b(z)=\prod_{g=1}^b(1+z^{T_g}),\qquad D_b(S)=[z^S]F_b.
+\]
+\begin{theorem}[Exact disjoint-mask recurrence]
+$D_0(S)=\mathbf1_{S=\varnothing}$, and
+\[
+D_b(S)=D_{b-1}(S)+\mathbf1_{T_b\subseteq S}D_{b-1}(S\setminus T_b),\qquad D_m(H)=C.
+\]
+\end{theorem}
+\begin{proof}
+Multiplication by $1+z^{T_b}$ retains the old support or adds the new disjoint support. Terms with a repeated identity vanish. Induction identifies each surviving monomial with the disjoint selected candidates having exactly that union. The terminal union $H$ is the completion criterion.
+\end{proof}
+The coefficient bound $D_b(S)\le2^b$ gives $m+1$ bits per coefficient. A full table costs $O(m2^n\operatorname{poly}(L))$ bit operations. Positivity alone can be propagated by replacing addition with Boolean OR; the same recurrence retains the support of the positive coefficients.
+\begin{theorem}[Live frontier evaluator]
+Fix an ordering of the $m$ relationships. At cut $b$, define $F_b$ (here a set) as the identities occurring both before or at the cut and after it. Put $w=\max_b|F_b|$. There is an exact count and witness evaluator of cost $2^w\operatorname{poly}(L)$.
+\end{theorem}
+\begin{proof}
+If any identity occurs in no relationship, return zero at once. At each cut store only the occupied subset of the frontier. An identity with its last occurrence at the current candidate must be occupied before it is forgotten. An identity with its first occurrence is introduced as unoccupied. Each branch excludes or selects the next candidate; selection is valid exactly when all three of its identities are currently unoccupied. Update the three bits and enforce the last-occurrence test. The states merge by summing counts, or by OR with one predecessor pointer for witness recovery. All forgotten identities have been covered exactly once; no future relationship can alter them. Induction gives a bijection between histories reaching a state and partial disjoint selections satisfying all forgotten rows. The terminal empty state counts exactly the covers. Each cut has at most $2^w$ states and two transitions per state, with polynomial work and bit size per transition.
+\end{proof}
+For $w=O(\log L)$, this theorem gives a polynomial evaluator. The supplied order controls the value of $w$. A tree decomposition gives an analogous bag-interface computation, with disjointness and the required cover of forgotten labels enforced at joins.
+\subsection{Exact linear interface rank}
+\begin{theorem}[Complementary pairing]
+For a boundary of $r$ identities, the full gluing bilinear form on arbitrary mask tables is $u^TPv$, where $P_{S,T}=\mathbf1_{T=H_\partial\setminus S}$. Its rank is $2^r$, so a linear compression preserving every pairing has dimension at least $2^r$.
+\end{theorem}
+\begin{proof}
+A left and right partial support complete the boundary precisely when complementary. Thus $P$ is a permutation matrix, invertible over the rationals. If the bilinear form factors through $d$ linear coordinates on one side its rank is at most $d$. Consequently $d\ge2^r$.
+\end{proof}
+This statement concerns arbitrary tables and exact linear representations. It identifies the joint information preserved by the interface. A structured table representation can use its own invariants and cost analysis.
+\section{Complete charge and signed readback}
+The following exact encodings exhibit a single terminal coefficient without losing simultaneous incidence information.
+\begin{theorem}[Radix charge]
+Choose integer $B>m$ and assign $w_i=B^{i-1}$ to identity $i$. Set $u_g=\sum_{i\in T_g}w_i$ and $t=\sum_{i=1}^nw_i$. Then
+\[
+\sum_g u_gx_g=t\quad\Longleftrightarrow\quad Ax=\mathbf1\quad (x\in\{0,1\}^m).
+\]
+The radix values and target have polynomial encoding length.
+\end{theorem}
+\begin{proof}
+Every incidence digit is between zero and $m<B$. Hence the sum has no base-$B$ carry, and equality of radix integers is equality of every digit. Each number has at most $n\lceil\log_2B\rceil+1$ bits; take $B=m+1$ for $m\ge1$.
+\end{proof}
+\begin{corollary}[Univariate terminal coefficient]
+The coefficient of $z^t$ in $\prod_g(1+z^{u_g})$ equals $C$.
+\end{corollary}
+The target magnitude is generally exponential in $n$, even though its binary description is polynomial. A residue table modulo $d$ is a different exact computational object with $d$ states.
+\begin{theorem}[Residue upper coefficient]
+Let $\mathcal K$ partition the candidates into pairwise-conflicting classes. For a residue modulus $d\ge1$, define
+\[
+R(y,z)=\prod_{K\in\mathcal K}\left(1+z\sum_{g\in K}y^{u_g\bmod d}\right)\pmod{y^d-1,z^{q+1}}.
+\]
+The coefficient $U=[z^qy^{t\bmod d}]R$ is an upper bound for $C$. Its exact evaluation takes $\operatorname{poly}(L,q,d)$ bit operations.
+\end{theorem}
+\begin{proof}
+A cover selects exactly $q$ candidates and at most one from each class. Its charge is $t$ and therefore contributes one to the designated coefficient. All coefficients are nonnegative, so extra choices only increase it. Maintain a table with $(q+1)d$ integer entries; each class adds its listed shifts. Counts are at most $2^m$ and have $m+1$ bits. There are polynomially many shifts per entry in the explicit input length.
+\end{proof}
+If a class must contribute exactly one candidate, removing its constant term retains all covers. A zero upper coefficient certifies rejection. For the parent contact bound $D_k$, this certificate transfers to the infeasible side of the isolation gap.
+\subsection{Projection by characters}
+Let $\omega=\exp(2\pi i/d)$. For any integer $a$,
+\[
+\frac1d\sum_{j=0}^{d-1}\omega^{j(a-t)}=\mathbf1_{a\equiv t\ (\mathrm{mod}\ d)}.
+\]
+This follows by the finite geometric series. Hence modular coefficient readback is a signed or complex projection of the same factorized weights. A polynomial-size product is an encoding of the terms; evaluation is measured by its explicit arithmetic cost, including the modulus or a separately derived structured projection.
+\section{Contact separation and coarse readout}
+The parent Section 53 records the native Green hard majorant $378$, the positive contact telescope, the isolation horizon and the normalized contact observable $D_k$. The source register explicitly supplies the following gap for nonempty ledgers:
+\begin{equation}\label{gapnew}
+C=0\Rightarrow 0<D_k\le15/232,\qquad C\ge1\Rightarrow D_k\ge1.
+\end{equation}
+The original definitions of the Green operator and the horizon belong to the parent construction. Here the finite decision consequences of its recorded gap are derived exactly.
+\begin{theorem}[Factor-two and ratio-eight decision]
+A factor-two approximation $D_k/2\le\widehat D\le2D_k$ decides the ledger by $\widehat D\ge1/2$. An enclosure $0<L_D\le D_k\le U_D$ with $U_D/L_D\le8$ decides by $U_D\ge1$.
+\end{theorem}
+\begin{proof}
+In the infeasible case, $\widehat D\le30/232<1/2$ and $U_D\le8D_k\le120/232<1$. In the feasible case the corresponding lower bounds are $1/2$ and $1$. Both tests therefore agree with the binary decision.
+\end{proof}
+\begin{proposition}[General isolation ratio]
+For a positive observable with NO bound $a>0$ and YES lower bound $b>a$, any enclosure ratio $\rho<b/a$ gives exact decision by testing $U\ge b$. A symmetric multiplicative error $f\ge1$ suffices if $f^2a<b$.
+\end{proposition}
+\begin{proof}
+On NO, $U\le\rho a<b$; on YES, $U\ge b$. In the symmetric case, the estimate is at most $fa$ on NO and at least $b/f$ on YES, with strict separation by the assumed inequality.
+\end{proof}
+For the parent gap, $b/a=232/15$. The decision endpoint uses constant accuracy instead of integer completion counting. Parent Section 53.3 records the converse equivalence for the normalized charge; the forward implication here follows from the gap, with the total evaluator cost included in the polynomial bound.
+\subsection{Conditional proportions and adaptive telescoping}
+The equal $+1$ distribution and positive cyclic readout yield the parent rescaled mean with a fixed gap. Sections 38 and 39 supply a shared adjoint readout, coarse-proportion witness theorem and adaptive telescoping. The following elementary telescoping calculation exhibits the quantitative mechanism independently.
+Let $W$ be a positive finite weight on a binary family. For a prefix $s$, write $Z(s)=\sum_{x\succeq s}W(x)$ and $p(a\mid s)=Z(sa)/Z(s)$ where $Z(s)>0$. Choose a positive branch at each step. For a full word $x$, $\prod_{j=1}^m p(x_j\mid x_{<j})=W(x)/Z(\varnothing)$. If each selected proportion is approximated with relative error at most $\epsilon=1/(8m)$, then their product differs by a multiplicative factor between $(1-\epsilon)^m$ and $(1+\epsilon)^m$. Bernoulli's inequality bounds the first below by $7/8$ and $e^{1/8}<8/7$ bounds the second above. Consequently the reciprocal estimator $W(x)/\prod_j\widehat p_j$ lies between $7Z/8$ and $8Z/7$, in particular within $[3/4,4/3]Z$.
+\paragraph{Recorded execution.} Parent Section 39 compares a recursive evaluator to explicit enumeration on 1,000 seeded ledgers. All normalizers and unnormalized weights agree. The 2,823 coarse conditional queries on grid $1/(8m)$ yield observed ratios $0.9628505$ to $1.1428572$, inside the parent interval $[3/4,4/3]$. The remote-dependence result identifies the joint information beyond a bounded local view.
+\part{Joint binary attainment and constructive elimination}
+\section{Rational rank and affine floor}
+\begin{theorem}[Rank-parameterized exact evaluation]
+Let $r=\operatorname{rank}_{\mathbb Q}A$. Exact cover has a deterministic count, decision and witness evaluator of bit cost $2^{m-r}\operatorname{poly}(L)$.
+\end{theorem}
+\begin{proof}
+Rational elimination either establishes inconsistency or expresses pivot coordinates as affine rational functions of $m-r$ free coordinates. Enumerate binary assignments to these free coordinates and evaluate the pivot coordinates exactly. Keep the assignment precisely when all pivot values belong to $\{0,1\}$ and all original equations hold. Every completion has exactly one free-coordinate assignment. Determinantal bounds on the binary matrix and polynomial-size right hand side give polynomial bit length for the elimination, evaluations and comparisons.
+\end{proof}
+The parent rational-rank result records this evaluator at source line 875. Its rank parameter is distinct from the supplied frontier width; either can govern an exact contraction.
+\subsection{Affine parity coordinates}
+Over $\mathbb F_2$, reduce $Ax=\mathbf1$ to either contradiction or an affine parametrization $x=x^0+Nt$, $t\in\mathbb F_2^h$, where $h=m-\operatorname{rank}_{\mathbb F_2}A$. The map is injective. Group identical nonconstant linear forms in the rows of $N$. For a form $\ell$, let $a_\ell$ count occurrences with offset zero and $b_\ell$ with offset one. Let $c$ count constant-one coordinates. Then, as an integer identity,
+\[
+|x(t)|=c+\sum_\ell\bigl(a_\ell\ell(t)+b_\ell(1-\ell(t))\bigr).
+\]
+Define $B=c+\sum_\ell\min(a_\ell,b_\ell)$ and $d_\ell=|a_\ell-b_\ell|$. Choose $e_\ell\in\{0,1\}$ minimizing the contribution. The grouped weight is
+\[
+|x(t)|=B+\sum_\ell d_\ell\mathbf1_{\ell(t)\ne e_\ell}.
+\]
+Ties have weight zero and can be ignored. This is a direct weighted violation identity, with the absolute decision floor supplied by Theorem~\ref{newfloor}.
+\begin{theorem}[Fixed-budget affine floor evaluator]
+If $q-B<0$, the ledger has no completion. Otherwise put $b=q-B$. The affine floor can be tested in $\sum_{j=0}^{b}\binom{s}{j}\operatorname{poly}(L)$ bit operations, where $s$ is the number of positive-weight forms. The evaluator is polynomial for fixed $b$.
+\end{theorem}
+\begin{proof}
+Each violated positive-weight form costs at least one. Enumerate subsets of at most $b$ forms, retaining only those of total penalty $b$. Prescribe the opposite of $e_\ell$ for exactly this subset and $e_\ell$ for all other positive-weight forms. These prescriptions form linear equations over $\mathbb F_2$, solved by elimination. A consistent system gives a binary affine word of weight $B+b=q$, hence a completion. Conversely the violation set of any completion appears in the enumeration. The cost per system is polynomial. If $B>q$, every word is above the floor.
+\end{proof}
+\subsection{Complete three-uniform family}
+Let $n=3q\ge9$ and take every triple. Every affine coordinate is nonconstant, and any two have distinct linear forms. To prove this, a constant coordinate would mean that its unit coordinate vector lies in the binary row space of $A$; identical forms would similarly imply a row-space word of weight two. Every row-space word is determined by a label vector $v\in\mathbb F_2^n$. If $v$ is zero, the word is zero; if $v$ is all one, every triple is odd. Otherwise choose $a,b$ with opposite bits. For each pair $i,j$ outside $\{a,b\}$ exactly one of $aij,bij$ has odd sum. This supplies at least $\binom{n-2}{2}>2$ nonzero coordinates. Therefore no weight-one or weight-two row-space word exists. The grouped weight has $B=0$ and each penalty one. The budget is $q$, unbounded in the family, although a completion is immediate by partitioning into triples. This explicitly separates the resource parameter of the fixed-budget evaluator from the existence of an easy witness.
+\paragraph{Recorded scale.} The parent cap-six algorithm returns an inconclusive result at $n=24$, $m=2024$, affine dimension $2000$, budget eight. On 250 fresh seeded ledgers the same cap certifies 148 YES and 81 NO, leaving 21 undecided; the largest search visits 199,974 nodes. All 229 certified decisions match independent exact recursion.
+\section{Signed lattice and residual contraction}
+An integer residual system is $A_Rx=b_R$. Its column lattice is $\mathcal L(A_R)=A_R\mathbb Z^{m_R}$. Every binary completion lies in this integer image. Membership is equivalent to equality of the canonical column Hermite normal forms of $A_R$ and $[A_R\mid b_R]$. The integer normal-form computation handles rank deficiency by the canonical basis for the generated lattice. Empty systems are checked directly.
+\begin{theorem}[Conditional lattice closure]
+Probe the two alternatives of each residual candidate by exact integer-lattice membership. Rejection of one alternative forces the other; rejection of both certifies the parent infeasible. At most $m$ strict contraction rounds and $2m$ probes per round suffice to reach a fixed point or a certified decision. The entire procedure has polynomial bit cost.
+\end{theorem}
+\begin{proof}
+Binary completions partition between the two alternatives. Fixing $x_g=e$ replaces the right hand side by $b_R-eA_g$ and deletes column $g$. Lattice nonmembership excludes every integer solution and therefore every binary solution of that alternative. Selecting the other value preserves every completion. Every strict round removes at least one column. A full round has at most $2m$ membership tests. Polynomial-bit-time integer normal forms and residual updates supply the stated cost. If a complete binary word is obtained, verify it against the original incidence equations. A fixed point retains its residual system.
+\end{proof}
+\subsection{Modular consequences and exact exclusion}
+For any integer row vector $v$, the equality $A_Rx=b_R$ implies $(v^TA_R)x=v^Tb_R$, and hence its reduction modulo every positive integer. An explicit congruence with $v^TA_R\equiv0\pmod d$ but $v^Tb_R\not\equiv0\pmod d$ supplies an exact rejection certificate. Integer lattice membership subsumes all such linear congruence constraints. The parent joint lattice construction preserves the full modular charge group on the stated bipartite optimal faces; general signed cores admit modular range restoration. The residual binary attainment remains encoded by the exact affine floor rather than by integer feasibility alone.
+\section{Polynomial representations of simultaneous marginals}
+For each listed block $J$ of at most $k$ candidates, introduce a nonnegative probability $\lambda_{J,a}$ for every local binary assignment $a$ satisfying the block's imposed equations and incompatibilities. Require $\sum_a\lambda_{J,a}=1$. The common unary and pair variables are
+\[
+x_g=\sum_{a:a_g=1}\lambda_{J,a},\qquad y_{gh}=\sum_{a:a_g=a_h=1}\lambda_{J,a}
+\]
+for every block containing the indicated indices. Add the residual incidence equalities. A pair sharing an identity has $y_{gh}=0$. The formulation can include all blocks of size at most a fixed $k$, or any polynomially listed collection of such blocks.
+\begin{theorem}[Fixed-cap marginal contraction]
+The system has polynomial size for fixed $k$. Infeasibility certifies that no completion exists. Probing $x_g=1$ and deleting it when the augmented system is infeasible preserves every completion. At most $m$ nonterminal sweeps occur, with polynomial bit complexity using exact rational LP.
+\end{theorem}
+\begin{proof}
+There are at most $\sum_{j\le k}\binom mj$ blocks and at most $2^k$ local assignments in each. A completion gives a point-mass distribution in every block, with the same actual unary and pair entries everywhere. Thus it supplies a feasible point of the marginal system. Probing an assigned value retains the same embedding for every completion with that value. Infeasibility consequently excludes those completions. Each strict sweep deletes a candidate; there can be at most $m$ such sweeps. Exact rational LP is polynomial in the explicitly constructed system length.
+\end{proof}
+\subsection{Primal and dual certificate format}
+Write the resulting rational feasibility system as $Bz=b$, $z\ge0$, introducing nonnegative slacks for inequalities. A primal certificate is an exact rational vector satisfying these equations. A dual rejection certificate is $B^Ty\ge0$, $b^Ty=-1$. Indeed, a feasible $z$ would imply $-1=y^Tb=z^TB^Ty\ge0$, contradiction. For an integral original-variable marginal $x$, the original incidence equations directly verify a completion. A rational primal point is a certificate of the stated relaxation only. These exact arithmetic checks are suitable for accepting candidates from numerical LP implementations; a failed reconstruction leaves the case undecided.
+\section{Signed Boolean projection and row-span certificates}
+Represent $x$ over $\mathbb F_2$ and impose the polynomial relations $x_g^2=x_g$. Two overlapping candidates cannot both be one, so add $x_gx_h=0$. Along with $Ax=\mathbf1$ over $\mathbb F_2$, these relations are equivalent to exact cover on binary words: each identity has odd occupancy and at most one selected incident candidate, hence exactly one.
+\begin{theorem}[Fixed-degree rejection]
+In the square-free Boolean polynomial ring over $\mathbb F_2$, form the matrix of all generator multiples by monomials of degree at most a fixed $d$, retaining products of degree at most a fixed bound $D$. If the constant polynomial one is in the row span, the binary system is infeasible. For fixed $d,D$ the calculation and its certificate have polynomial size and bit cost.
+\end{theorem}
+\begin{proof}
+At a common binary zero of the generators, every product of a generator with a monomial vanishes. Every linear combination therefore vanishes. The constant polynomial one never vanishes, proving rejection. There are polynomially many monomials of each fixed maximum degree. Square-free reduction uses the identities $x_g^2=x_g$; Gaussian elimination and recording row combinations give the complexity and explicit certificate.
+\end{proof}
+A conditional probe adjoins the corresponding binary assignment equation. The same certificate logic then forces alternatives. The register records quadratic and cubic spans, exact dual certificates of nonmembership in a row span, and adaptive probes. It records the following synthetic arrangement: 29 rank-two affine flats cover all $2^{14}=16,384$ points; the cubic matrix has 435 rows, 470 columns and rank 377. Its dual vector has weight 187 and constant coordinate one, and annihilates all rows. The example separates fixed cubic span certification from general rank-two coverage. It is an abstract affine arrangement; the source separately develops three-uniform compiled ledger constructions.
+\section{Moment information and collective zero mass}
+\begin{theorem}[Moment indistinguishability]
+For $r\ge2$, the two abstract histograms on $w=2j$, $0\le j\le r$, with weights $\binom rj$ at even and odd $j$, respectively, have equal moments through degree $r-1$ and different zero mass.
+\end{theorem}
+\begin{proof}
+The moment difference at degree $s<r$ is $\sum_{j=0}^r(-1)^j\binom rj(2j)^s$. This is the signed $r$th finite difference of a polynomial of degree $s$, hence zero. The even histogram has weight one at zero, the odd one has zero.
+\end{proof}
+For example at $r=3$, the even histogram has masses one at zero and three at four. The odd histogram has masses three at two and one at six. Both have total mass four, first moment twelve and second moment forty-eight. Their zero masses differ. Exact aggregate moments do not replace a joint readout without a sufficient separating invariant.
+\subsection{Complete-ledger implication example}
+On all triples of $n\ge6$ labels with $3\mid n$, take any distinct $i,j$. Start with a full cover. Replace $j$ in its selected triple by a label $k\ne i,j$ from another triple. The new selection covers $i$ once but $j$ zero times, while $k$ occurs twice. Interchanging $i,j$ gives the converse. Thus none of the single coverage events implies another on the unrestricted selected-word domain. All $n$ conditions remain sources in this representation, and an explicit subset hierarchy has $2^n$ possible states. The ledger itself has a direct completion. This establishes the stated storage distinction, rather than a decision lower bound.
+\part{Collective occupancy and capacity}
+\section{Conflict graph and exact independent-set formulation}
+Define the native conflict graph $G$ with one vertex per candidate and an edge between distinct candidates sharing an identity. Independent sets are exactly disjoint candidate selections. Since each selected triple covers three identities, the independence number satisfies $\alpha(G)\le q$. A completion exists precisely when $\alpha(G)=q$.
+\begin{theorem}[Occupancy inequalities]
+Every cover satisfies $x\ge0$, $Ax=\mathbf1$, $\sum_{g\in K}x_g\le1$ for every clique $K$, and $\sum_{g\in W}x_g\le k$ for every odd cycle $W$ of length $2k+1$.
+\end{theorem}
+\begin{proof}
+A cover is an independent set. A clique contains at most one of its vertices. An independent set in an odd cycle has at most $k$ vertices: summing the consecutive edge bounds gives $2\sum_{g\in W}x_g\le2k+1$; the left-hand sum is even for a binary word. The incidence equality is the completion definition.
+\end{proof}
+More generally, for any vertex subset $S$ the occupancy inequality $\sum_{g\in S}x_g\le\alpha(G[S])$ is valid. A certified upper bound on the induced independence number yields a usable inequality with that bound on its right hand side. This aggregate form captures simultaneous capacity rather than individual pair incompatibility alone.
+\section{Polynomial native clique generation}
+The rank-three structure supplies a direct bounded-witness generation theorem. The following proof is a new independent realization of the parent polynomial native clique statement; it gives a conservative exponent, not the parent algorithm's optimized bound.
+\begin{lemma}[Bounded transversal witness]
+For any family $\mathcal F$ of sets of size at most three, there is a subfamily $\mathcal F_0$ of at most $1+3+9+27=40$ sets such that every set $T$ of size at most three intersects all of $\mathcal F$ if and only if it intersects all of $\mathcal F_0$.
+\end{lemma}
+\begin{proof}
+Build a rooted search tree with partial transversal $S$, starting empty. If $S$ meets every member of $\mathcal F$, terminate that node. Otherwise choose one member $E$ disjoint from $S$, record it, and, for $|S|<3$, branch to $S\cup\{e\}$ for each $e\in E$. At depth three record a disjoint witness when it exists but do not branch. At most forty nodes record sets. Suppose $T$ of size at most three meets every recorded set. At every nonterminal node with $S\subseteq T$, the recorded set is disjoint from $S$ and meets $T$, so one branch adds an element of $T\setminus S$. The path either reaches a transversal for $\mathcal F$ contained in $T$ or reaches $S=T$ with a recorded set disjoint from $T$, contradicting the premise. The converse holds by containment of the recorded subfamily.
+\end{proof}
+\begin{theorem}[Native clique enumeration]
+All maximal cliques of the intersection graph of explicit triples can be enumerated deterministically in polynomial time.
+\end{theorem}
+\begin{proof}
+For a maximal clique $K$, apply the bounded transversal witness lemma to its triples. Any candidate meeting every recorded triple meets all members of $K$. By maximality it belongs to $K$, including the recorded members themselves (each nonempty triple meets itself). Therefore $K$ equals the intersection of the closed neighborhoods of at most forty of its vertices. Enumerate subsets of at most forty candidates, take their common closed neighborhood, test pairwise adjacency, then test maximality against the graph. Output the distinct maximal cliques. The number of tested subsets is $\sum_{j\le40}\binom mj=O((m+1)^{40})$ and each verification is polynomial. Every maximal clique is recovered by its bounded witness. The empty graph is handled separately.
+\end{proof}
+This constructive polynomial bound depends on the size of native relationships being three, rather than on an unrestricted graph clique oracle. It applies directly to every residual triple ledger. The parent records 400 independent clique-generation comparisons and 1,796 total cliques; its implementation uses neighborhood intersections.
+\section{Exact odd-cycle separation}
+\begin{theorem}[Polynomial separation of odd-cycle capacity]
+Given a rational vector satisfying $x_u+x_v\le1$ on every conflict edge, all odd-cycle inequalities can be separated in polynomial bit time.
+\end{theorem}
+\begin{proof}
+Assign each edge cost $w_{uv}=1-x_u-x_v\ge0$. An odd cycle of length $2k+1$ has total cost $2k+1-2\sum_{u\in W}x_u$; its inequality is violated exactly when this cost is below one. Form a double cover of the graph: vertices $(u,0),(u,1)$, with every edge joining opposite sheets. For each vertex $u$, find a shortest path from $(u,0)$ to $(u,1)$ with nonnegative rational edge costs. A violated odd cycle supplies such a path of cost below one. Conversely a path below one projects to an odd closed walk. Repeated vertices split the walk into closed walks of smaller length; at least one is odd, and nonnegative costs keep its cost below one. Recursing produces a simple odd cycle with cost below one. Thus a shortest-path calculation either gives a violated inequality or certifies its absence. Rational arithmetic with polynomial bit length and polynomially many shortest-path runs yields the bound.
+\end{proof}
+Together with explicit clique generation and the incidence equations, this gives a polynomial separation oracle for the root capacity polytope. Since $0\le x\le1$ follows from nonnegative incidence feasibility, rational ellipsoid optimization supplies polynomial-bit-time feasibility for the separated polytope. The runtime theorem concerns this rational method, while executed tests use the exact certificates recorded below.
+\section{Petersen dual: a worked capacity rejection}
+Use a cubic graph $J$ to define identities as its edges and triples as the three edges incident to each vertex. A completion chooses vertices so that every graph edge has exactly one chosen endpoint. Thus a completion is equivalent to a bipartition of every connected component of $J$.
+\begin{proof}[Proof of equivalence]
+For an edge $uv$, the incidence row is $x_u+x_v=1$. A binary solution alternates along each edge, so it is a proper two-coloring. Conversely a proper two-coloring gives exactly one selected endpoint per edge. Each selected vertex contributes its incident triple.
+\end{proof}
+For the Petersen graph, $J$ has ten vertices and fifteen edges. Its outer pentagon is an odd cycle. At the fractional point $x_v=1/2$, every incidence equality holds and the outer cycle has sum $5/2>2$. In fact the five edge equations on the cycle force all five bits to $1/2$ even over the rationals: alternating $x,1-x,x,1-x,x$ and imposing the closing equality gives $2x=1$. The odd-cycle inequality therefore contradicts the incidence equations throughout the relaxation. This supplies an exact rejection of the 15-identity, 10-relationship ledger. The clique bounds alone admit $x=1/2$ because the Petersen graph is triangle-free. This independently derives the parent test example.
+\section{Adaptive capacity closure and certificate composition}
+Define a root test on any residual ledger to be one of three types: an exact verified binary witness; a rational infeasibility certificate for the capacity system; or a feasible rational point without a binary witness. The conditional procedure probes $x_g=0,1$ on each designated residual candidate. Infeasibility on an alternative forces the other; a binary witness on any alternative completes the parent by adjoining previously fixed selections. If both alternatives reject, the two certificates together reject the parent. If neither forces an orientation, retain the residual for a stronger joint operation.
+\begin{theorem}[Polynomial sound adaptive capacity closure]
+With exact root separation and polynomially many conditional probes per sweep, a forced-orientation closure requiring at most $m$ strict sweeps has polynomial bit cost. Every accepted witness and rejected case is correct.
+\end{theorem}
+\begin{proof}
+Each relaxation contains every binary cover of its residual. Thus every certified infeasibility is a sound exclusion. The two assignments partition the binary covers, so forcing or rejecting preserves the correct decision. Each strict sweep fixes at least one variable. The root test is polynomial by the clique and odd-cycle theorems and rational LP; residual construction and certificate lifting are polynomial. A terminal witness is checked in the original equations. The rejection tree generated by forced moves can retain the excluded alternative certificate at each step and the terminal contradiction; its size is polynomial in the number of probes and their certificate sizes for explicitly recovered certificates.
+\end{proof}
+The parent Section 82 aggregate occupancy construction closes its exhibited obstruction without enumerating integer lattice points. Section 83 native capacity generation and conditional replay supply the complete 570-case result. This combined procedure is the central computational result of the supplied register.
+\part{Positive readout and integrated computational realization}
+\section{An explicit hard-majorant realization}
+The parent monograph uses a hard majorant of $378$ in the native Green energy and a positive contact telescope. The following explicit finite realization uses the same numerical majorant and the ledger's integer defect. It develops the isolation principle directly on binary words; its observable is denoted $J_h$ to make its defining formula unambiguous.
+\begin{definition}[Integer defect and positive readout]
+For an explicit incidence ledger, let
+\[
+E(x)=\sum_{i=1}^n\big((Ax)_i-1\big)^2,\qquad
+J_h=\sum_{x\in\{0,1\}^m}378^{-hE(x)},\quad h\in\mathbb N.
+\]
+\end{definition}
+The energy $E$ is nonnegative, integer valued and zero exactly at a cover. Every binary word contributes a strictly positive term; every cover contributes exactly one. The persistent unit is the normalization of every completed term in this finite readout.
+\begin{theorem}[Exact isolation and positive monotone telescope]
+For $h\ge1$,
+\[
+C\le J_h\le C+(2^m-C)378^{-h},\qquad
+J_h-J_{h+1}=\sum_{x:E(x)>0}378^{-hE(x)}(1-378^{-E(x)}).
+\]
+In particular, $J_h$ decreases to $C$, with a uniform finite-input error bound.
+\end{theorem}
+\begin{proof}
+Separate the sum into zero-defect and positive-defect words. Each zero-defect term equals one; each positive-defect term is at most $378^{-h}$ because its defect is an integer at least one. Subtraction at successive stages yields the stated nonnegative increments. The error bound tends to zero and proves convergence.
+\end{proof}
+\begin{corollary}[Finite decision horizon]
+At $h=m+1$, an infeasible nonempty ledger has $0<J_h\le2^m378^{-(m+1)}\le1/378<15/232$, while a feasible ledger has $J_h\ge1$. A factor-two estimate at this finite horizon therefore gives exact terminal decision. There is no need to wait for the infinite limit.
+\end{corollary}
+\begin{proof}
+Since $2^m\le378^m$, the error bound gives the first inequality; the second follows from at least one unit contribution. Apply the factor-two separation calculation to $J_h$.
+\end{proof}
+\subsection{Numerical bit length versus collective evaluation}
+For $m\ge1$, each row occupancy is between zero and $m$, so $E(x)\le n\max(1,(m-1)^2)=:E_{\max}$. Using the common denominator $378^{hE_{\max}}$ gives
+\[
+J_h=\frac{\sum_x378^{h(E_{\max}-E(x))}}{378^{hE_{\max}}}.
+\]
+Both numerator and denominator have $O(m+hE_{\max})$ bits. At $h=m+1$, this is polynomial in $L$. The finite expression is exact, and all elementary coefficient operations have polynomial bit length. Its direct summation contains $2^m$ terms. A polynomial evaluator would need to contract those joint terms without explicitly listing them.
+\begin{proposition}[Incremental defect construction]
+For a partial selected word with incidence vector $c$, adjoining a triple $T$ changes the defect by $\sum_{i\in T}(2c_i-1)$.
+\end{proposition}
+\begin{proof}
+The contribution at label $i$ changes from $(c_i-1)^2$ to $c_i^2$ for each $i\in T$, a difference of $2c_i-1$. All other labels are unchanged.
+\end{proof}
+The energy is thus accumulated by local integer increments, yet its final value encodes the full joint incidence vector. This gives a concrete computational counterpart of the distinction between lossless local accumulation and collective terminal evaluation.
+\section{Weighted frontier evaluation of the positive readout}
+The live frontier method extends to $J_h$ by retaining multiplicities, rather than just occupied bits. Fix a relationship ordering with maximum live width $w$. Each live label has count between zero and $m$. Whenever a label is forgotten, its final defect contribution is known. Multiply the corresponding branch weight by $378^{-h(c_i-1)^2}$ and erase that label.
+\begin{theorem}[Exact weighted frontier contraction]
+The finite positive readout $J_h$ can be evaluated in $(m+1)^w\operatorname{poly}(L,h)$ bit operations under the explicit supplied order. The analogous zero-defect evaluation has $2^w\operatorname{poly}(L)$ cost.
+\end{theorem}
+\begin{proof}
+Use a table indexed by count vectors of the live labels. At each branch update the three affected counts and multiply by the exact factors for labels at their last occurrence. An identity with no occurrence contributes the fixed factor $378^{-h}$ at initialization. Histories with identical live counts and the same future possibilities merge by addition. By induction, each table entry is the sum of weights of the processed histories with the listed counts and exact finalized defects. At the empty terminal frontier all terms have been accounted for. There are at most $(m+1)^w$ states per cut, two branches per state, and rational weights with a common denominator dividing $378^{hE_{\max}}$. The bit length bound above applies to every intermediate weight. The zero-defect version discards any repeated occupancy and any forgotten zero count, retaining only two states per label.
+\end{proof}
+In particular constant $w$ gives polynomial exact positive evaluation. Logarithmic $w$ suffices for the binary zero-defect evaluator. These are two explicit resource statements for the same completion criterion.
+\section{Decision, certificates and the universal criterion}
+\begin{theorem}[Uniform decision equivalence]
+The following are equivalent: (i) $\mathrm P=\mathrm{NP}$; (ii) there exists a total deterministic polynomial-bit-time decision procedure for explicit X3C; (iii) there exists a total deterministic polynomial-bit-time procedure returning either a verified cover or a correct rejection for every explicit X3C input.
+\end{theorem}
+\begin{proof}
+X3C is NP-complete, hence (i) implies (ii) and (ii) implies (i) by polynomial reductions. From (ii), witness recovery by residual queries produces the verified cover in polynomial time on YES, while a NO answer is a correct rejection. This gives (iii). Conversely discard the witness and keep the decision to obtain (ii).
+\end{proof}
+A stronger concrete certificate-producing theorem for a specified capacity closure would give the same decision implication if its running time were uniformly polynomial and it decided every ledger. The exact mathematical target for the combined collective readout is therefore:
+\begin{criterion}[Universal residual closure]
+For every explicit ledger of bit length $L$, contract the synchronized binary constraints by a deterministic rule which preserves completion under every forced choice, returns a verified witness or certified infeasibility on every input, and has total worst-case bit cost $a(L+1)^c$ for fixed $a,c$. Include the construction of joint occupancy constraints, separation, rational arithmetic, and all residual probes in that bound.
+\end{criterion}
+The parent benchmark establishes complete closure on its 570 specified ledgers. The structural results prove the stated polynomial costs for native clique generation, odd-cycle separation and the fixed-sweep conditional contraction, and identify the root-relaxation counterexample. The universal criterion is the next theorem of the construction; it specifies exactly what a general joint-capacity rule must deliver.
+\part{Established results and computational record}
+\section{Native mechanisms retained in the parent research}
+The source register records the following native and computational developments in their original progression. This chapter preserves their mathematical content and stated scope. Results whose definitions and complete proofs are supplied by the parent rather than by this edition are identified as parent results; the parent source-line references identify the registered passages.
+\subsection{Native clock and phase threshold}
+The parent integrated event law retains the originating fused codon, permanent $+1$, orbital digits, remainder, lossless inheritance and infinite continuation. The native event completion is an event of the whole unit. The event-indexed integer and rational receipt has a uniform polynomial construction bound (lines 1430, 1501). The parent frequency calculation controls the complete-versus-incomplete gap and finite projection overhead in the native clock.
+
+The direct native stable-branch formula and uniform local convergence estimate are recorded at line 1154. The defect threshold $E<1$ of the parent's Section 28 gives polynomial witness readback; a polynomial-time procedure that reaches this threshold on feasible inputs and rejects infeasible inputs yields the X3C decision criterion. The tested defect dynamics admits a stable nonzero equilibrium on a feasible instance. Symmetry-preserving scalar integration reproduces $u=1/4$; full vector integration breaks symmetry numerically and produces a valid cover. The exact neutral trajectory remains distinguished from the numerical trajectory (lines 1203, 1240).
+
+The parent cyclic bias theorem gives a controlled escape at every fractional stationary point of the stated family and logarithmic model-time convergence after the specified bias. Nonzero binary local minima are exhibited. Exact rational checks use $n=6,12,18,60,1224$. For $n=6,12$, independent enumeration finds three covers; numerical integration at $n=6,60,1224$ gives rationalized endpoint defect below $1/2$ at the proved time. At $n=1224$, the symmetric defect is $765$, the two-coordinate descent is $1/144$, the defective binary value is $408$, and the biased model-time bound is below $20.7783$ (lines 1294--1296). Model time and deterministic bit time are distinct resource variables.
+\subsection{Positive joint mean and multiplicity lift}
+The exact equal $+1$ distribution and positive cyclic readout give a rescaled mean with fixed decision gap. Additive-one deterministic polynomial-bit-time evaluation of this joint mean yields the decision implication (line 1699). The positive contraction is uniform in stage index and retains inherited input under continued admission; factor-two evaluation at the first finite decision stage suffices (line 1622). Section 38 supplies shared adjoint readout and a deterministic coarse-proportion witness theorem (line 1808).
+
+The DNA composition law transfers to the positive joint mean. The full positional moment tower encodes the candidate list losslessly for known distinct addresses; the parent's collision distinguishes that tower from the zeroth and first positional moments and ordinary ordered-pair tensor (line 1760). The conditional generation and adaptive telescoping theorems use one coarse conditional proportion per step; the remote-dependence theorem requires joint information beyond an input-independent equal-unit distribution or bounded local view (line 1882).
+
+The finite root threshold and maximum-product formulation give the positive readout an optimization interpretation. The reciprocal writer gives two branches of the computational factors and the primitive cell matrix gives a common basis preserving multiplicity one. The supplied ledger fixes factor connectivity, and the factor description has polynomial construction cost (lines 1946, 2003). The local multiplicity-lift chain supplies exact codon coordinates, a uniform decision gap, polynomial construction cost and polynomial chain length (line 2072).
+
+The switch limiting ratio is $C/(1+C)$, so $C=0$ gives zero and $C\ge1$ gives a value at least $1/2$. One constant-accuracy marginal on the guaranteed-feasible ledger supplies the parent's decision criterion. The lift contraction gives a polynomial number of lifts; in the tested implementation faster attenuation impedes transfer between distinct valid orientations (lines 2135, 2197, 2255).
+\subsection{Overlap, charge and global contraction}
+The parent commutative algebra, unmarked scalar reduction and width-controlled exact and saturated evaluators preserve the terminal coefficient. The exact nonlinear compression gives a linear-algebraic evaluator for fixed pattern nullity, including families with arbitrarily large contraction width (lines 2316, 2370). The six-label hole exhibits real and signed lattice feasibility and zero admissible completions under the stated affine rules (line 2438).
+
+The residue law and binary implication law act jointly in a finite recursive reduction. The diagonal circuit restriction $t_g=1-s_g$ gives a polynomial-size X3C verifier; its restricted satisfiability problem is NP-complete by the polynomial construction and exact-cover equivalence (lines 2599, 2658). Parent Section 53 establishes the NP-complete target, polynomial input encoding, exact admissibility, positive telescope, hard majorant, polynomial horizon, uniform decision gap and polynomial numerical bit length. Its Theorem 53.3 gives the equivalence between $\mathrm P=\mathrm{NP}$ and uniform deterministic polynomial-bit-time factor-two approximation of the normalized contact charge (line 2738).
+
+The global contact expression, max-index partition, exact supplied-width contraction, global probability enclosure and small-activity polynomial evaluator are recorded at line 2815. Disjoint clique events are independent before conditioning; overlapping events are handled by Harris inequalities and the simultaneous capacity majorant. The explicit path family exhibits an enclosure gap even in the absence of inter-clique cycles (line 2882). The positive overlap hierarchy uses a linear number of merges. Its twofold stage admits a polynomial full-coverage test, and the parent examples distinguish the additional triple constraints (line 3011).
+
+The charge interval excludes three relaxed class-clique residue counts of
+\[12{,}159{,}506{,}128{,}896,\quad 6{,}517{,}375{,}893{,}504,\quad 21{,}971{,}019{,}571{,}200\]
+without listing them (line 3114). The complete radix charge has polynomial encoding length, while the exact residue evaluator has component-size and numerical-modulus dependence (line 3235). The native Green majorant $378^{-h}$ and the exact two-sided rank evaluator are retained in the parent. Independent affine dependencies can be isolated without ordering search on the displayed supplied-order family (lines 3829, 3891, 3976).
+\subsection{Synchronized affine and capacity structure}
+Polynomial-time restoration of omitted signed incidence equations applies when the equations are implied by the retained core or imposed by successive extremal charge faces (line 4027). The joint lattice preserves the full modular group of charges on bipartite optimal faces and its separating character is intrinsic; general signed cores admit modular range restoration (line 4115). The exact factorization and two constructive closure conditions address charge attainment, including the shared threefold color-incidence dependencies of otherwise independent alternating cycles (line 4189).
+
+The weighted decision coefficient contracts without integer completion counting, with exact dependence on residual conservation rank. The isolation list is an existential polynomial-size family. The signed computational projection retains joint information (line 4272). The synchronized equality system yields modular consequences incorporated into the marginal relaxation. The connected Fano lift separates the full family of separate parity-check hulls from common binary attainment; the absolute binary floor is $q$ (lines 4348, 4409).
+
+In the saturated affine floor, each contradiction group must select exactly one violation; its XOR equation also permits three or more when the group is sufficiently large (line 4469). The parent parsimonious reduction removes arbitrary local arity; linear obstructions are eliminated without branching, and rank-two exclusions admit a constructive polynomial certificate and exact terminating search with its stated nullity-dependent bound (line 4536). The parent padding results separate initial feasibility and bounded-degree root tests from universal binary attainment; local exact-one propagation forces padding variables to their binary values and recovers the original instance (lines 4673, 4730).
+
+The joint adaptive pair mechanism has a fixed polynomial bit bound. The aggregate occupancy certificate closes the exhibited obstruction without enumerating the signed lattice or its binary points (line 4835). Native clique generation and odd-cycle separation have polynomial complexity. The degree-three construction establishes a root relaxation feasible over the rationals and signed lattice with no binary completion, and the parent quotient-clique reduction distinguishes unrestricted quotient cliques from native clique generation (lines 4884, 4903).
+\section{Executed verification in the parent record}
+All counts in this section are reported in the supplied source register; the original scripts and raw logs cited there are not included with that register. The independent verifier delivered with this edition has a separate seed and checks different explicit instances in the next section.
+\subsection{Signed updates, codon closure and charges}
+\begin{itemize}
+\item The signed-update script verifies the six-label collision, 1,000 seeded conditioned polynomial updates (seed 225; 3, 6 or 9 labels) and 4,000 modular coefficient comparisons at moduli $2,3,5,7$. All agree with exact signed histogram readback (line 1051).
+\item The dual-codon closure on 1,000 seeded ledgers finds 36 parity-residual feasible ledgers, with 21 having three covers, 14 having four, and one having five. It certifies 2,009 additional forbidden unary or pair assignments. All 13,540 cover-exclusion checks pass; at most four field passes occur. Neither field nor their combination rejects any of the 36, and each observed exclusion is obtained by at least one field independently (line 2538).
+\item The star filter preserves exact counts on all 1,000 ledgers, rejects 690, deletes 1,835 triples and rejects 301 that passed the earlier single-relationship cut gate. It leaves the 36 parity-residual systems undecided. The seeded two-crossing obstruction has 21 labels and 102 triples and is rejected in one sweep (line 2540).
+\item Odd-order controls $q=5,7,9,11$ have explicit ordinary diagonal covers, since multiplication by two is a permutation modulo odd $q$. All 768 interval tests pass. A fresh seed-600 set of 120 tripartite ledgers (class sizes 5--7, $4q$--$7q$ candidates) has 93 feasible and 27 infeasible by enumeration. None satisfies the three-cycle generator's hypotheses. The earlier combined closure attempt exceeded its run budget and is excluded from these counts (line 3173).
+\item The parent regular family has $m=n$ and degree three, five planted and five independently generated ledgers at each size. Its unique-cover block family through 120 relationships has one live state at each cut in block order. The connected supplied-order example at $r=1,2,4,6,8$ yields peak state counts $2,4,16,64,256$ (line 3828).
+\end{itemize}
+\subsection{Row-span and lattice replay}
+The replay and stress runs report eight cubic restarts, all on the stress family, with no search backtracking and no dimension cap. Their row-probe counts are 33,667 and 873,507; peaks per ledger are 2,426 and 164,897. The separate root rejection audit has the following exact reported counts.
+\begin{center}
+\begin{tabular}{lrrr}\toprule
+Certificate & Replay/stress & Fresh & Combined\\\midrule
+Parity &42&0&42\\
+Quadratic span &204&56&260\\
+Additional cubic span &6&24&30\\\midrule
+Total &252&80&332\\\bottomrule
+\end{tabular}
+\end{center}
+The fresh regular tripartite family uses seed 7903 and 180 ledgers; 80 are infeasible. Its full blind replay exceeds the run budget. The table concerns the separate root rejection audit (line 4587).
+
+The projected unary stage rejects all 252 known NO instances. The remaining 318 are verified YES, with 195 supplied by the earlier fixed-degree fallback. The run uses 792 decompositions, 29,806 conditional tests and 4,656 jointly forced orientations. Separate all-pair replays stop at 550 and 400 cases; those outputs retain their recorded partial status (line 4833).
+\subsection{Native clique and cycle verification}
+The parent collective-capacity script compares 400 native clique enumerations to an independent maximal-clique algorithm (1,796 total cliques, at most 289 distinct neighborhood intersections per test) and 400 exact odd-cycle separator results to exhaustive simple-cycle enumeration (173 violations). The Petersen dual has 15 identities and 10 relationships. The clique relaxation is feasible at $1/2$ and the odd-cycle cut gives an exact rational rejection. The Mycielski example checks all $3^{11}$ candidate colorings and compiles 2,130 identities, 1,491 relationships and 2,130 maximal native cliques. Signed and fractional incidence, all native maximal cliques and the odd-cycle separator are checked exactly (line 4887).
+\section{Complete 570-case collective capacity benchmark}
+The root capacity method certifies 495 ledgers. The 75 residual ledgers consist of 59 feasible and 16 infeasible cases. Conditional capacity probes both residual alternatives and resolves all 75, retaining necessary choices without backtracking. The complete reported benchmark is:
+\begin{center}
+\begin{tabular}{lrrr}\toprule
+Stage & YES & NO & Certified total\\\midrule
+Root capacity &259&236&495\\
+Conditional capacity &59&16&75\\\midrule
+Combined &318&252&570\\\bottomrule
+\end{tabular}
+\end{center}
+The root YES/NO split is the combined split minus the conditional split. Every LP conclusion is reported checked with exact rational arithmetic, and every certified decision agrees with independent exact-cover recursion. Thus the reported benchmark ends with zero incorrect decisions and zero undecided cases.
+\begin{center}
+\begin{tabular}{lr}\toprule
+Recorded operation & Count\\\midrule
+Root maximal cliques &20,729\\
+Root odd-cycle cuts &142\\
+Residual probes &298\\
+Initial residual LP solves &288\\
+Directly settled probes &10\\
+Clique LP solves &177\\
+Additional clique instances &19,015\\
+Additional odd-cycle cuts &188\\
+Compulsory exclusions &60\\
+Compulsory selections &1\\\bottomrule
+\end{tabular}
+\end{center}
+For reproduction after the root calculation, the parent specifies the function \texttt{conditional\_replay()} in the module
+\texttt{ONE\_collective\_capacity\_check.py}. Source register lines 4899 and 4901 preserve the full execution summary. The separate theoretical resource bound uses rational LP and the stated separation theorem.
+\section{Independent execution for this edition}
+The accompanying standard-library verifier uses seed 20261127 and generates 1,000 explicit ledgers on 3, 6, 9 or 12 identities. Every third generated ledger includes a planted disjoint cover; all ledgers have their candidate order shuffled. Six independently implemented finite readouts compare their exact counts: direct exact-cover recursion, the square-free coefficient recurrence, frontier elimination, the parity floor at weight $q$, radix charge, and prime receipt multiplication.
+\begin{center}
+\begin{tabular}{lr}\toprule
+Quantity & Executed result\\\midrule
+Ledgers &1,000\\
+Feasible &702\\
+Infeasible &298\\
+Largest exact count &9\\
+Disagreements among readouts &0\\\bottomrule
+\end{tabular}
+\end{center}
+Exact finite-difference moment checks for $2\le r\le12$ and rational contact-gap comparisons also pass. The verifier source is supplied as \texttt{ONE\_collective\_capacity\_verifier.py}; execute it with Python 3. The six methods use explicit finite evaluation as a verification reference. Their mathematical equivalences and their respective resource bounds are given in the preceding chapters.
+\section{Sources and edition provenance}
+\begin{enumerate}
+\item S. L. Onweller, \emph{ONE: P versus NP, Collective Capacity Master}, identified in the editorial register as \texttt{ONE\_P\_versus\_NP\_Collective\_Capacity\_Master.tex}. The register identifies its SHA-256 as \texttt{54ef62e511b001b52c359366e14c00459}\allowbreak\texttt{f977efaca565090d236b809794a314d}. The original source itself was not available for this new construction.
+\item \emph{ONE monograph editorial change register}, supplied text file, 27 November 2026. This is the source for parent-specific theorems, examples, exact scope and reported computations. Original line references in this edition refer to the register's original-source coordinates, not to the line numbers of this edition.
+\item S. L. Onweller, \emph{ONE Complete Master: Proof Assembly Rewritten}, 9 November 2026, Section I.58.1, equation (381) and the subsequent density and native product identities. The native receipt and locked-load section is developed from these available formulas.
+\item M. R. Garey and D. S. Johnson, \emph{Computers and Intractability: A Guide to the Theory of NP-Completeness}, 1979. Standard X3C complexity classification.
+\item A. Schrijver, \emph{Theory of Linear and Integer Programming}, 1986. Standard rational linear programming and integer normal-form methods used in the resource statements.
+\end{enumerate}
+This is a newly authored monograph, not a page-for-page rewrite of the earlier master. Its self-contained proofs, explicit finite hard-majorant realization, conservative bounded-witness clique enumeration, and independent verification are new derivations for this edition. Parent-specific assertions whose detailed construction is outside the supplied register retain their source attribution rather than receiving invented proofs or definitions. The mathematical statements in the main development use the hypotheses that govern their exact results. The original editorial register remains separate, preserving the source history.
+
+\end{document}

@@ -1,0 +1,768 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.82in,headsep=16pt,footskip=26pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype}
+\usepackage{booktabs,array,tabularx}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={One, Black Hole Spacetime, Causal Throat Geometry, Active Mass Balance, Light Ring Topology, and Strong Field Readout},
+  pdfauthor={Stephanie L. Onweller},
+  pdfsubject={Standalone black-hole spacetime extension of the published WS3A infinity master, Zenodo record 23175981}
+}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\setlist[enumerate]{leftmargin=2.2em,itemsep=0.25em,topsep=0.25em}
+\allowdisplaybreaks
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\R}{\mathbb R}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\diag}{\operatorname{diag}}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\itshape One \,$\cdot$\, Black Hole Spacetime}
+\fancyhead[R]{\small\itshape Causal Throat \,$\cdot$\, Active Mass \,$\cdot$\, Strong Field}
+\fancyfoot[L]{\small Matthews Resonance Laboratory}
+\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\renewcommand{\footrulewidth}{0.35pt}
+
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries One, Black Hole Spacetime,}\par
+{\LARGE\bfseries Causal Throat Geometry, Active Mass Balance,}\par
+{\LARGE\bfseries Light Ring Topology, and Strong Field Readout}\par
+\vspace{0.65em}
+{\large Stephanie L. Onweller}\par
+Matthews Resonance Laboratory\par
+5 October 2026\par
+\vspace{0.55em}
+\textbf{Standalone extension of the published WS3A$\infty$ master}\par
+\href{https://zenodo.org/records/23175981}{\texttt{https://zenodo.org/records/23175981}}
+\end{center}
+
+\begin{abstract}
+The published WS3A$\infty$ master, linked at Zenodo record 23175981, supplies a completed-event throat scale, its dimensional calibration, and the Lorentzian family
+\[
+R(\ell)^2=\ell^2+a^2,\qquad f(\ell)=1-\frac{2m}{R(\ell)},\qquad
+ ds^2=-f(dx^0)^2+f^{-1}d\ell^2+R^2d\Omega^2.
+\]
+This paper develops the black-hole spacetime consequences of that family.  The ratio $\beta=a/m$ controls a complete causal and orbital phase structure.  The throat is spacelike for $0<a<2m$, null for $a=2m$, and timelike for $a>2m$; the null case is simultaneously the merged Killing horizon.  Radial null geodesics cross every finite-$\ell$ surface linearly in affine parameter, while the tortoise coordinate has logarithmic nonextremal and inverse-distance extremal behavior.  The exact stress tensor yields a positive active Tolman--Komar density $\rho+p_r+2p_\perp=ma^2/(4\pi R^5)$; the massless throat has zero active density, and the full ADM mass is accumulated by the added $R^{-5}$ channel.  The resulting Komar mass is $M_K(R)=m\sqrt{1-a^2/R^2}$ and gives an exact source-supported mass balance between the horizon and infinity.  The light-ring structure changes at $\beta=3$ and the off-throat ISCO merges with the throat at $\beta=6$.  On the black-hole branch the photon critical impact parameter remains $3\sqrt3\,m$, while the photon-orbit Lyapunov exponent and eikonal damping retain $a/m$.  These identities supply a strong-field readout of the calibrated completed-event geometry without altering the published parent manuscript.
+\end{abstract}
+
+\section{Published input and coordinate dictionary}
+
+The parent mathematical publication is S.~L.~Onweller, \emph{WS3A$\infty$: Cumulative Receipt, Zero-to-Zero Transport, Completed Contact Charge, and Exact Readback}, Zenodo record 23175981 (5 October 2026) \cite{OnwellerZenodo}.  At a simple completed event $s_j=\frac12+i\gamma_j$ it supplies
+\[
+M_0(s_j)=0,\qquad M_1(s_j)\ne0,
+\]
+and the normalized throat scale
+\[
+\bar a_j:=|M_1(s_j)|>0.
+\]
+A physical length realization uses one positive calibration length $\Lambda$:
+\[
+\boxed{a_j=\Lambda\bar a_j,\qquad \ell=\Lambda\bar\ell.}
+\]
+For the remainder of the paper write $a=a_j$ and define
+\[
+\boxed{
+R(\ell)=\sqrt{\ell^2+a^2},\qquad
+m=\frac{G_NM}{c^2},\qquad
+f(\ell)=1-\frac{2m}{R(\ell)}.
+}
+\]
+Except where physical constants are restored, geometric units $G_N=c=1$ are used and $x^0=ct$.
+
+The spacetime is
+\begin{equation}\label{eq:metric}
+\boxed{
+ ds^2=-f(\ell)(dx^0)^2+\frac{d\ell^2}{f(\ell)}
+ +R(\ell)^2\left(d\theta^2+\sin^2\theta\,d\phi^2\right).
+}
+\end{equation}
+The same two-parameter metric is the Simpson--Visser family \cite{SimpsonVisser2019}.  Its causal black-bounce and wormhole structure has also been developed directly in general relativity \cite{Lobo2021}.
+
+The scale-free spacetime coordinate is
+\[
+\boxed{\beta:=\frac{a}{m}.}
+\]
+For an identified completed event and physical object,
+\[
+\boxed{
+\beta_{jk}=\frac{\Lambda|M_1(s_j)|}{m_k}.
+}
+\]
+Thus every phase boundary below is simultaneously a geometric condition on $(a,m)$ and an event--object calibration equation.
+
+\section{Killing horizon and causal character of the throat}
+
+Let
+\[
+\xi=\partial_{x^0}
+\]
+be the static Killing vector.  Its norm is
+\[
+\boxed{\xi^2=g(\xi,\xi)=-f.}
+\]
+Hence every zero of $f$ is a Killing horizon of the static generator.
+
+\begin{theorem}[Causal throat and Killing-horizon trichotomy]\label{thm:causal-throat}
+For the metric \eqref{eq:metric}, the throat hypersurface $\mathcal T=\{\ell=0\}$ has normal $n_a=\nabla_a\ell$ with squared norm
+\[
+\boxed{n^2\big|_{\mathcal T}=1-\frac{2m}{a}.}
+\]
+Consequently:
+\[
+\boxed{
+\begin{array}{c|c|c}
+0<a<2m & \mathcal T\text{ spacelike} & \ell_H=\pm\sqrt{4m^2-a^2}\\
+ a=2m & \mathcal T\text{ null} & \ell_H=0\\
+ a>2m & \mathcal T\text{ timelike} & \text{no real Killing horizon}
+\end{array}}
+\]
+The null-throat case is the merger of the two Killing horizons at the throat.
+\end{theorem}
+
+\begin{proof}
+Because $g^{\ell\ell}=f$, the normal norm at $\ell=0$ is
+\[
+n^2=f(0)=1-\frac{2m}{a}.
+\]
+The sign of a hypersurface normal gives the displayed causal character.  The Killing-horizon equation is
+\[
+f=0\iff R=2m\iff \ell^2+a^2=4m^2,
+\]
+which yields the stated roots and merger.
+\end{proof}
+
+Theorem~\ref{thm:causal-throat} packages the standard black-bounce classification into the single WS3A calibration ratio $\beta$: $\beta<2$ is the horizon branch, $\beta=2$ is the null-throat boundary, and $\beta>2$ is the timelike-throat branch.
+
+\begin{corollary}[Surface gravity and extremal merger]\label{cor:kappa}
+For either nonextremal horizon,
+\[
+\boxed{
+\kappa=\frac12|f'(\ell_H)|
+=\frac{\sqrt{4m^2-a^2}}{8m^2}
+=\frac{1}{4m}\sqrt{1-\frac{\beta^2}{4}}.
+}
+\]
+At $a=2m$, $\kappa=0$.
+\end{corollary}
+
+\section{Radial null transport and horizon-crossing coordinates}
+
+\begin{theorem}[Exact affine law for radial light rays]\label{thm:null-affine}
+For a radial null geodesic with conserved Killing energy $E$, one has
+\[
+\boxed{\dot\ell^2=E^2,}
+\]
+and therefore
+\[
+\boxed{\ell(\lambda)=\ell_0\pm E(\lambda-\lambda_0).}
+\]
+In the static coordinate,
+\[
+\boxed{\frac{dx^0}{d\ell}=\pm\frac1f.}
+\]
+\end{theorem}
+
+\begin{proof}
+The conserved energy is $E=f\dot x^0$.  Substituting this into the radial null condition
+\[
+0=-f(\dot x^0)^2+f^{-1}\dot\ell^2
+\]
+gives $\dot\ell^2=E^2$.  Division of $\dot x^0=E/f$ by $\dot\ell=\pm E$ gives the second identity.
+\end{proof}
+
+Define the tortoise coordinate by
+\[
+\frac{dr_*}{d\ell}=\frac1f.
+\]
+Then the advanced coordinate $v=x^0+r_*$ puts the radial sector into
+\[
+\boxed{ds^2=-f\,dv^2+2\,dv\,d\ell+R^2d\Omega^2,}
+\]
+which is regular at every nonextremal zero of $f$.
+
+\begin{proposition}[Nonextremal and null-throat tortoise asymptotics]\label{prop:tortoise}
+For $0<a<2m$ and $\ell_H\ne0$,
+\[
+\boxed{r_*\sim\frac{1}{2\kappa}\log|\ell-\ell_H|.}
+\]
+At the null-throat point $a=2m$,
+\[
+\boxed{
+f(\ell)=\frac{\ell^2}{8m^2}+O(\ell^4),\qquad
+r_*\sim-\frac{8m^2}{\ell}.}
+\]
+\end{proposition}
+
+\begin{proof}
+At a simple horizon $f=f'(\ell_H)(\ell-\ell_H)+O((\ell-\ell_H)^2)$ and $|f'(\ell_H)|=2\kappa$.  At $a=2m$, expand $R=2m+\ell^2/(4m)+O(\ell^4)$ in $f=1-2m/R$ and integrate $1/f$.
+\end{proof}
+
+The affine law of Theorem~\ref{thm:null-affine} and the two tortoise asymptotics distinguish the geodesic passage from the static-coordinate representation of that passage.
+
+\section{Einstein source and active gravitational mass}
+
+The parent publication gives the orthonormal Einstein tensor
+\begin{equation}\label{eq:Einstein}
+\boxed{
+G_{\hat a\hat b}
+=\frac{a^2}{R^5}\diag(4m-R,-R,R-m,R-m).
+}
+\end{equation}
+Using $G_{\hat a\hat b}=8\pi T_{\hat a\hat b}$, write
+\[
+T_{\hat a\hat b}=\diag(\rho,p_r,p_\perp,p_\perp).
+\]
+Then
+\begin{equation}\label{eq:stress}
+\boxed{
+\rho=\frac{a^2(4m-R)}{8\pi R^5},\qquad
+p_r=-\frac{a^2}{8\pi R^4},\qquad
+p_\perp=\frac{a^2(R-m)}{8\pi R^5}.
+}
+\end{equation}
+
+\begin{theorem}[Exact null and active-density combinations]\label{thm:source-combinations}
+The source satisfies
+\[
+\boxed{
+\rho+p_r=\frac{a^2(2m-R)}{4\pi R^5},
+}
+\]
+\[
+\boxed{
+\rho+p_\perp=\frac{3ma^2}{8\pi R^5},
+}
+\]
+and
+\[
+\boxed{
+\rho+p_r+2p_\perp=\frac{ma^2}{4\pi R^5}.
+}
+\]
+In particular, the $m=0$ throat has identically zero Tolman--Komar active mass density, while every $m>0$ member has positive active density for finite $R$.
+\end{theorem}
+
+\begin{proof}
+Substitute \eqref{eq:stress} and collect the numerators over $8\pi R^5$.
+\end{proof}
+
+The mass deformation relative to the ultrastatic throat is exactly
+\[
+\boxed{
+\Delta G_{\hat a\hat b}
+=\frac{ma^2}{R^5}\diag(4,0,-1,-1),
+}
+\]
+so the same parameter $m$ that appears in the asymptotic $1/R$ lapse is the amplitude of one normalized $R^{-5}$ source channel.
+
+\section{Misner--Sharp and Komar mass balance}
+
+The parent publication gives the Misner--Sharp mass
+\begin{equation}\label{eq:MMS}
+\boxed{
+M_{\rm MS}(R)=m+\frac{a^2}{2R}-\frac{ma^2}{R^2}.
+}
+\end{equation}
+
+\begin{proposition}[Throat, horizon, and density identities]\label{prop:MS}
+The Misner--Sharp mass obeys
+\[
+\boxed{M_{\rm MS}(a)=\frac a2,\qquad M_{\rm MS}(2m)=m,}
+\]
+and
+\[
+\boxed{\frac{dM_{\rm MS}}{dR}=4\pi R^2\rho.}
+\]
+\end{proposition}
+
+\begin{proof}
+All three identities follow by direct substitution and differentiation of \eqref{eq:MMS}.
+\end{proof}
+
+On a monotone areal-radius branch the metric can be written
+\[
+ds^2=-f(dx^0)^2+\frac{dR^2}{f(1-a^2/R^2)}+R^2d\Omega^2.
+\]
+
+\begin{theorem}[Komar mass profile]\label{thm:Komar}
+The Komar mass of a static two-sphere of areal radius $R$ is
+\[
+\boxed{
+M_K(R)=m\sqrt{1-\frac{a^2}{R^2}}.
+}
+\]
+Hence
+\[
+\boxed{\lim_{R\to\infty}M_K(R)=m,}
+\]
+and on the horizon branch
+\[
+\boxed{
+M_K(H)
+=m\sqrt{1-\frac{a^2}{4m^2}}
+=\frac{\sqrt{4m^2-a^2}}2
+=\frac{\kappa A_H}{4\pi},
+}
+\]
+where
+\[
+A_H=16\pi m^2.
+\]
+\end{theorem}
+
+\begin{proof}
+For a static spherical metric $ds^2=-N^2dt^2+h_{RR}dR^2+R^2d\Omega^2$, the Komar mass is $R^2N'/\sqrt{h_{RR}}$.  Here $N=\sqrt f$, $h_{RR}=[f(1-a^2/R^2)]^{-1}$, and $f_R=2m/R^2$.  Therefore
+\[
+M_K(R)=\frac{R^2}{2}f_R\sqrt{1-a^2/R^2}
+=m\sqrt{1-a^2/R^2}.
+\]
+The horizon identities follow from $R_H=2m$ and Corollary~\ref{cor:kappa}.
+\end{proof}
+
+\begin{theorem}[Exact active-source mass balance]\label{thm:active-balance}
+On one static exterior of the horizon branch $0<a<2m$,
+\[
+\boxed{
+\int_{2m}^{\infty}N(\rho+p_r+2p_\perp)\,dV
+=m-M_K(H).
+}
+\]
+Equivalently,
+\begin{equation}\label{eq:smarr-remainder}
+\boxed{
+ m=\frac{\kappa A_H}{4\pi}
+ +m\left(1-\sqrt{1-\frac{\beta^2}{4}}\right).
+}
+\end{equation}
+On a horizonless timelike-throat branch, integrating from the throat to infinity gives
+\[
+\boxed{
+\int_a^{\infty}N(\rho+p_r+2p_\perp)\,dV=m.
+}
+\]
+\end{theorem}
+
+\begin{proof}
+The static spatial volume element on one areal-radius branch is
+\[
+dV=\frac{4\pi R^2\,dR}{\sqrt{f(1-a^2/R^2)}},
+\qquad N=\sqrt f.
+\]
+Using Theorem~\ref{thm:source-combinations},
+\[
+N(\rho+p_r+2p_\perp)dV
+=\frac{ma^2}{R^3\sqrt{1-a^2/R^2}}\,dR
+=d\left[m\sqrt{1-a^2/R^2}\right].
+\]
+Integration produces the Komar endpoint difference.  Equation \eqref{eq:smarr-remainder} follows from Theorem~\ref{thm:Komar}.
+\end{proof}
+
+Figure~\ref{fig:komar} displays the monotone accumulation of the active mass toward the ADM value.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.76\textwidth]{WS3A_BLACK_HOLE_KOMAR_PROFILE.pdf}
+\caption{Komar mass profile $M_K(R)/m=\sqrt{1-(a/R)^2}$ for representative $\beta=a/m$ on the horizon branch.}
+\label{fig:komar}
+\end{figure}
+
+\section{Horizon thermodynamics and redshifted acceleration}
+
+A static observer has four-velocity $u=\xi/\sqrt{-\xi^2}$ in the static region.
+
+\begin{proposition}[Static acceleration and horizon limit]\label{prop:accel}
+The proper acceleration magnitude is
+\[
+\boxed{
+a_{\rm stat}=\frac{m|\ell|}{R^3\sqrt f},}
+\]
+and its redshifted value is
+\[
+\boxed{\sqrt f\,a_{\rm stat}=\frac{m|\ell|}{R^3}.}
+\]
+On the horizon branch,
+\[
+\boxed{\lim_{\ell\to\ell_H}\sqrt f\,a_{\rm stat}=\kappa.}
+\]
+On a timelike throat, $a_{\rm stat}(0)=0$.
+\end{proposition}
+
+\begin{proof}
+For a static metric the acceleration is the spatial gradient of $\log\sqrt f$.  Thus $a_{\rm stat}=|f'|/(2\sqrt f)$.  Since $f'=2m\ell/R^3$, the first two identities follow.  Evaluation at $R=2m$ gives Corollary~\ref{cor:kappa}.
+\end{proof}
+
+The horizon temperature associated with the Killing generator is
+\[
+\boxed{
+T_H=\frac{\kappa}{2\pi}
+=\frac{1}{8\pi m}\sqrt{1-\frac{\beta^2}{4}}
+}
+\]
+in geometric units.  Restoring constants,
+\[
+\boxed{
+T_H=\frac{\hbar c^3}{8\pi G_NMk_B}
+\sqrt{1-\frac{\beta^2}{4}}.
+}
+\]
+The horizon area remains $A_H=16\pi m^2$, while the temperature tends continuously to zero at the null-throat boundary $\beta=2$.
+
+\section{Light-ring topology and critical impact parameters}
+
+For equatorial null geodesics the radial equation is
+\[
+\dot\ell^2=E^2-L^2q(R),
+\qquad
+q(R):=\frac{f(R)}{R^2}=\frac{R-2m}{R^3}.
+\]
+Off the throat, circular null geodesics satisfy $dq/dR=0$.
+
+\begin{theorem}[Off-throat and throat light rings]\label{thm:light-rings}
+The off-throat photon radius is
+\[
+\boxed{R_{\rm ph}=3m,}
+\]
+and it exists at real proper coordinates exactly when $a\le3m$:
+\[
+\boxed{\ell_{\rm ph}=\pm\sqrt{9m^2-a^2}.}
+\]
+At the throat,
+\[
+\boxed{
+\frac{1}{L^2}\frac{d^2V_{\rm null}}{d\ell^2}\bigg|_{\ell=0}
+=\frac{2(3m-a)}{a^5}.
+}
+\]
+Consequently, on the timelike-throat branch:
+\[
+\boxed{
+\begin{array}{c|c}
+2m<a<3m & \text{stable throat light ring plus two unstable outer photon spheres}\\
+ a=3m & \text{merged marginal throat photon sphere}\\
+ a>3m & \text{unstable throat photon sphere; no off-throat photon sphere}
+\end{array}}
+\]
+\end{theorem}
+
+\begin{proof}
+Since
+\[
+\frac{dq}{dR}=-\frac{2(R-3m)}{R^4},
+\]
+the off-throat condition is $R=3m$.  Reality of $\ell^2=R^2-a^2$ gives $a\le3m$.  The throat is stationary by reflection symmetry $R(-\ell)=R(\ell)$; direct differentiation gives the displayed second derivative, whose sign determines stability.
+\end{proof}
+
+The $a=3m$ merger and the accompanying photon/antiphoton structure agree with the independent strong-deflection analysis of Tsukamoto \cite{Tsukamoto2021}.
+
+\begin{corollary}[Critical impact parameter across the light-ring transition]\label{cor:bc}
+For the outer photon sphere,
+\[
+\boxed{b_c=3\sqrt3\,m\qquad(a\le3m).}
+\]
+For the throat photon sphere on the $a>3m$ branch,
+\[
+\boxed{
+b_c^2=\frac{a^2}{f(a)}=\frac{a^3}{a-2m},\qquad
+\frac{b_c}{m}=\sqrt{\frac{\beta^3}{\beta-2}}.}
+\]
+The two formulas agree continuously at $a=3m$.
+\end{corollary}
+
+\section{Timelike circular-orbit topology and the ISCO merger}
+
+For timelike equatorial motion,
+\[
+V_{\rm timelike}=f\left(1+\frac{L^2}{R^2}\right).
+\]
+The off-throat circular branch retains the parent-publication identities
+\[
+L^2=\frac{mR^2}{R-3m},\qquad
+E^2=\frac{(R-2m)^2}{R(R-3m)},\qquad
+\Omega_\phi^2=\frac{m}{R^3}.
+\]
+
+\begin{theorem}[Throat stability and the $\beta=6$ transition]\label{thm:timelike-throat}
+At the throat,
+\[
+\boxed{
+\frac{d^2V_{\rm timelike}}{d\ell^2}\bigg|_0
+=\frac{2\{ma^2+L^2(3m-a)\}}{a^5}.
+}
+\]
+The off-throat ISCO is
+\[
+\boxed{R_{\rm ISCO}=6m,\qquad
+\ell_{\rm ISCO}=\pm\sqrt{36m^2-a^2},}
+\]
+and therefore reaches the throat at $a=6m$.  At that merger,
+\[
+\boxed{L^2=12m^2,\qquad E^2=\frac89.}
+\]
+For $a>6m$ every off-throat circular orbit satisfies $R\ge a>6m$ and belongs to the stable exterior branch.
+\end{theorem}
+
+\begin{proof}
+The throat formula follows by differentiating $V_{\rm timelike}(R(\ell))$ twice.  The off-throat ISCO is the usual marginal point of the displayed circular branch, $R=6m$; reality of its proper coordinate requires $a\le6m$.  Substitution at $R=6m$ gives the stated $E$ and $L$.
+\end{proof}
+
+The combined causal, light-ring, and ISCO structure is shown in Figure~\ref{fig:phase}.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.97\textwidth]{WS3A_BLACK_HOLE_PHASE_DIAGRAM.pdf}
+\caption{Dimensionless phase diagram controlled by $\beta=a/m$.  The exact transition values are $\beta=2$ (Killing-horizon merger and null throat), $\beta=3$ (light-ring merger), and $\beta=6$ (off-throat ISCO merger).}
+\label{fig:phase}
+\end{figure}
+
+\section{Photon instability and eikonal ringdown}
+
+On the off-throat photon branch $a<3m$, the coordinate angular frequency and Lyapunov exponent are
+\[
+\boxed{
+\Omega_{\rm ph}=\frac{1}{3\sqrt3\,m},
+\qquad
+\lambda_{\rm ph}=\frac{1}{3\sqrt3\,m}
+\sqrt{1-\frac{\beta^2}{9}}.
+}
+\]
+Hence
+\begin{equation}\label{eq:beta-lambda}
+\boxed{
+\frac{\lambda_{\rm ph}}{\Omega_{\rm ph}}
+=\sqrt{1-\frac{\beta^2}{9}},
+\qquad
+\beta=3\sqrt{1-\left(\frac{\lambda_{\rm ph}}{\Omega_{\rm ph}}\right)^2}.
+}
+\end{equation}
+
+For stationary, spherical, asymptotically flat black holes, the eikonal correspondence between quasinormal modes and unstable null geodesics gives \cite{Cardoso2009}
+\[
+\boxed{
+\omega_{Ln}
+\simeq L\,\Omega_{\rm ph}
+-i\left(n+\frac12\right)\lambda_{\rm ph}
+\qquad(L\gg1).
+}
+\]
+Thus on the black-hole branch $0\le\beta<2$, the leading real eikonal frequency remains fixed by $m$, while the damping rate retains the throat ratio through \eqref{eq:beta-lambda}.
+
+The strong-field ratios on the horizon branch are summarized in Figure~\ref{fig:ratios}:
+\[
+\boxed{
+\frac{T_H}{T_{\rm Schw}}=\frac{M_K(H)}m=\sqrt{1-\frac{\beta^2}{4}},
+\qquad
+\frac{\lambda_{\rm ph}}{\lambda_{\rm Schw}}=\sqrt{1-\frac{\beta^2}{9}}.
+}
+\]
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.78\textwidth]{WS3A_BLACK_HOLE_STRONG_FIELD_RATIOS.pdf}
+\caption{Dimensionless strong-field responses on $0\le\beta<2$.  The temperature and horizon Komar fraction coincide; the photon-orbit damping ratio supplies an independent $a/m$ readout.}
+\label{fig:ratios}
+\end{figure}
+
+\section{Far-field expansion and strong-field localization}
+
+Using $R$ as areal radius,
+\[
+g_{RR}=\frac{1}{(1-2m/R)(1-a^2/R^2)}.
+\]
+Therefore
+\begin{equation}\label{eq:far-field}
+\boxed{
+ g_{RR}
+=1+\frac{2m}{R}
++\frac{4m^2+a^2}{R^2}
++O(R^{-3}),
+}
+\end{equation}
+while
+\[
+\boxed{g_{00}=-(1-2m/R)}
+\]
+exactly.  The ADM mass is therefore $m$, and the throat deformation first enters the radial spatial metric at second asymptotic order.  This separation explains why the leading shadow scale on the outer-photon branch depends only on $m$ while epicyclic, instability, source, and causal quantities retain $a/m$.
+
+\section{Astronomical readout: Sgr A* and a strong-field comparison}
+
+GRAVITY stellar-orbit measurements give \cite{GRAVITY2022}
+\[
+M_\bullet=(4.297\pm0.012)\times10^6M_\odot,
+\qquad
+R_0=(8277\pm9)\ \mathrm{pc}.
+\]
+For the outer-photon branch, the predicted critical-curve diameter is
+\[
+\Theta_c=\frac{2b_c}{R_0}
+=\frac{6\sqrt3\,G_NM_\bullet}{c^2R_0}
+=53.26\ \mu\mathrm{as}
+\]
+using the central GRAVITY values.  The Event Horizon Telescope reports a bright emission-ring diameter of $51.8\pm2.3\,\mu$as for Sgr A* \cite{EHTSgrA}.  Because $b_c=3\sqrt3m$ throughout the $a\le3m$ outer-photon branch, the diameter channel fixes the mass scale but is degenerate in $a/m$ there.  Equation \eqref{eq:beta-lambda} identifies the photon-instability damping as an independent strong-field coordinate.
+
+A published X-ray analysis of GX~339--4 in the rotating Mazza--Franzin--Liberati regular-black-hole family reports $l/M<0.44$ at 90\% confidence \cite{Riaz2025}; the static limit of that family uses the same Simpson--Visser regularization coordinate.  Under the direct dimensionless identification $\beta=l/M$, this bound gives
+\[
+\boxed{
+\frac{T_H}{T_{\rm Schw}}>0.97550,
+\qquad
+\frac{\lambda_{\rm ph}}{\lambda_{\rm Schw}}>0.98919.
+}
+\]
+These are immediate forward predictions of the exact response laws above.
+
+\section{First-order spin flux}
+
+The published master also supplies the first-order stationary axisymmetric equation
+\[
+\frac{d}{d\ell}\left[(\ell^2+a^2)^2\omega'(\ell)\right]=0,
+\]
+with asymptotically normalized solution
+\[
+(\ell^2+a^2)^2\omega'=-6J.
+\]
+Put
+\[
+y=\ell/a,\qquad W(y)=a\omega(ay),\qquad j=J/a^2.
+\]
+Then
+\[
+\boxed{j=-\frac16(1+y^2)^2W_y}
+\]
+is a conserved dimensionless axial flux.  Together with
+\[
+\boxed{\mu=m/a}
+\]
+from the normalized mass-source channel, each calibrated completed event carries the relativistic coordinates
+\[
+\boxed{(a,\mu,j)}.
+\]
+When a native conserved charge and the spacetime axial charge are evaluated in one common realization and satisfy equality, that equality fixes $j$ without changing the provenance of either construction.
+
+\section{Event-to-spacetime phase map}
+
+For an event--object pair $(j,k)$ define
+\[
+\boxed{
+\beta_{jk}
+=\frac{\Lambda|M_1(s_j)|}{m_k}.
+}
+\]
+The complete static phase map obtained in this paper is
+\[
+\boxed{
+\begin{array}{c|l}
+0\le\beta<2 & \text{two Killing horizons; spacelike throat; outer photon sphere; off-throat ISCO}\\
+\beta=2 & \text{null throat; merged Killing horizon; }\kappa=T_H=0\\
+2<\beta<3 & \text{timelike throat; stable throat light ring; two unstable outer photon spheres}\\
+\beta=3 & \text{marginal throat light-ring merger}\\
+3<\beta<6 & \text{timelike throat photon sphere; off-throat ISCO remains}\\
+\beta=6 & \text{ISCO--throat merger}\\
+\beta>6 & \text{timelike throat photon sphere; no off-throat ISCO}
+\end{array}}
+\]
+This phase map is scale-free.  Once $\Lambda$ is fixed by one independent physical calibration, each completed-event value $|M_1(s_j)|$ places the corresponding physical realization on the same diagram.
+
+\section{Proof and reproduction ledger}
+
+The new identities in this extension close through the following chain:
+\[
+\boxed{
+\begin{gathered}
+R^2=\ell^2+a^2,\quad f=1-2m/R\\
+\Downarrow\\
+f(0)=1-2m/a\quad\Rightarrow\quad\beta=2\text{ causal/horizon boundary},\\
+\rho,p_r,p_\perp\quad\Rightarrow\quad
+\rho+p_r+2p_\perp=ma^2/(4\pi R^5),\\
+M_K(R)=m\sqrt{1-a^2/R^2}\quad\Rightarrow\quad
+m=M_K(H)+\text{active-source integral},\\
+q_{\rm null}=f/R^2\quad\Rightarrow\quad\beta=3\text{ light-ring boundary},\\
+V_{\rm timelike}=f(1+L^2/R^2)\quad\Rightarrow\quad\beta=6\text{ ISCO boundary},\\
+\Omega_{\rm ph}=1/(3\sqrt3m),\quad
+\lambda_{\rm ph}=\Omega_{\rm ph}\sqrt{1-\beta^2/9}
+\quad\Rightarrow\quad\text{ringdown inversion}.
+\end{gathered}}
+\]
+
+The accompanying symbolic replay verifies the causal norm, surface gravity, extremal expansion, Misner--Sharp identities, stress combinations, Komar/source balance, throat photon stability, throat timelike stability, eikonal inversion, and far-field expansion.  All displayed new algebraic identities in the proof ledger pass the replay.
+
+\section{Conclusion}
+
+The published completed-event throat admits a precise relativistic phase structure governed by the calibrated ratio $\beta=a/m$.  The values $\beta=2,3,6$ are exact geometric transition points: Killing-horizon merger, light-ring merger, and ISCO--throat merger.  The mass-source decomposition has a second exact consequence: the ultrastatic throat carries zero Tolman--Komar active density, while the $R^{-5}$ deformation channel accumulates the ADM mass according to
+\[
+M_K(R)=m\sqrt{1-a^2/R^2}.
+\]
+On the horizon branch this yields the exact mass balance
+\[
+ m=\frac{\kappa A_H}{4\pi}
+ +m\left(1-\sqrt{1-\frac{\beta^2}{4}}\right).
+\]
+The outer critical impact parameter is insensitive to $\beta$ for $\beta\le3$, whereas epicyclic motion, photon instability, horizon temperature, Komar mass fraction, causal character, and the source profile retain it.  The resulting readout is therefore a typed chain from the published WS3A completed event to throat scale, Lorentzian spacetime, causal phase, active mass, orbital topology, and strong-field observables.
+
+\small
+\begin{thebibliography}{99}
+
+\bibitem{OnwellerZenodo}
+S. L. Onweller, \emph{WS3A$\infty$: Cumulative Receipt, Zero-to-Zero Transport, Completed Contact Charge, and Exact Readback}, Zenodo record 23175981 (2026),
+\url{https://zenodo.org/records/23175981}.
+
+\bibitem{SimpsonVisser2019}
+A. Simpson and M. Visser, ``Black-bounce to traversable wormhole,''
+\emph{Journal of Cosmology and Astroparticle Physics} \textbf{02}, 042 (2019),
+\href{https://doi.org/10.1088/1475-7516/2019/02/042}{doi:10.1088/1475-7516/2019/02/042}.
+
+\bibitem{Lobo2021}
+F. S. N. Lobo, M. E. Rodrigues, M. V. de S. Silva, A. Simpson, and M. Visser,
+``Novel black-bounce spacetimes: Wormholes, regularity, energy conditions, and causal structure,''
+\emph{Physical Review D} \textbf{103}, 084052 (2021),
+\href{https://doi.org/10.1103/PhysRevD.103.084052}{doi:10.1103/PhysRevD.103.084052}.
+
+\bibitem{Tsukamoto2021}
+N. Tsukamoto, ``Gravitational lensing in the Simpson--Visser black-bounce spacetime in a strong deflection limit,''
+\emph{Physical Review D} \textbf{103}, 024033 (2021),
+\href{https://doi.org/10.1103/PhysRevD.103.024033}{doi:10.1103/PhysRevD.103.024033}.
+
+\bibitem{Cardoso2009}
+V. Cardoso, A. S. Miranda, E. Berti, H. Witek, and V. T. Zanchin,
+``Geodesic stability, Lyapunov exponents, and quasinormal modes,''
+\emph{Physical Review D} \textbf{79}, 064016 (2009),
+\href{https://doi.org/10.1103/PhysRevD.79.064016}{doi:10.1103/PhysRevD.79.064016}.
+
+\bibitem{GRAVITY2022}
+GRAVITY Collaboration, ``Mass distribution in the Galactic Center based on interferometric astrometry of multiple stellar orbits,''
+\emph{Astronomy \& Astrophysics} \textbf{657}, L12 (2022),
+\href{https://doi.org/10.1051/0004-6361/202142465}{doi:10.1051/0004-6361/202142465}.
+
+\bibitem{EHTSgrA}
+Event Horizon Telescope Collaboration, ``First Sagittarius A* Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole in the Center of the Milky Way,''
+\emph{Astrophysical Journal Letters} \textbf{930}, L12 (2022),
+\href{https://doi.org/10.3847/2041-8213/ac6674}{doi:10.3847/2041-8213/ac6674}.
+
+\bibitem{Riaz2025}
+S. Riaz, M. Kyriazis, A. B. Abdikamalov, C. Bambi, and S. Shashank,
+``Testing regular black holes with X-ray data of GX 339--4,''
+\emph{Journal of Cosmology and Astroparticle Physics} \textbf{03}, 022 (2025),
+\href{https://doi.org/10.1088/1475-7516/2025/03/022}{doi:10.1088/1475-7516/2025/03/022}.
+
+\end{thebibliography}
+
+\end{document}
