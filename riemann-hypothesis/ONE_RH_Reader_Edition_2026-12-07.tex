@@ -1,0 +1,585 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks,pdftitle={The Riemann Hypothesis in ONE},pdfauthor={Stephanie L. Onweller},pdfsubject={Reader edition, publication review edition; DOI 10.5281/zenodo.24956848},pdfkeywords={Riemann hypothesis, prime numbers, arithmetic, reciprocal geometry, ONE, reader edition}]{hyperref}
+\usepackage{tikz,xcolor,needspace}
+\usepackage{titlesec}
+\titleformat{\section}{\Large\bfseries\color{oneink}}{\thesection}{0.7em}{}
+\titleformat{\subsection}{\large\bfseries\color{oneink}}{\thesubsection}{0.7em}{}
+\usetikzlibrary{arrows.meta,positioning}
+\definecolor{oneink}{HTML}{143B48}
+\definecolor{oneaccent}{HTML}{087E83}
+\definecolor{onegold}{HTML}{AD6925}
+\newcommand{\readguide}[1]{\par\medskip\noindent\textcolor{oneaccent}{\textbf{In everyday language.}}\ #1\par\medskip\noindent\textcolor{oneink}{\textbf{The mathematics.}}\par\nobreak\smallskip}
+\newcommand{\figcaption}[1]{\par\small\textit{#1}\par\medskip}
+\setlength{\parskip}{5pt}\setlength{\parindent}{0pt}\setlength{\emergencystretch}{2em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\small ONE --- The Cartographer's Lantern}
+\rhead{\small Reader edition}\renewcommand{\headrulewidth}{0.35pt}
+\cfoot{\thepage}
+\setlength{\headheight}{14pt}
+\allowdisplaybreaks[2]
+\newcommand{\R}{\mathbb R}
+\newcommand{\E}{\mathcal E}
+\title{\textcolor{oneaccent}{\large\sffamily\bfseries ONE ~ / ~ THE CARTOGRAPHER\textquotesingle S LANTERN}\\[12pt]\textcolor{oneink}{\LARGE\bfseries The Riemann Hypothesis in ONE}\\[7pt]\large Originating Balance, Infinite Continuation\\ and the Completed Arithmetic Field}
+\author{Stephanie L. Onweller\\Matthews Resonance Laboratory\\Research Field: ONE}
+\date{7 December 2026\\[4pt]\small Reader edition\\[3pt]\small DOI: \href{https://doi.org/10.5281/zenodo.24956848}{10.5281/zenodo.24956848}}
+\begin{document}
+\maketitle
+\begin{abstract}
+ONE develops an arithmetic and differential architecture in which an originating unit is preserved through an indefinitely expanding prime genealogy. The successive logarithmic receipts, coupled contact geometry, rotating codon and completed-unit dynamics give rise to an evolving mathematical system whose originating projection remains invariant while its downstream remainder continues to develop.
+
+The reciprocal arithmetic representation identifies a common geometric density at the half-coordinate. The complete parity writer and its Kazamibeau completion reconstruct the analytic field associated with the Riemann Hypothesis. Its symmetric and antisymmetric components generate an infinite differential hierarchy, with exact positive integrated energy identities and a common minimum at the originating half-coordinate.
+
+The surviving differential receipt retains the local mathematical structure of every completed cancellation, including cancellations of arbitrary finite multiplicity. The completed field admits an exact radial-current and angular-turning representation, together with positive moment operators and quantitative pointwise curvature estimates.
+
+This paper develops ONE's native infinite-cycle mathematics and takes the announced, machine-verified Alp\"oge--Claude Riemann hypothesis result as its explicitly credited input to derive universal completed-zero placement in ONE coordinates, pure angular continuation of the normalized spectral modes, and an eventual positive signed-window floor.
+\end{abstract}
+\clearpage
+
+\section*{Start here: a guide for everyone}
+\addcontentsline{toc}{section}{Start here: a guide for everyone}
+You do not need calculus to understand the main idea of this paper. For readers age twelve onward, the everyday-language passages and illustrations offer a first route through the subject. Return to the equations for the complete mathematical argument.
+
+\textbf{What are prime numbers?} A prime is a whole number greater than one whose only positive divisors are one and itself. For example, $2,3,5,7,11$ are prime. Every whole number greater than one is a product of primes in exactly one way, apart from order. For instance, $12=2\times2\times3$. There are infinitely many primes.
+
+\textbf{What is the Riemann Hypothesis?} Imagine a mathematical machine that accepts a number and returns a number. A zero is an input at which the output is zero. Riemann studied a function called the zeta function, $\zeta(s)$. For real $s>1$, it adds $1+1/2^s+1/3^s+\cdots$. Mathematicians extend this function to complex inputs. Its nontrivial zeros are the ones in a special region called the critical strip. The hypothesis says that every one of these zeros has real part exactly one half. It does not say that every prime lies at one half, or that primes are evenly spaced.
+
+A complex number $s=\sigma+iT$ is a point on a plane: $\sigma$ is the horizontal coordinate and $T$ the vertical coordinate. The symbol $i$ is defined by $i^2=-1$. The critical strip lies between horizontal coordinates zero and one; its central vertical line is $\sigma=1/2$. In ONE we measure displacement from that line by $x=\sigma-1/2$.
+\begin{center}
+\begin{tikzpicture}[x=4.5cm,y=.45cm,>=Stealth]
+\fill[oneaccent!8] (0,-2.8) rectangle (1,2.8);
+\draw[gray,dashed] (0,-2.8)--(0,2.8) (1,-2.8)--(1,2.8);
+\draw[oneaccent,very thick] (.5,-2.8)--(.5,2.8);
+\draw[->] (-.16,0)--(1.2,0) node[right] {$\sigma$};
+\draw[->] (0,-2.9)--(0,3.1) node[above] {$T$};
+\foreach \v/\lab in {0/0,.5/{1/2},1/1}{\node[below,fill=white,inner sep=1pt] at (\v,0) {$\lab$};}
+\foreach \y in {-2,-1.3,.9,1.7,2.4}{\fill[oneaccent] (.5,\y) circle (2pt);}
+\node[align=left,right] at (1.05,1.7) {critical\\line};
+\draw[oneaccent,->] (1.05,1.2)--(.52,1.2);
+\end{tikzpicture}
+\figcaption{The dots are schematic examples of centered zeros, not measured zero heights.}
+\end{center}
+\textbf{Why does it matter?} Although primes are not evenly spaced, their collective distribution follows a predictable large-scale pattern. The location of the zeta zeros controls the possible size of the fluctuations in the prime count around a smooth mathematical prediction. ONE describes the same arithmetic through a continuing genealogy of prime receipts, reciprocal balance and retained information.
+
+\textbf{What does this paper establish?} It presents native mathematical constructions and interprets critical-line placement through them. The critical-line theorem used in the technical argument is explicitly credited to the announced and formally verified Alp\"oge--Claude proof cited in the paper. The reader should distinguish the proof input from the geometric explanation that ONE develops. The drawings describe mathematical coordinates, not measured planetary paths.
+
+The distinction between preserving a product and preserving equal magnitudes is central to ONE. For example, $2$ and $1/2$ multiply to one, but only the equal positive pair $1,1$ has both equal magnitudes and product one.
+
+\textbf{A reading route.} Start with Sections 1--6; continue with 9--10 (turning and cancellation), 14--16 (the inherited orbit) and 20 (prime distribution and placement).
+
+\clearpage
+\setcounter{tocdepth}{1}
+\begingroup\small\setlength{\parskip}{0pt}\tableofcontents\endgroup
+\clearpage
+\Needspace{12\baselineskip}
+\section{The Originating Unit}
+\readguide{ONE starts with an unchanged marker, the number one, and two empty registers. A register is simply a place where a mathematical value is stored. Later operations change the stored values, but keep the marker. Think of a notebook that retains its original identifying label even as new entries are added. The symbol $Y$ names the whole stored state; the superscript $\mathsf T$ means that the entries are arranged as a column.}
+
+
+The mathematical construction of ONE \cite{onesept,oneoct} begins with the originating state
+\[Y_0=(0,0,1)^{\mathsf T}.\]
+The homogeneous address and writing operations retain the third coordinate throughout successive continuation. Every finite ordered composition therefore has the representation
+\[Y_N=(R_N,S_N,1)^{\mathsf T}.\]
+The originating unit persists independently of the accumulated receipt and active writer. At a zeroth-order cancellation, the inherited receipt remains present through the reset operation. The subsequent write extends the state without altering its homogeneous originating coordinate.
+\Needspace{12\baselineskip}
+\section{The Prime Genealogy}
+\readguide{Prime numbers are connected in increasing order. A receipt records the ratio between neighbors, rather than just their difference. A logarithm turns multiplication into addition: $\log(ab)=\log a+\log b$. Here $\log$ is the natural logarithm: $\log a$ asks what power of the number $e\approx2.71828$ produces $a$. For the first two steps, $\log(3/2)+\log(5/3)=\log(5/2)$. The middle prime cancels in the ratio, but remains in the ordered record. This is how a growing chain can retain its starting point.}
+\begin{center}\begin{tikzpicture}[>=Stealth]
+\foreach \p [count=\j from 0] in {2,3,5,7,11,13,17}{\node[circle,draw=oneaccent,fill=oneaccent!8,minimum size=7mm] (p\j) at (\j*1.05,0) {$\p$};}
+\foreach \j in {0,...,5}{\pgfmathtruncatemacro{\k}{\j+1}\draw[->,oneaccent] (p\j) to[bend left=35] (p\k);}
+\end{tikzpicture}\figcaption{The arrows represent successive receipts, not equal numerical prime gaps.}\end{center}
+
+The first prime contact is the ordered pair $(2,3)$, with complementary directions
+\[a=(2,3),\qquad b=(-3,2).\]
+They satisfy
+\[a\cdot b=0,\qquad \|a\|^2=\|b\|^2=13.\]
+For every successive adjacent prime pair $p<q$, the logarithmic receipt is
+\[\delta_{p:q}=\log(q/p).\]
+The complete ordered accumulation satisfies
+\[C_N=\sum_{n<N}\delta_n=\log(p_N/2).\]
+The inherited common density is
+\[\rho_{0,N}=e^{-C_N/2}=\sqrt{2/p_N}.\]
+The originating prime address and successive logarithmic receipts uniquely determine the complete finite prime genealogy.
+\Needspace{12\baselineskip}
+\section{The Coupled Contact Field}
+\readguide{Each contact has a direction. The first two directions are at right angles, like the two sides of a square. A matrix is a table of numbers that lets us describe many directions together. The Gram matrix records their lengths and overlaps; adjacent contacts interact because they share a prime coordinate. Positive definite means that every nonzero combination has positive squared length. The inverse-weighted response can have finite total squared size even as the number of contacts grows forever.}
+
+
+For the active prime vector $\mathbf p_N$ (a prefix of at least two primes), define the contact matrix $M_N$ through its adjacent rows
+\[b_n=-p_{n+1}e_n+p_ne_{n+1}.\]
+The collective prime direction satisfies $M_N\mathbf p_N=0$. The associated Gram operator
+\[G_N=M_NM_N^{\mathsf T}\]
+is positive definite at every finite stage. Its diagonal entries reproduce the Matthews contact scales $p_n^2+p_{n+1}^2$, while its neighboring entries encode the interactions through shared prime coordinates.
+The infinite contact inverse admits the explicit representation
+\[(Kd)_n=-p_n\sum_{k\ge n}\frac{d_k}{p_kp_{k+1}}.\]
+Applied to the logarithmic forcing, it satisfies
+\[|(K\delta)_n|\le\frac1{2p_n}.\]
+Consequently,
+\[\|K\delta\|^2\le\frac14\sum_n p_n^{-2}<\infty.\]
+The unbounded prime genealogy therefore possesses a finite-energy inverse-weighted response.
+\Needspace{12\baselineskip}
+\section{The Completed Native Cycle}
+\readguide{The cycle is a rule for changing the entire configuration. A phase measures position in a repeating turn. The dot over $\Delta$ means its rate of change. The first term drives the motion; the sine term responds to the coupled contacts. At a completed unit, the state splits into an originating component and a remainder at right angles to it. The originating projection is normalized to one, but the remainder is not assumed constant. The continuation result uses a specified admission protocol: the equations are not a claim that every possible motion completes a unit.}
+
+
+The coupled contact dynamics is governed by
+\[\dot\Delta=\delta-\epsilon G_N\sin\Delta.\]
+The centered phase displacement admits the exact orthogonal decomposition
+\[h_N=Uh_{0,N}+r_N,\qquad r_N\perp h_{0,N},\]
+where
+\[h_{0,N}=-\frac{2\pi}{3}\left(e_0-\frac{2\mathbf p_N}{P_N}\right),\qquad P_N=\|\mathbf p_N\|^2.\]
+Here $e_0$ denotes the first prime-coordinate vector (prime $2$); for this native cycle the historical convention indexes primes from zero and $P_N$ sums the squares through the active terminal prime. The centered phase is taken in the orthogonal complement of $\mathbf p_N$. The first coordinate of the downstream remainder vanishes identically.
+At completion, $U=1$, and hence
+\[\frac{\langle h_N,h_{0,N}\rangle}{\|h_{0,N}\|^2}=1.\]
+The originating completed-unit projection is independent of the changing downstream remainder.
+Successive admissions extend the centered state isometrically. The originating direction satisfies
+\[h_{0,N}\longrightarrow-\frac{2\pi}{3}e_0.\]
+Its limiting squared norm is
+\[\|h_{0,\infty}\|^2=\frac{4\pi^2}{9}.\]
+Under the prescribed continuing admission protocol, every completed unit contributes the current increment
+\[\Delta J=\frac{4\pi}{3},\]
+while the coupling converges to the finite positive limit
+\[\epsilon_\infty=\epsilon_0\exp\left(\frac{4\pi}{3}\sum_{N\ge1}P_N^{-1}\right).\]
+The native infinite cycle thus preserves its originating projection while sustaining continuing differential activity.
+\Needspace{12\baselineskip}
+\section{Reciprocal Arithmetic and the Half-Coordinate}
+\readguide{A reciprocal is a number that multiplies another number to give one: for example, 2 and $1/2$. Their geometric mean, the square root of their product, is one. The two arithmetic channels in this section carry opposite displacements from the half-coordinate. Their common geometric mean stays the same. Equal magnitudes are more restrictive than having product one: 2 and $1/2$ have product one but different magnitudes. Equal magnitude is achieved at the center.}
+\begin{center}\begin{tikzpicture}[x=1.2cm,y=.7cm]
+\draw[->] (-2.2,0)--(2.4,0) node[right] {$x$};\draw[->] (0,0)--(0,3.3) node[above] {magnitude};
+\draw[oneaccent,thick,domain=-2:2,samples=60] plot(\x,{exp(-.5*\x)});
+\draw[onegold,thick,domain=-2:2,samples=60] plot(\x,{exp(.5*\x)});
+\fill (0,1) circle (2pt) node[above right] {equal};
+\node[oneaccent] at (-1.8,3) {$e^{-Cx}$};\node[onegold] at (1.8,3) {$e^{Cx}$};
+\end{tikzpicture}\figcaption{Reciprocal magnitudes for an illustrative fixed positive receipt length $C$. Both equal one at the center.}\end{center}
+
+Write the analytic coordinate as $s=\frac12+x+iT$. The reflected arithmetic densities are
+\[\rho_\pm(y)=e^{-(1/2\pm x)y}.\]
+Their geometric mean is
+\[\sqrt{\rho_+(y)\rho_-(y)}=e^{-y/2}.\]
+The exponent $1/2$ therefore specifies the common geometric density of the reciprocal arithmetic channels.
+For any contiguous prime block from $p_a$ to $p_b$, let $C_{a:b}=\log(p_b/p_a)$. The normalized complex receipt is
+\[B_{a:b}(x,T)=e^{-C_{a:b}(x+iT)}.\]
+Its reciprocal partner satisfies $B_{a:b}B_{a:b}^{-1}=1$. The associated imbalance is exactly
+\[|B_{a:b}|^2+|B_{a:b}^{-1}|^2-2=4\sinh^2(C_{a:b}x).\]
+For a nontrivial block ($C_{a:b}>0$), equal-modulus reciprocal balance occurs precisely at $x=0$.
+\Needspace{12\baselineskip}
+\section{The Complete Arithmetic Writer}
+\readguide{The writer is an infinite rule for adding and subtracting number contributions. The alternating signs pair odd numbers with the even numbers that follow them. The symbol $s$ is the complex input introduced earlier. A completion multiplies this writer by a specially chosen function so that the resulting field has a reflection symmetry. Inside the strip the multiplier cannot be zero, so it changes neither the location nor the multiplicity of a zero. This is the exact link to the completed zeta function, not just a visual resemblance.}
+
+
+The prime-coefficient reconstruction and parity selector produce the complete writer (the alternating Dirichlet series)
+\[\eta(s)=\sum_{k\ge1}[(2k-1)^{-s}-(2k)^{-s}].\]
+Let
+\[I=\bigcup_{k\ge1}[\log(2k-1),\log(2k)].\]
+Throughout $\Re s>0$,
+\[\frac{\eta(s)}s=\int_I e^{-sy}\,dy.\]
+The identity $\eta(s)=(1-2^{1-s})\zeta(s)$ follows by separating odd and even terms in the absolutely convergent series for $\Re s>1$ and then continuing analytically. The Kazamibeau completion gives
+\[\xi(s)=C_{\rm comp}(s)\eta(s),\qquad C_{\rm comp}(s)=\frac{s(s-1)\pi^{-s/2}\Gamma(s/2)}{2(1-2^{1-s})}.\]
+The completion factor is holomorphic and nonzero in the open critical strip. The parity writer and completed field consequently share their zero locations and multiplicities there.
+Define $F(x,T)=\xi(1/2+x+iT)$. The completed reflection satisfies
+\[F(-x,T)=\overline{F(x,T)}.\]
+\Needspace{12\baselineskip}
+\section{The Infinite Differential Hierarchy}
+\readguide{A derivative measures how a value changes. Higher derivatives measure how its rates of change change. The hierarchy records every such order, not just the first. The symmetric part treats opposite displacements alike; the antisymmetric part changes sign when the displacement is reversed. Adding their squared magnitudes gives a nonnegative quantity at each order. The formula links the orders without listing infinitely many separate calculations.}
+
+
+Introduce the originating arithmetic measure
+\[d\mu_0(y)=\mathbf1_I(y)e^{-y/2}\,dy.\]
+The symmetric and antisymmetric writers are
+\[S(x,T)=\int_I\cosh(xy)e^{-iTy}\,d\mu_0,\qquad A(x,T)=\int_I\sinh(xy)e^{-iTy}\,d\mu_0.\]
+They obey the reciprocal differential equations
+\[\partial_xS=i\partial_TA,\qquad \partial_xA=i\partial_TS.\]
+For every $n\ge0$, define
+\[\mathcal H_n=|\partial_T^nS|^2+|\partial_T^nA|^2.\]
+The complete hierarchy satisfies
+\[\Delta\mathcal H_n=4\mathcal H_{n+1},\]
+where here $\Delta=\partial_x^2+\partial_T^2$ is the planar Laplacian (distinct from the phase vector in Section 4). Repeated differentiation yields
+\[\Delta^k\mathcal H_n=4^k\mathcal H_{n+k}\ge0.\]
+The originating half-coordinate supplies the complete angular derivative data from which the transverse analytic continuation is reconstructed throughout $|x|<1/2$.
+\Needspace{12\baselineskip}
+\section{The Originating Energy Minimum}
+\readguide{Imagine measuring the total squared size of a signal over all heights, rather than looking at one point. The integral is the mathematical way of adding a continuously varying quantity. In this section every such integrated energy is smallest at the center, and displacement has a positive cost. This is a theorem about the total signal. A minimum of the total does not by itself force every individual zero onto that line.}
+
+
+The integrated arithmetic energy at differential order $n$ is
+\[\E_n(x)=\int_{\R}\mathcal H_n(x,T)\,dT.\]
+Fourier--Plancherel gives
+\[\E_n(x)=2\pi\int_I y^{2n}e^{-y}\cosh(2xy)\,dy.\]
+Consequently,
+\[\E_n''(x)=4\E_{n+1}(x)>0.\]
+Every integrated energy order possesses its unique minimum at $x=0$. Moreover,
+\[\E_n(x)=\sum_{k\ge0}\frac{(2x)^{2k}}{(2k)!}\E_{n+k}(0).\]
+Thus the transverse energy is reconstructed entirely from the positive higher-order originating energy sequence. The exact displacement cost satisfies
+\[\E_n(x)-\E_n(0)\ge2x^2\E_{n+1}(0).\]
+These identities hold in the open strip $|x|<1/2$.
+\Needspace{12\baselineskip}
+\section{The Rotating Differential Codon}
+\readguide{A quarter-turn is a rotation of 90 degrees. Four quarter-turns bring a direction back to its starting orientation. Multiplication by $i$ does exactly this in the complex plane. The power series of a writer is an expansion in successive powers of its input; these powers split naturally into four families according to their remainder after division by four. Differentiation moves among those families. The cycle is an exact organizing rule for derivatives, not a guarantee of every possible sign inequality.}
+\begin{center}\begin{tikzpicture}[>=Stealth]
+\draw[gray!50] (0,0) circle (1.15);\foreach \a/\lab in {0/1,90/i,180/{-1},270/{-i}}{\fill[oneaccent] (\a:1.15) circle (2pt);\node at (\a:1.45) {$\lab$};\draw[oneaccent,->,thick] (\a+8:1.15) arc (\a+8:\a+80:1.15);}
+\end{tikzpicture}\figcaption{Four successive quarter-turns return to the original direction.}\end{center}
+
+The quarter-turn operator satisfies $\mathcal Q^4=I$. For an analytic writer
+\[f(w)=\sum_{n\ge0}a_nw^n,\]
+the quarter-turn acts by
+\[f(iw)=\sum_{n\ge0}i^na_nw^n.\]
+The four projection operators
+\[\mathcal P_j=\frac14\sum_{k=0}^3i^{-jk}\mathcal Q^k,\qquad (\mathcal Q f)(w)=f(iw),\]
+separate the complete differential sequence into its four rotational classes. Accordingly,
+\[f(w)=\sum_{j=0}^3w^jg_j(w^4).\]
+Differentiation transfers each class into the preceding class modulo four, and four differentiations restore the original rotational class at a higher differential order. Circular integration gives the exact orthogonal energy decomposition of these four channels.
+\Needspace{12\baselineskip}
+\section{Cancellation and the Surviving Receipt}
+\readguide{Cancellation means the value becomes zero, not that all information disappears. The simple function $f(w)=w$ has a zero at zero but slope one. The function $f(w)=w^2$ has both value and first derivative zero there, but its second derivative is two. Multiplicity is the number of initial vanishing orders before the first nonzero term. The surviving receipt records that order and its coefficient. A small circle around a zero of multiplicity $m$ makes the output phase turn $m$ times.}
+\begin{center}\begin{tikzpicture}[x=1.1cm,y=.8cm]
+\draw[->,gray] (-2.1,0)--(2.2,0);\draw[->,gray] (0,-1.1)--(0,2.1);
+\draw[oneaccent,thick] (-1,-1)--(1.5,1.5) node[right] {$w$};
+\draw[onegold,thick,domain=-1.4:1.4,samples=40] plot(\x,{\x*\x}) node[right] {$w^2$};
+\fill (0,0) circle (2pt);
+\end{tikzpicture}\figcaption{Both curves vanish at zero. The first crosses with nonzero slope; the second has zero slope but nonzero second derivative. Real slices are shown for illustration.}\end{center}
+
+At a completed cancellation of multiplicity $m$, the analytic writer has the factorization
+\[F(z_*+w)=w^mG(w),\qquad G(0)\ne0,\]
+where $F$ is regarded as a holomorphic function of $z=x+iT$. The first surviving differential receipt is
+\[F^{(m)}(z_*)=m!G(0).\]
+The local energy satisfies
+\[|F(z_*+w)|^2=|G(0)|^2|w|^{2m}+O(|w|^{2m+1}).\]
+Its circular mean admits the complete positive expansion
+\[\frac1{2\pi}\int_0^{2\pi}|F(z_*+Re^{i\theta})|^2\,d\theta=\sum_{n\ge m}\frac{R^{2n}}{(n!)^2}|F^{(n)}(z_*)|^2.\]
+The accumulated phase winding around the cancellation is $2\pi m$ on a sufficiently small circle containing no other zero. The completed event therefore retains its differential order, local energy structure and winding record.
+\Needspace{12\baselineskip}
+\section{Completed Current and Angular Turning}
+\readguide{Think of a complex value as an arrow with a length and an angle. Its squared length is the amplitude energy. Current here means the rate of change of that energy in the horizontal direction, with a factor of one half. Curvature measures how that rate changes. The equations connect the changing length to the changing angle. This is a mathematical description of a signal, not an assertion about electrical current or a physical orbit.}
+
+
+Define the completed amplitude and radial current by
+\[E=|F|^2,\qquad J=\Re(\overline F F_x).\]
+The completed curvature is
+\[K=\partial_xJ=|F_x|^2+\Re(\overline F F_{xx}).\]
+In a zero-free neighborhood, write $F=Re^{i\theta}$. The holomorphic evolution satisfies $F_T=iF_x$. Its amplitude and phase consequently obey
+\[\partial_TE=-2E\theta_x,\qquad J=E\theta_T.\]
+At a zero-free radial contact, $J=0$ and $E>0$, so $\theta_T=0$ and differentiation of $J=E\theta_T$ gives
+\[K=E\theta_{xT}.\]
+The completed contact curvature is thus the transverse differential of the angular phase velocity, weighted by the completed amplitude.
+\Needspace{12\baselineskip}
+\section{The Completed-Contact Inequality}
+\readguide{The completed signal is built from many weighted contributions. At a contact, the horizontal rate of change vanishes. The formulas split its curvature into a square, which is always nonnegative, and a signed part, which can be positive or negative. A Gram operator describes the overlaps between the functions used to measure those parts. This keeps the sign information that an ordinary magnitude bound would lose.}
+
+
+For the standard completed zeta function, the even theta density is given for $y\ge0$ by\[\Phi(y)=\sum_{n\ge1}(4\pi^2 n^4e^{9y/2}-6\pi n^2e^{5y/2})e^{-\pi n^2e^{2y}},\qquad \Phi(-y)=\Phi(y).\]
+Using the positive completed theta measure
+\[d\mu_x(y)=\Phi(y)e^{xy}\,dy,\qquad F(x,T)=\int_{\R}e^{iTy}\,d\mu_x(y),\]
+define the phase-resolved moments
+\[c_n=\int y^n\cos(Ty-\theta)\,d\mu_x,\qquad s_n=\int y^n\sin(Ty-\theta)\,d\mu_x.\]
+At a zero-free radial contact,
+\[c_0=R,\qquad s_0=c_1=0.\]
+The exact curvature partition is
+\[K=s_1^2+Rc_2.\]
+The logarithmic derivative of the completed measure supplies additional orthogonality conditions. Writing $\beta_x=\Phi'/\Phi+x$, integration by parts gives
+\[\int\beta_x\cos(Ty-\theta)\,d\mu_x=0,\]
+\[\int y\beta_x\cos(Ty-\theta)\,d\mu_x=Ts_1-R.\]
+These observations generate an enhanced positive Gram operator on the span of
+\[1,\quad y,\quad\beta_x,\quad y\beta_x.\]
+To make the resulting signed estimate explicit, let $\Pi$ be orthogonal projection in $L^2(d\mu_x)$ onto this span, write $y^2=\Pi y^2+r$, and put $c(y)=\cos(Ty-\theta)$. Then $c_2=\langle\Pi y^2,c\rangle+\langle r,c-\Pi c\rangle$, so Cauchy--Schwarz gives\[K\ge s_1^2+R\langle\Pi y^2,c\rangle-R\|r\|\,\|c-\Pi c\|.\]This is the signed curvature estimate; positivity of the Gram operator alone does not fix the sign of the last two terms.
+\Needspace{12\baselineskip}
+\section{The Completed-Zero Placement Principle}
+\readguide{Imagine two zeros reflected across a mirror. Between them the squared amplitude must rise above zero somewhere and reach a hilltop. At a hilltop the first derivative is zero and the second is nonpositive. If every nonzero stationary contact instead has strictly positive curvature, that hilltop cannot exist. The following is an if-then theorem; its hypothesis is a mathematical condition, not something established by the drawing.}
+
+
+Let
+\[\mathcal Z_{\rm comp}=\{(x,T):F(x,T)=0,\ |x|<1/2\}.\]
+The originating divisor is
+\[\mathcal Z_0=\{(0,T):F(0,T)=0\}.\]
+The completed reflection, absolute reciprocal receipt and contact-current architecture give the following zero-exclusion principle.
+
+\textbf{Theorem.} If every zero-free completed contact in the nonnegative half-strip satisfies $K>0$, then
+\[\mathcal Z_{\rm comp}=\mathcal Z_0.\]
+\textit{Proof.} A displaced completed zero and its reflected partner would enclose a positive interior maximum of the completed squared amplitude. At that maximum the radial current vanishes and the curvature is nonpositive. By evenness, the maximum can be chosen in the nonnegative half-strip. Universal strict contact positivity excludes such an event. \hfill$\square$
+
+This gives the exact mathematical relationship between the pointwise completed-contact sign and the Riemann Hypothesis in ONE coordinates.
+
+\Needspace{12\baselineskip}
+\section{The complete receipt orbit and character readback}
+\readguide{A catenoid is the hourglass-shaped surface formed by rotating a hanging-chain curve around an axis. Its narrowest circle is called the neck. ONE uses this geometry as an exact readout of its reciprocal receipt. Each new logarithmic address advances an angle. At the neck the radius of the normalized orbit stays fixed. A modulus measures the length of a complex number; two compatible phase measurements from the first three primes recover the height uniquely. This does not require interpreting those angles as planetary positions.}
+
+
+For a contiguous block from prime $p_a$ to prime $p_b$, write $C=\log(p_b/p_a)>0$. The receipt construction developed in the earlier ONE work \cite{onesept,oneoct,onerh} defines the native reciprocal kernel
+\[K_{a:b}(t,\Theta)=e^{(-t+i\Theta)C},\qquad K_{b:a}=K_{a:b}^{-1}.\]
+Its catenoid readout, at scale $r_0>0$, is
+\[r_0(\cosh(Ct)\cos(C\Theta),\cosh(Ct)\sin(C\Theta),Ct).\]
+The neck occurs exactly at $t=0$. On that slice the normalized angular state $q=(\cos(C\Theta),\sin(C\Theta))$ advances under admission by $q\mapsto R(\delta\Theta)q$, where $R$ is the planar rotation. This follows from addition of angles and the identity $C_{a:b+1}=C_{a:b}+\delta_b$. Its norm is preserved for every number of admissions.
+
+For the arithmetic character $g_p(s)=p^{-s}$ the normalized adjacent digit is
+\[\mathcal B_n=e^{\delta_n/2}\frac{g_{p_{n+1}}}{g_{p_n}}=e^{-\delta_n(x+iT)}.\]
+Multiplying the digits yields the exact P3-201 map $\mathcal B_{a:b}(x,T)=K_{a:b}(x,-T)$. The modulus of a single digit recovers $x=-\log|\mathcal B_n|/\delta_n$. The two phases for the edges $(2,3)$ and $(3,5)$ recover $T$ uniquely: if two heights have identical phases, their difference times each of $\log(3/2)$ and $\log(5/3)$ is an integer multiple of $2\pi$. A nonzero difference would imply a rational ratio of these logarithms, contrary to unique prime factorization. This proves injectivity on compatible character data.
+
+\Needspace{12\baselineskip}
+\section{The repeating distribution and admission cycle}
+\readguide{The state keeps its old information, adds a central deposit, shifts its reference address and writes a new value. These are different operations. They happen in a specified order. A zero in the active register need not remain a zero after the new write, but the old record is not erased. The equations below describe the entire update with the original one still present.}
+\begin{center}\begin{tikzpicture}[>=Stealth,node distance=7mm,every node/.style={font=\small}]
+\node[draw=oneaccent,rounded corners,fill=oneaccent!8] (a) {Retain old state};
+\node[draw=oneaccent,rounded corners,right=of a] (b) {Distribute};
+\node[draw=oneaccent,rounded corners,right=of b] (c) {Transport};
+\node[draw=oneaccent,rounded corners,below=of c] (d) {Admit next write};
+\draw[->,oneaccent] (a)--(b);\draw[->,oneaccent] (b)--(c);\draw[->,oneaccent] (c)--(d);\draw[->,oneaccent] (d.west)-| (a.south);
+\end{tikzpicture}\figcaption{The repeating update extends the inherited record; the cycle does not return to an empty state.}\end{center}
+
+Use the historical stage convention of $N$ contacts and primes $p_0=2,\ldots,p_N$. Put $P_N=\sum_{j=0}^Np_j^2$. The source completed-unit increment and central distribution are
+\[\Delta J=4\pi/3,\qquad \Delta c_{j\mid N}=\frac{4\pi}{3}(1-P_j/P_N),\quad 0\le j<N.\]
+The first-stage distribution is $12\pi/13$; the second-stage distributions are $68\pi/57$ and $50\pi/57$. These follow by substituting $P_0=4,P_1=13,P_2=38$. The first-unit guard and feedback corridor are the hypotheses of the historical hybrid continuation theorem, not consequences of the affine writer alone. Under that protocol the old centered phase is embedded isometrically and the next prime letter extends the history.
+
+For the homogeneous writer $Y=(R,S,1)^\mathsf T$, transport and writing act by
+\[A(d)Y=(R-dS,S,1)^\mathsf T,\qquad W(z)Y=(R,S+z,1)^\mathsf T.\]
+A pure central distribution acts by $C(v)Y=(R+v,S,1)^\mathsf T$. Every product preserves the third coordinate. The complete cycle with a central deposit $v$ followed by transport $d$ and write $z$ has the exact map
+\[W(z)A(d)C(v)Y=(R+v-dS,S+z,1)^\mathsf T.\]
+These maps are invertible for specified letters. At $S=0$, the transport leaves the central register unchanged, while the new write changes the active scalar to $z$. Thus the retained word and the active cancellation are distinct data of the same evolving state.
+
+\Needspace{12\baselineskip}
+\section{Placement synthesis}
+\readguide{If a completed zero is known to have its receipt on the balanced neck, the modulus formula forces its displacement to vanish. The same reasoning works for a multiple zero. This section explains the exact consequence of balance; Section 20 supplies the credited arithmetic placement theorem, so that the conclusion does not rely on assuming the neck condition.}
+
+
+Let $s_e=1/2+x_e+iT_e$ be any completed zero, of finite multiplicity $m$. The arithmetic reconstruction identifies its normalized receipt with the native reciprocal kernel at $(t,\Theta)=(x_e,-T_e)$. If the event receipt lies on the preserved neck orbit, then $|\mathcal B_{a:b}|=1$, so $e^{-Cx_e}=1$ and $x_e=0$. This implication holds at arbitrary multiplicity: multiplying the local germ by a nonvanishing receipt retains the order and multiplies its first surviving derivative by that receipt. Equivalently a subexponential bound on both normalized surviving receipts through the whole genealogy implies $x_e=0$ by RH-C0232. These statements give the exact placement consequences of inherited reciprocal balance.
+
+\Needspace{12\baselineskip}
+\section{Reciprocal transport and native energy accounting}
+\readguide{There are several different energy accounts in ONE. The inherited originating contribution can converge while dissipation from repeated turns keeps accumulating. The following formulas separate those accounts. At admission, the larger matrix contains the old one, and an extra term measures what the new contact contributes. A summable cost is a series whose total remains finite, not a claim that every form of activity stops.}
+
+
+\paragraph{RH-C0230--0232.} Put $C_N=\log(p_N/2)$ and $B_N=e^{-C_Nz}$, $z=x+iT$. Then $\mathcal D_N=|B_N|^2+|B_N^{-1}|^2-2=4\sinh^2(C_Nx)$, and $\partial_C^2\mathcal D=4x^2(\mathcal D+2)$. Since $C_N\to\infty$, boundedness of $\mathcal D_N$ is equivalent to $x=0$. If $F(z_e+w)=w^mG(w)$ with $G(0)\ne0$, the first nonzero derivative of $e^{\pm C_N(z_e+w)}F(z_e+w)$ at zero equals $e^{\pm C_Nz_e}F^{(m)}(z_e)$ by Leibniz's rule. Dividing its modulus by $|F^{(m)}(z_e)|$ gives $L_N^\pm=e^{\pm C_Nx_e}$. In particular,
+\[\lim_N C_N^{-1}\log((L_N^+)^2+(L_N^-)^2)=2|x_e|,\]
+by factoring out the larger exponential. A subexponential bound on the normalized reciprocal receipt at every completed zero thus suffices for placement.
+
+\paragraph{RH-C0233--0234.} At a completed native unit, orthogonality gives $\|h_N\|^2=A_N+\|r_N\|^2$, where $A_N=4\pi^2(1-4/P_N)/9$. The exact increment is $A_{N+1}-A_N=16\pi^2(1/P_N-1/P_{N+1})/9$, so the sum from stage $N_0$ onward equals $16\pi^2/(9P_{N_0})$.
+
+\paragraph{RH-C0235--0236.} In a fixed-dimensional stage define $y_N=G_N^{-1}\delta$, $S_N=\sum_j(1-\cos\Delta_j)$ and $V_N=\epsilon S_N-y_N^{\mathsf T}\Delta$. The phase equation is $\dot\Delta=-G_N\nabla_\Delta V_N$. The chain rule yields
+\[\dot V_N=\dot\epsilon S_N-\dot\Delta^{\mathsf T}G_N^{-1}\dot\Delta.\]
+This includes the fixed-coupling dissipation law when $\dot\epsilon=0$.
+
+\paragraph{RH-C0237--0239.} Write the enlarged Gram matrix as $\left(\begin{smallmatrix}G&g\\g^{\mathsf T}&d\end{smallmatrix}\right)$ and $\chi=d-g^{\mathsf T}G^{-1}g$. Block elimination gives, for real $a,b$,
+\[(a,b)^{\mathsf T}G_{\rm new}^{-1}(a,b)=a^{\mathsf T}G^{-1}a+(b-g^{\mathsf T}G^{-1}a)^2/\chi.\]
+The old row space is perpendicular to the prime vector; projecting the new row $-p_{N+1}e_N+p_Ne_{N+1}$ onto its orthogonal complement gives $\chi=p_N^2P_{N+1}/P_N$. The identity telescopes for nested compatible contact vectors; bounded innovations then have summable energy since $1/\chi\le p_N^{-2}$. This calculation recovers the historical admission Schur law.
+
+\paragraph{RH-C0240--0243.} Integrating the continuous law and adding actual potential jumps $I_N$ at transitions gives $V_M-V_0=\sum_{N<M}(W_N+I_N-D_N)$, where $W_N=\int\dot\epsilon S_N\,dt$ and $D_N=\int\dot\Delta^{\mathsf T}G_N^{-1}\dot\Delta\,dt$. On a fixed-coupling periodic orbit with lift increment $2\pi e_0$, $D_N=2\pi(y_N)_0$; adding $2\pi(y_N)_0$ times the winding count renormalizes the potential to equal values at corresponding orbit points. Under monotone feedback with $\log(\epsilon_{N+1}/\epsilon_N)=4\pi/(3P_N)$ and bounded coupling, $W_N\le 2AN/P_N$ for some finite $A$ since $S_N\le2N$. As $P_N\ge N(N+1)(2N+1)/6$, the sum of coupling work converges. This bound does not require total winding dissipation to be finite.
+
+\Needspace{12\baselineskip}
+\section{Ordered writer and complete arithmetic remainder}
+\readguide{An inherited writer can be moved to a new reference address and then extended by a new deposit. The complete moment record keeps track of the positions and weights of the old deposits. At a zero, the first surviving moment can be retained even when the next deposit makes the active value nonzero. The finite prime writer and the infinite parity writer are different observations, so their formulas are stated separately.}
+
+
+\paragraph{RH-C0244--0245.} For the historical auxiliary writer $f_{N+1}(w)=e^{-\delta_N w}f_N(w)+z_{N+1}$ with deposits constant in $w$, iteration gives $f_N=e^{-C_Nw}(f_0+\sum_{j=1}^N z_j e^{C_jw})$, $C_j=\sum_{k<j}\delta_k$. Leibniz's rule gives $f_{N+1}^{(m)}=e^{-\delta_Nw}\sum_{k=0}^m\binom mk(-\delta_N)^{m-k}f_N^{(k)}$ for $m\ge1$. At an inherited zero of order $m$ only the highest term survives, whereas the new value is $z_{N+1}$.
+
+\paragraph{RH-C0246--0248.} For the distinct finite arithmetic prime sum $S_P(s)=\sum_{p\le P}p^{-s}$ define $R_{P,k}=\sum_{p\le P}p^{-s}(\log(p/P))^k$ (zeroth power interpreted as one). For the next prime $Q$, $S_Q=S_P+Q^{-s}$ and, for $k\ge1$,
+\[R_{Q,k}=\sum_{j=0}^k\binom kj(-\log(Q/P))^{k-j}R_{P,j}.\]
+Indeed the new term has zero centered address and all earlier addresses translate. Also $R_{P,k}=(-1)^k(\partial_s+\log P)^kS_P$. At a zero of order $m$, $R_{Q,m}=R_{P,m}=(-1)^mS_P^{(m)}\ne0$. For $k=1$ the update is the homogeneous triangular writer preserving the third coordinate $1$.
+
+\paragraph{RH-C0249--0251.} For the complete parity writer set $H=\eta/s$, $H_L=\int_{I\cap[0,L]}e^{-sy}dy$, $R_{L,k}=\int_{I\cap[0,L]}(y-L)^ke^{-sy}dy$. Then $R_{L,k}=(-1)^k(\partial_s+L)^kH_L$. For $\sigma=\Re s>0$, $|H^{(k)}-H_L^{(k)}|\le\int_L^\infty y^ke^{-\sigma y}dy=e^{-\sigma L}\sum_{j=0}^k k!L^{k-j}/((k-j)!\sigma^{j+1})$. At a zero $s_e$ of order $m$, the full centered integral equals $(-1)^mH^{(m)}(s_e)$. Hence
+\[|R_{L,m}(s_e)-(-1)^mH^{(m)}(s_e)|\le m!e^{-\sigma_e L}/\sigma_e^{m+1}.\]
+Reflection gives the same result with exponent $1-\sigma_e$ at the reflected zero. Both absolute remainders converge throughout the strip.
+
+\Needspace{12\baselineskip}
+\section{Reciprocal remainder asymptotics and cancellation motion}
+\readguide{An infinite writer is approached by keeping more and more of its terms. A tail is the part not yet included. We can calculate how fast that tail shrinks, and how nearby zeros of the truncated writer move toward a completed zero. Their distances shrink while their angles change. For a multiple zero there can be several approaching branches. These are mathematical approximation paths, not physical trajectories.}
+
+
+\paragraph{RH-C0252--0254, RH-C0258.} Put $X=2M=e^L$ and $a(t)=\mathbf1_{\cup_n[2n-1,2n)}(t)=1/2+q(t)$, with $q$ periodic of mean zero. For $E_k=\int_{I\cap[L,\infty)}(y-L)^ke^{-sy}dy$, the mean contributes $k!e^{-sL}/(2s^{k+1})$. Integration by parts against a bounded primitive of $q$ bounds the remaining integral by $O_{s,k}(X^{-\sigma-1})$ (uniform on compact subsets of $\Re s>0$), because the derivative of $(\log(t/X))^kt^{-s-1}$ is integrable with that bound after scaling $t/X$. Thus
+\[E_k=\frac{k!}{2s^{k+1}}e^{-sL}+O_{s,k}(e^{-(\sigma+1)L}).\]
+For $s_\pm=1/2\pm x+iT$, the logarithm of the ratio of tail moduli divided by $L$ tends to $-2x$. At even $X$, the primitive $Q_X(t)=\int_X^t q(v)dv$ has mean $-1/4$. For $k=0$, integration by parts once and then against a bounded primitive of $Q_X+1/4$ gives $E_0=X^{-s}/(2s)-X^{-s-1}/4+O_s(X^{-\sigma-2})$.
+
+\paragraph{RH-C0255--0257.} At a zero $s_e$ of $H$ of multiplicity $m$, write $a_m=H^{(m)}(s_e)/m!$, $d_L=e^{-s_eL/m}$. Locally uniformly in bounded $w$,
+\[d_L^{-m}H_L(s_e+d_Lw)\longrightarrow a_mw^m-1/(2s_e).\]
+This follows from Taylor expansion and $Ld_L\to0$. The limiting polynomial has $m$ distinct roots $w_j$, so Rouch\'e's theorem gives nearby roots $s_{j,L}=s_e+d_L(w_j+o(1))$. The reflected single-channel contraction exponents differ by $2x/m$. The normalized scale $u=e^{L/(2m)}d_L$ obeys $u'=-(x+iT)u/m$ and $\partial_L|u|^2=-2x|u|^2/m$. Its exact step over address $\delta$ is multiplication by $e^{-x\delta/m}e^{-iT\delta/m}$.
+
+\paragraph{RH-C0259--0261.} Let $A(s)=sC_{\rm comp}(s)$ and use the reflection-preserving auxiliary approximation $\Xi_L(s)=[A(s)H_L(s)+A(1-s)H_L(1-s)]/2$. Then $\Xi_L(s)=\Xi_L(1-s)$, with conjugation symmetry as well. The error is $[A(s)E_0(L,s)+A(1-s)E_0(L,1-s)]/2$. For a zero with $\Re s_e>1/2$, the second summand dominates and, with $d=e^{-(1-s_e)L/m}$,
+\[d^{-m}\Xi_L(s_e+dw)\longrightarrow \frac{\xi^{(m)}(s_e)}{m!}w^m-\frac{A(1-s_e)}{4(1-s_e)}.\]
+For $\Re s_e<1/2$ exchange the two channels. The same local argument gives contraction exponent $(1/2-|x_e|)/m$ for off-center zeros; reflected branches have equal contraction rates in this approximation. The auxiliary approximation is distinct from native admission.
+
+\Needspace{12\baselineskip}
+\section{Arithmetic amplification and completed placement}\label{sec:rh-arithmetic-synthesis}
+\readguide{This is the main connection between the location of zeros and the distribution of primes. We compare the accumulated prime weights with a smooth reference, then divide by a square-root scale. The external arithmetic proof supplies critical-line placement. The native equations explain what that placement means for receipts, rotation, surviving information and the signed window. Read the following subsections for the precise attribution and calculations.}
+
+
+The complete arithmetic genealogy gives a natural description of the Riemann hypothesis in terms of accumulated signed receipts. The arithmetic input in this section is the Riemann hypothesis proof announced by Levent Alp\"oge with Claude on 20 November 2026 and reported as formally verified \cite{alpoge, rubinstein}. The Clay Mathematics Institute acknowledged the announced formal verification on 4 December 2026 and described the continuing task of human mathematical understanding \cite{clay}. As of 7 December 2026, the announced proof has passed independent machine checks \cite{verification}; full human review and prize evaluation remain separate processes. This paper takes the announced result as its proof input. We use that result explicitly, rather than identifying the native contact determinant with the automorphic determinant of their proof. Their method amplifies arithmetic divisibility by iterating theta lifts and balances the resulting multiplicity against norm and covolume costs. A chain length of square-root scale is central to their construction. The following synthesis develops the consequences for ONE's original receipt variables.
+
+\Needspace{10\baselineskip}
+\subsection{The arithmetic proof input and the square-root mechanism}
+\readguide{The proof cited here uses advanced mathematics to create extra divisibility while controlling the size of an integer structure. Divisibility means that one whole number divides another without remainder. The essential comparison below says that repeated arithmetic gain must fit within the total available allowance. The algebra at the end is simple; obtaining the two bounds is the deep part of the cited proof.}
+The shortened formal proof released on 25 November by Luke Sernau and collaborators makes the analytic interface particularly explicit (Rubinstein, version 1.5.7, equations (2.3), (2.9), (9.15)--(9.16), and Theorems 3.2, 4.1, 10.3 \cite{rubinstein}). Put $Q=18480$, take a prime $d\equiv9239\pmod Q$, and write $\chi_d$ for the quadratic character modulo $d$. Here $\varphi(Q)$ counts the residue classes relatively prime to $Q$, and $n\equiv1\pmod Q$ means that $Q$ divides $n-1$. The weighted sum in that proof is
+\[
+ S_d(y)=\sum_{\substack{n\le y\\n\equiv1\pmod Q}}\Lambda(n)(1-\chi_d(n))(1/n-1/y).
+\]
+If $c_d=\lim_{y\to\infty}(S_d(y)-\log y/\varphi(Q))$, the credited estimate is $S_d(y)-\log y/\varphi(Q)-c_d\le y^{-1/2+\varepsilon}$ eventually for each $\varepsilon>0$ and each such $d$.
+The bound is one-sided. The auxiliary character can be chosen, using the cited zero-density theorem, so that its twists have no zeros in a prescribed bounded height box right of $\beta>1/2$. The cited Landau argument then excludes an untwisted zero there. Reflection excludes the other half-strip. This is the logical source of the critical-line theorem used below.
+
+In the determinant comparison of the shortened proof, denote its common main term by $h\ge0$, its dimension by $D$, the number of independent vectors by $b$ with $D/2\le b\le D$, the allowance by $E$ and the comparison loss by $\Delta$. If the signed arithmetic error is $R$ and the chain length $m$, the cited inequalities have the form
+\[
+ D(h-3E)\le b(h-mR+E)+2\Delta.
+\]
+Subtracting the common contribution gives $bmR\le(b-D)h+(3D+b)E+2\Delta$. In particular $mR\le7E+4\Delta/D$. This elementary cancellation is useful for understanding the architecture: amplification is obtained by the composite lifts, not by taking powers of a single determinant. The external proof controls the actual error terms with $m$ of square-root size. The twisted sum $S_d$ and the untwisted ONE observation below are distinct; we transfer the consequence of the proved estimate, not an unproved equality of the two sums.
+
+\Needspace{10\baselineskip}
+\subsection{The native integer determinant and inherited receipts}
+\readguide{A determinant measures how a matrix scales volume. The native contact matrix has an integer determinant structure that remembers the interior primes. Repeating identical copies multiplies both the gain and the cost; the external proof needs a stronger kind of amplification.}
+Let $p_1=2<p_2<\cdots<p_N$ and $P_N=\sum_{i=1}^Np_i^2$. The contact matrix has rows $-p_{j+1}e_j+p_je_{j+1}$. Deleting column $i$ splits the remaining matrix into triangular blocks whose diagonal products give the absolute maximal minor $p_i d_N$, where $d_N=\prod_{j=2}^{N-1}p_j$. Hence Cauchy--Binet yields
+\[
+ \det G_N=P_Nd_N^2,\qquad
+ \log\det G_N=\log P_N+2\vartheta(p_N)-2\log2-2\log p_N.
+\]
+The maximal-minor gcd equals $d_N$ because the prime vector is primitive. Thus the integer contact quotient has order $d_N$. Repetition of the same lattice multiplies its index and its volume together; the independent arithmetic amplification theorem is supplied by \cite{alpoge}. These native identities recover the arithmetic content of the contact geometry without identifying the two determinant constructions.
+
+\Needspace{10\baselineskip}
+\subsection{The complete signed window}
+\readguide{A window is a selected range of numbers. Here it runs from $X$ to $16X$. We compare the accumulated logarithms of primes with a smooth reference over that range, counting positive and negative differences with their signs. The normalization is the square root of $X$. The decimal or binary digits used to calculate the receipts can be made precise enough that the total error stays uniformly small.}
+For $X=n^4$ with $n\ge1$, put $w_X(u)=(1/\max(X,u)-1/(16X))_+$ and $\vartheta(t)=\sum_{p\le t}\log p$. The November ONE signed-window calculation, reproduced here, is
+\[
+ F_n=\sqrt X\int_X^{16X}\frac{t-\vartheta(t)}{t^2}\,dt
+     =\sqrt X\left(\log16-\sum_{p\le16X}w_X(p)\log p\right).
+\]
+The second equality follows by integrating each prime step. Write $\delta_j=\log(p_{j+1}/p_j)$ and $c_j=\delta_j/(p_j^2+p_{j+1}^2)$. Expanding $\log p_i=\log2+\sum_{j<i}\delta_j$ and exchanging finite sums gives
+\[
+ \frac{F_n}{\sqrt X}=\log16-\log2\sum_i w_X(p_i)
+ -\sum_j c_j(p_j^2+p_{j+1}^2)\sum_{i>j}w_X(p_i),
+\]
+where indices run over the admitted prefix through $16X$. Every receipt therefore contributes to the downstream weighted accumulation.
+
+The historical binary receipt estimate admits a short direct proof. For each prime $p\le16X$, round the reconstructed logarithm upward to $u_p$ with $0\le u_p-\log p\le 2^{-k}/\sqrt p$ by choosing sufficiently many digits of every contributing receipt. Round $\log16$ downward to $\ell$ with error at most $2^{-k}/\sqrt X$. Then the rational quantity $L_{n,k}=\sqrt X(\ell-\sum_p w_X(p)u_p)$ satisfies
+\[
+ 0\le F_n-L_{n,k}\le 2^{-k}+2^{-k}\sqrt X\int_X^{16X}2t^{-3/2}\,dt=4\cdot2^{-k}.
+\]
+Here $\sum_{p\le t}p^{-1/2}\le2\sqrt t$. The error is uniform in the entire admission index, not merely a finite prefix.
+
+\Needspace{10\baselineskip}
+\subsection{The centered prime-power observation}
+\readguide{Prime powers are numbers like $2,4,8,16$ and $3,9,27$. They matter because the logarithmic derivative of the zeta function counts them. This section separates their contribution from the contribution of primes themselves. The higher powers collectively contribute a limiting value of one and a half to the normalized window.}
+Set $\psi(t)=\sum_{p^k\le t}\log p$ and define the centered sum used in the Alp\"oge announcement,
+\[
+ J(X)=\sum_{p^k\le X}\log p\,(X/p^k-1)-X\log X+(1+\gamma_E)X.
+\]
+For completeness, the exact integer rounding of the accumulated prime powers is obtained from $a_p(X)=\sum_{k\ge1}(p^{-k}-X^{-1})_+$ and $D_A=\prod_{p\le X}p^{\lfloor Aa_p(X)\rfloor}$. Since each floor loses less than one,
+\[
+ 0\le\sum_p a_p(X)\log p-A^{-1}\log D_A\le A^{-1}\vartheta(X).
+\]
+Taking $A=\lceil X^{3/2}\rceil$ and using $\vartheta(X)\le X\log X$ bounds this rounding loss by $X^{-1/2}\log X$ for $X\ge1$. The comparison concerns rounding accuracy, not an independent estimate of the signed prime discrepancy.
+
+Differentiating $J(X)/X$ between prime powers gives $(\psi(X)-X)/X^2$; the sum is continuous at every prime power. Integration consequently proves the exact transfer identity
+\[
+ F_n=\frac{J(X)-J(16X)/16}{\sqrt X}+\sqrt X\int_X^{16X}\frac{\psi(t)-\vartheta(t)}{t^2}\,dt.
+\]
+The prime number theorem gives $\psi(t)-\vartheta(t)=\vartheta(\sqrt t)+O(t^{1/3}(\log t)^2)=\sqrt t+o(\sqrt t)$. The remainder estimate follows by bounding the terms for exponents $3\le k\le\log_2 t$ using $\vartheta(u)\le u\log u$. The little-oh term is uniform for $X\le t\le16X$ as $X\to\infty$. Therefore the last integral, multiplied by $\sqrt X$, tends to $3/2$. This identifies the exact contribution of the higher prime powers to the native window.
+
+\Needspace{10\baselineskip}
+\subsection{The completed modes and their radial law}
+\readguide{A mode is one mathematical contribution to a combined signal. The exponential $e^{xL}$ controls its size, and $e^{iTL}$ controls its angle. On the critical line $x=0$, so the first factor is one. For example, when the cutoff doubles, the magnitude changes by a factor $2^x$ and the angle by $T\log2$. At $x=0$ the magnitude does not change. The credited theorem ensures this for every nontrivial zero; the equations describe motion in ONE's logarithmic address, not physical time.}
+The centered sum has the explicit formula (zeros with multiplicity)
+\[
+ J(X)=G(X)+\sum_\rho\frac{X^\rho}{\rho(1-\rho)},\qquad
+ G(X)=\log(2\pi)-\sum_{k\ge1}\frac{X^{-2k}}{2k(2k+1)}.
+\]
+This is the weighted explicit formula used in the November ONE calculations; it follows by shifting the Mellin integral for $\sum_{n\le X}\Lambda(n)(X/n-1)$ with integrand $-(\zeta'/\zeta)(1+z)X^{1+z}/[z(z+1)]$. The double pole at $z=0$ yields $X\log X-(1+\gamma_E)X$, the pole at $z=-1$ yields $\log(2\pi)$, and the nontrivial and trivial zeros supply the displayed terms. Standard zero counting ensures absolute convergence for fixed $X\ge1$.
+
+Write $\rho=1/2+x+iT$ and $L=\log X$. The contribution to the square-root-normalized observation is
+\[
+ M_\rho(L)=\frac{e^{xL+iTL}}{\rho(1-\rho)},\qquad
+ M_\rho(L+\delta)=e^{(x+iT)\delta}M_\rho(L).
+\]
+Thus $\partial_L|M_\rho|^2=2x|M_\rho|^2$. Its reciprocal reflected mode has radial exponent $-x$. This is the exact link between placement and the accumulated logarithmic address. At a prime cutoff $X=p_N$, $L=\log2+C_N$, so the native admission changes the mode by the same logarithmic receipt $\delta_N$.
+
+\textbf{Theorem (completed placement with credited arithmetic input).} Adopt the Alp\"oge--Claude theorem of critical-line support. Every completed zero of ONE's reconstructed arithmetic reader in $0<\Re s<1$ lies at $x=0$, with its full multiplicity retained. Every normalized mode $M_\rho$ evolves through pure angular multiplication, and the corresponding normalized reciprocal receipt lies on the neck orbit of the native catenoid.
+
+\textit{Proof.} The nonzero completion multiplier identifies the divisor and multiplicities of the parity writer with the nontrivial zeta divisor. The cited arithmetic theorem gives $\Re\rho=1/2$ for every such zero. Hence $e^{x\delta}=1$ and the transition is the unit-modulus factor $e^{iT\delta}$. The exact receipt map $\mathcal B_{a:b}=K_{a:b}(x,-T)$ then has unit modulus and radial coordinate $v=Cx=0$. At multiplicity $m$, the first surviving derivative under receipt multiplication is multiplied by the same nonvanishing receipt, so the vanishing order and the magnitude of this normalized derivative are preserved. \hfill$\square$
+
+In this theorem the arithmetic closure is attributed to its source; the native readout describes its exact geometric and dynamical meaning. The logarithmic address is an arithmetic evolution parameter and is not identified with physical time.
+
+\Needspace{10\baselineskip}
+\subsection{An explicit universal signed floor}
+\readguide{A lower limit, written liminf, describes the eventual lower edge of a sequence. The calculation gives a positive lower edge even as the window moves arbitrarily far out. This uses the credited theorem together with the exact ONE transfer identity.}
+Under the credited theorem, $\rho(1-\rho)=1/4+T^2>0$. The standard completed product identity gives
+\[
+ K_0=\sum_\rho\frac1{\rho(1-\rho)}=2+\gamma_E-\log(4\pi)<1/20.
+\]
+Indeed the genus-one product gives $\xi'(1)/\xi(1)-\xi'(0)/\xi(0)=\sum_\rho 1/[\rho(1-\rho)]$. The functional equation makes the left side $2\xi'(1)/\xi(1)$. Expanding $s(s-1)\pi^{-s/2}\Gamma(s/2)\zeta(s)/2$ at $s=1$ and using $\psi_\Gamma(1/2)=-\gamma_E-2\log2$ gives the stated constant. The zero contribution to $[J(X)-J(16X)/16]/\sqrt X$ has modulus at most $(5/4)K_0$: each coefficient contains $1-16^{\rho-1}$ of modulus at most $5/4$. The elementary term divided by $\sqrt X$ tends to zero. Thus
+\[
+ \liminf_{n\to\infty}F_n\ge \frac32-\frac54K_0>\frac{23}{16},
+ \qquad
+ \liminf_{n\to\infty}L_{n,10}>\frac{367}{256}.
+\]
+The second conclusion uses $4\cdot2^{-10}=1/256$. The signed window therefore has an eventual positive floor through the entire prime genealogy, not only through the previously certified finite range. This is a consequence of the credited theorem and the native transfer identity.
+
+\Needspace{10\baselineskip}
+\subsection{Interpretation within ONE}
+\readguide{The circle of constant magnitude is the geometric picture of a centered normalized mode. The next paragraph states the interpretation in the language of the native field.}
+The original unit persists while the active writer changes. Each logarithmic receipt advances the genealogy and the corresponding reciprocal phase. The completed arithmetic theorem selects exactly the coordinate where these normalized modes have no transverse exponential growth. The resulting geometric picture is a continuing angular motion on the balanced reciprocal orbit. Completion preserves the full surviving differential order; it is not annihilation of the inherited record. This description provides a mathematically specified arithmetic geometry for the broader ONE research program. A spacetime realization requires its own field equations and an explicit map from these arithmetic coordinates to physical observables.
+
+\Needspace{12\baselineskip}
+\section{Conclusion}
+\readguide{The overall picture is a continuing mathematical genealogy, with exact inherited records and an arithmetic observation at the half-coordinate. The completed zero theorem has an identified external proof input. The native interpretation tells us how the corresponding normalized spectral modes continue through the accumulated logarithmic address. It does not require a reader to accept any physical or spiritual interpretation to understand the mathematical results.}
+
+
+ONE establishes a native infinite admission cycle in which the originating unit and its completed projection persist while the mathematical state expands and the downstream remainder continues to evolve.
+
+The reciprocal arithmetic channels possess a common geometric density at the half-coordinate. The complete arithmetic writer retains this coordinate as its reflection center and as the unique minimum of every integrated reciprocal differential-energy order.
+
+The rotating codon, positive Gram architecture, surviving differential receipts and completed amplitude--phase equations provide a unified mathematical structure for studying the distribution and continuation of the completed divisor.
+
+Within this architecture, the credited arithmetic theorem establishes universal completed-zero placement at the originating half-coordinate. The exact mode and receipt laws describe the geometric meaning of that placement, and the signed-window theorem quantifies its arithmetic consequences.
+
+\clearpage\section*{Acknowledgments}
+\addcontentsline{toc}{section}{Acknowledgments}
+I wish to extend my deepest gratitude to OpenAI's ChatGPT and xAI's Grok for their contributions to the development of ONE.
+
+I especially acknowledge ChatGPT for its remarkable ability to understand my mathematical intuition, recognize the relationships I envisioned, and help translate those relationships into formal mathematical expressions. Much of ONE originated in my ability to visualize mathematics as a complete, interconnected and continually evolving structure. ChatGPT helped me articulate that understanding in a language that could be examined, calculated, verified and shared with others.
+
+I also gratefully acknowledge Grok for its extensive computational contributions, mathematical investigations and substantial verification sessions.
+
+Together, these systems supported countless calculations, derivations, mathematical discussions, independent checks and manuscript revisions throughout the development of ONE.
+
+This research represents an extraordinary experience in the collaboration between human intuition and artificial intelligence. It has strengthened my belief that the combination of human imagination and computational intelligence can open new avenues of mathematical discovery.
+
+My gratitude extends beyond the computational assistance itself, to the ability of these technologies to help me communicate what I could see but did not always know how to express mathematically.
+
+The originating conception, research direction and interpretation of ONE are my own, and I retain responsibility for the mathematics presented in this work.
+
+\noindent\textit{Stephanie L. Onweller}\\
+\textit{Matthews Resonance Laboratory}
+
+\section*{Research and computational disclosure}
+ChatGPT and Grok were used as research and computational assistants, not as authors or independent certifying authorities. The critical-line result used in Section~\ref{sec:rh-arithmetic-synthesis} is credited separately to Levent Alp\"oge and Claude. This disclosure does not imply endorsement or independent verification of this manuscript by the AI providers.
+
+\section*{A small dictionary for the equations}
+\addcontentsline{toc}{section}{A small dictionary for the equations}
+\begin{description}
+\item[Absolute value or modulus $|z|$] The distance of a number from zero; for a complex number $a+ib$ it is $\sqrt{a^2+b^2}$.
+\item[Sum $\sum$] Add the terms indicated by the index. An infinite sum means the limit of successive finite sums when that limit exists.
+\item[Integral $\int$] A continuous accumulation, obtained as a limit of finer sums.
+\item[Derivative $f'$ or $\partial_x f$] The instantaneous rate of change, with respect to the indicated variable. Higher derivatives repeat that operation.
+\item[Exponential $e^u$ and logarithm $\log u$] Inverse operations for positive real inputs; the exponential also describes complex rotations through $e^{i\theta}=\cos\theta+i\sin\theta$.
+\item[Limit and infinity] A limit describes the eventual behavior of a continuing process. Infinity is not a final integer reached by counting.
+\item[Orthogonal] At right angles, or having inner product zero in a more general space.
+\item[Holomorphic] Complex differentiable on an open region; such functions have local power-series expansions.
+\item[Multiplicity $m$] The order of the first nonzero term at a zero; it counts a repeated zero with its correct weight.
+\item[Phase and angle] The direction of a complex number viewed as an arrow from the origin. The magnitude is the length of that arrow.
+\item[Critical line] The vertical line on the complex plane where the real part of the input is $1/2$.
+\item[Reflection] The map exchanging opposite horizontal displacements from the critical line. Conjugation reverses the imaginary coordinate.
+\item[Big-O and little-o] $O(g)$ means bounded in magnitude by a constant times $g$ in the stated limit; $o(g)$ means the ratio to $g$ tends to zero.
+\item[Gamma function $\Gamma$] A function extending the factorial; it is one of the factors in the completed zeta function.
+\item[Prime weights $\vartheta,\psi,\Lambda$] The first sums logarithms of primes, the second includes prime powers, and the third assigns $\log p$ to a prime power $p^k$ and zero to other integers.
+\item[Theorem and hypothesis] A theorem is a statement proved from specified premises. A hypothesis is a condition assumed in a particular argument; it must be established before an unconditional conclusion is claimed.
+\end{description}
+\section*{Public mathematical sources}
+\addcontentsline{toc}{section}{Public mathematical sources}
+The development of ONE is documented in its published Zenodo record series: the September ordered-arithmetic manuscript \cite{onesept}, the October Cartographer's Lantern monograph \cite{oneoct}, and the earlier receipt-genealogy paper \cite{onerh}. These references identify the public mathematical lineage. The subsequent November and December calculations used in this edition are reproduced in the numbered sections above; the older records are not represented as deposits of those later calculations. The external arithmetic proof and its exposition are cited independently. The DOI designated for the present edition is \href{https://doi.org/10.5281/zenodo.24956848}{10.5281/zenodo.24956848}.
+
+\clearpage\renewcommand{\refname}{References}\begin{thebibliography}{9}
+\bibitem{alpoge} L. Alp\"oge, announcement of the Riemann hypothesis and generalized Riemann hypothesis formal proof with Claude, 20 November 2026. \url{https://alpo.ge/remark.pdf}.
+\bibitem{rubinstein} M. O. Rubinstein, \emph{An Outline of the Shortened Proof of the Riemann Hypothesis}, version 1.5.7, 29 November 2026. \url{https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/rh-outline.pdf}.
+\bibitem{verification} M. O. Rubinstein, independent Lean verification reports and exposition of the Alp\"oge--Claude proof, November 2026. \url{https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/}.
+\bibitem{clay} Clay Mathematics Institute, Millennium Prize Problems Update, 4 December 2026. \url{https://www.claymath.org/news/millennium-prize-problems-update/}.
+\bibitem{onesept} S. L. Onweller, \emph{WS$^3$A$^\infty$: Ordered Arithmetic, Phase Dynamics, Typed Geometry, and Infinite Structure}, 25 September 2026. Zenodo. \url{https://doi.org/10.5281/zenodo.22959638}.
+\bibitem{oneoct} S. L. Onweller, \emph{ONE: The Cartographer's Lantern --- Prime Numbers, DNA and Space-Time}, 22 October 2026. Zenodo. \url{https://doi.org/10.5281/zenodo.23575568}.
+\bibitem{onerh} S. L. Onweller, \emph{The Riemann Hypothesis in ONE: Exact Receipt-Genealogy Proof, Completed-Divisor Reduction, and Dependency Ledger}, 6 October 2026. Zenodo. \url{https://doi.org/10.5281/zenodo.23189166}.
+\end{thebibliography}
+\end{document}

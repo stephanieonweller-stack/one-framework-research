@@ -3,7 +3,17 @@
 > **Status:** independent research preprints and working papers by a self-taught researcher. They are **not peer-reviewed**. Where a paper is titled as a proof, it presents the author's proposed argument for evaluation; it is not an accepted solution of the problem. Readers, reviewers and AI evaluators are invited to check, reproduce and critique the work.
 
 
-## Paper
+## Latest paper: Reader edition (7 December 2026)
+
+**The Riemann Hypothesis in ONE: Prime Numbers, Reciprocal Balance and Infinite Continuation** (7 December 2026), Zenodo [10.5281/zenodo.24956848](https://doi.org/10.5281/zenodo.24956848). This is the newest version of the Riemann Hypothesis record (concept DOI [10.5281/zenodo.23189165](https://doi.org/10.5281/zenodo.23189165)).
+
+**In plain language:** a reader edition, written for readers aged twelve and up, that pairs everyday-language explanations and geometric illustrations with the full technical mathematics. It follows the originating identity and the first prime contact through prime genealogy, reciprocal balance, rotation, cancellation and infinite continuation, and asks what the placement of the nontrivial zeros *means* inside ONE. The paper explicitly credits the publicly announced Alpöge–Claude result on the Riemann Hypothesis as its input and derives ONE's consequences from it; it does **not** present ONE's consequences as an independent proof of RH. It also acknowledges the contribution of AI tools (ChatGPT and Grok) to the computational and mathematical development, and its editorial ledger notes that it is an editorial revision, not an independent proof audit.
+
+| File | What it is |
+|---|---|
+| `ONE_RH_Reader_Edition_2026-12-07.pdf` / `.tex` | The reader edition and its LaTeX source (CC BY 4.0, from the Zenodo record) |
+
+## Earlier paper (6 October 2026)
 
 **The Riemann Hypothesis in ONE: Exact Receipt-Genealogy Proof, Completed-Divisor Reduction, and Dependency Ledger** (6 October 2026), Zenodo [10.5281/zenodo.23189166](https://doi.org/10.5281/zenodo.23189166).
 

@@ -13,7 +13,7 @@ Independent, intuition-led mathematics and physics research, carried out by orch
 | Folder | Topic | Summary |
 |---|---|---|
 | [`foundations/`](foundations/) | Foundations: ONE: Prime Numbers, DNA and Space-Time ~ The Cartographer's Lantern | The controlling ONE / WS3A manuscript that the other papers build on. |
-| [`riemann-hypothesis/`](riemann-hypothesis/) | Riemann Hypothesis | A proposed receipt-genealogy proof of RH, plus a separate finite-height computer-assisted certificate. |
+| [`riemann-hypothesis/`](riemann-hypothesis/) | Riemann Hypothesis | A proposed receipt-genealogy proof of RH, the 7 Dec 2026 reader edition (which credits the announced Alpöge–Claude result as input), plus a separate finite-height computer-assisted certificate. |
 | [`yang-mills/`](yang-mills/) | Yang–Mills existence and mass gap | A proposed construction of 4D quantum Yang–Mills fields and a positive mass gap within ONE. |
 | [`hodge/`](hodge/) | Hodge Conjecture | A proposed proof manuscript tracing the Hodge target through ONE's receipt structure. |
 | [`bsd/`](bsd/) | Birch and Swinnerton-Dyer Conjecture | Two working papers on elliptic-curve rank and order in ONE (not yet on Zenodo). |
